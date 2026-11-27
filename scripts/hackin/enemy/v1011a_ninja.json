@@ -1,0 +1,36 @@
+[
+	{
+		"id_tag": "EID_\u30a2\u30eb\u30f4\u30a3\u30f3\u30b0",
+		"roman": "ALVIG",
+		"face_name": "ch00_73_Alvig_F_Normal",
+		"face_name2": "ch00_73_Alvig_F_Normal",
+		"top_weapon": "SID_\u30a2\u30eb\u30f4\u30a3\u30f3\u30b0",
+		"unique_assist1": null,
+		"unique_assist2": null,
+		"unique_special": null,
+		"timestamp": null,
+		"id_num": 128,
+		"is_npc": false,
+		"weapon_type": 11,
+		"tome_class": 5,
+		"move_type": 2,
+		"random_allowed": false,
+		"is_boss": true,
+		"refresher": false,
+		"is_enemy": true,
+		"base_stats": {
+			"hp": 15,
+			"atk": 11,
+			"spd": 9,
+			"def": 2,
+			"res": 9
+		},
+		"growth_rates": {
+			"hp": 45,
+			"atk": 80,
+			"spd": 90,
+			"def": 25,
+			"res": 80
+		}
+	}
+]
