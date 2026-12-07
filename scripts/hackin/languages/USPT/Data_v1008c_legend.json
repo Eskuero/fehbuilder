@@ -596,6 +596,18 @@
 		"value": "$aAcelera a execu\u00e7\u00e3o de habilidades especiais\\n(contagem regressiva -1). Se o alcance\\ndo inimigo = 2, calcula o dano usando Def. ou\\nRes. do inimigo (a que tiver valor mais baixo).\\n\\nNo in\u00edcio da fase do jogador ou da fase do\\ninimigo, concede Atq./Vel. +6,\u3010Reflexo\u3011,\\n\u3010Anexa b\u00f4nus\u3011e \"o inimigo n\u00e3o pode fazer\\num ataque duplo\" \u00e0 unidade e aos aliados\\nem um raio de 2 espa\u00e7os da unidade por\\numa rodada.\\n\\nConcede Atq./Vel./Def./Res. +15 \u00e0 unidade,\\na unidade inflige +25 pontos de dano (exclui\\nhabilidades especiais com \u00e1rea de efeito),\\nreduz o dano de ataques do inimigo em 15\\npontos (exclui habilidades especiais com \u00e1rea\\nde efeito), reduz o dano em mais 15 quando o\\nataque do inimigo ativa a habilidade especial\\ndele (exclui habilidades especiais com \u00e1rea\\nde efeito), reduz em X a diferen\u00e7a de Vel.\\nnecess\u00e1ria para a unidade fazer um ataque\\nduplo e aumenta em X a diferen\u00e7a de Vel.\\nnecess\u00e1ria para o inimigo fazer um ataque\\nduplo (se Def. (uni.) \u00e9 maior que Def. (ini.),\\nX = 10 + diferen\u00e7a de atributos de Def. \u00d7 2;\\ncaso contr\u00e1rio, X = 10) e concede -2 \u00e0\\ncontagem regressiva da habilidade especial\\nda unidade antes do primeiro ataque duplo\\nda unidade durante o combate."
 	},
 	{
+		"key": "MSID_H_\u96a0\u68f2\u306e\u30d6\u30ec\u30b9_SKWINFO",
+		"value": "\u3010Reflexo\u3011\\nMSKW_\u53cd\u5c04_Data_v1008c_legend\\n\u3010Anexa b\u00f4nus\u3011\\nMSKW_\u771f\u5f37\u5316\u5897\u5e45_Data_v1008c_legend"
+	},
+	{
+		"key": "MSKW_\u53cd\u5c04_Data_v1008c_legend",
+		"value": "Reduz o dano do primeiro ataque do inimigo\\nem 7 pontos durante o combate (\u201cprimeiro\\nataque\" normalmente significa apenas o\\nprimeiro golpe; para efeitos que concedem\\n\"unidade ataca duas vezes\", significa o primeiro\\ne o segundo golpes) e o pr\u00f3ximo ataque da\\nunidade inflige dano = dano total reduzido do\\nprimeiro ataque do inimigo (de qualquer\\norigem, inclusive outras habilidades; o efeito\\n\u00e9 reiniciado ao final do combate). (Durante\\numa rodada)"
+	},
+	{
+		"key": "MSKW_\u771f\u5f37\u5316\u5897\u5e45_Data_v1008c_legend",
+		"value": "Concede b\u00f4nus de Atq./Vel./Def./Res.\\ndurante o combate = o valor mais alto de\\ncada b\u00f4nus de atributo entre a unidade e\\nos aliados em um raio de 2 espa\u00e7os\\nda unidade por uma rodada. Calcula cada\\nb\u00f4nus de atributo de forma independente."
+	},
+	{
 		"key": "MSID_H_\u5b9d\u676f\u306e\u5100",
 		"value": "Quando a habilidade especial \u00e9 ativada,\\naumenta o dano com base na Def. (uni.).\\n\\nPara a unidade e aliados em um raio de 3 linhas\\nou 3 colunas centradas na unidade, concede\\nAtq./Vel./Def./Res. +5 e a unidade e os aliados\\npodem contra-atacar, independentemente do\\nalcance do inimigo durante o combate.\\n\\nReduz o dano de ataques do inimigo em 40%\\n(exclui habilidades especiais com \u00e1rea de\\nefeito) e neutraliza efeitos que infligem \"+X \u00e0\\ncontagem regressiva da habilidade especial\"\\n\u00e0 unidade durante o combate. Se PV (uni.) > 1\\ne o inimigo reduziria os PV (uni.) a 0 durante o\\ncombate, a unidade sobrevive com 1 PV a um\\nataque mortal (uma vez por combate; n\u00e3o\\ncumulativo com outros efeitos similares;\\nquando este efeito \u00e9 ativado, outros efeitos\\nsimilares concedidos \u00e0 unidade tamb\u00e9m s\u00e3o\\nconsiderados ativados e vice-versa).\\n\\nPara certos aliados alvo, se o inimigo inicia\\no combate e se PV (ali.) > 1 e o inimigo\\nreduziria os PV (ali.) a 0 durante o combate,\\no aliado sobrevive com 1 PV a um ataque\\nmortal e, ap\u00f3s o combate, restaura 99 PV\\nao aliado (se o parceiro de apoio est\u00e1 na\\nequipe do jogador, o alvo ser\u00e1 qualquer\\nparceiro de apoio; caso contr\u00e1rio, o alvo ser\u00e1\\no aliado com a maior Res. no in\u00edcio da batalha,\\nexceto a unidade; \"no in\u00edcio da batalha\" exclui\\naumentos \u00e0 Res. concedidos ap\u00f3s o aliado ser\\nenviado \u00e0 batalha, como efeitos lend\u00e1rios,\\nefeitos m\u00edticos, her\u00f3is b\u00f4nus, grande talento,\\netc.; o efeito s\u00f3 \u00e9 ativado para a equipe\\ndo jogador uma vez por mapa; n\u00e3o cumulativo\\ncom outros efeitos similares; quando este efeito\\n\u00e9 ativado, outros efeitos similares concedidos\\naos aliados tamb\u00e9m s\u00e3o considerados ativados\\ne vice-versa)."
 	},
@@ -608,12 +620,40 @@
 		"value": "$aInflige Atq./Def./Res. -4 ao inimigo, inflige dano\\n= 20% do maior valor entre Def. (uni.) ou Res.\\n(uni.) (exclui habilidades especiais com \u00e1rea de\\nefeito), reduz dano em 20% do maior valor\\nentre Def. (uni.) ou Res. (uni.) (exclui habilidades\\nespeciais com \u00e1rea de efeito) e unidade faz um\\nataque duplo garantido durante o combate.\\n\\nA unidade pode usar o seguinte\u3010Estilo\u3011\\nquando n\u00e3o houver nenhum outro aliado na\\nequipe do jogador com o mesmo\u3010Estilo\u3011:\\n\u2015\u2015\u2015\u2015\u2015 Estilo Sopro distante \u2015\u2015\u2015\u2015\u2015\\nA unidade pode atacar inimigos em um raio\\nde 5 espa\u00e7os da unidade e em um raio de 3\\nlinhas ou 3 colunas centradas na unidade,\\nindependentemente do alcance dela.\\n\\nA unidade sofre um contra-ataque se qualquer\\ncondi\u00e7\u00e3o seguinte for cumprida: o inimigo est\u00e1\\nde armadura, o inimigo pode contra-atacar\\nindependentemente do alcance da unidade\\nou o alcance do inimigo \u00e9 igual \u00e0 dist\u00e2ncia\\nentre a unidade e o inimigo.\\n\\nA unidade n\u00e3o pode se mover ou atacar\\nestruturas, efeitos de movimento p\u00f3s-combate\\nn\u00e3o acontecem, habilidades especiais com \u00e1rea\\nde efeito da unidade n\u00e3o podem ser ativadas,\\ne o movimento restante concedido por\\nMobilidade \u00e9 considerado 0. O alcance\\ndo efeito da habilidade \u00e9 considerado 1.\\nUma vez utilizado, este Estilo n\u00e3o pode\\nser usado por duas rodadas.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
 	},
 	{
+		"key": "MSID_H_\u9577\u8ddd\u96e2\u30d6\u30ec\u30b9_SKWINFO",
+		"value": "\u3010Estilo\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1008c_legend"
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1008c_legend",
+		"value": "Mude de estilo ao tocar no bot\u00e3o\\ncorrespondente na parte inferior da tela.\\n\\nO estilo de uma unidade est\u00e1 ativo apenas\\nquando essa unidade est\u00e1 executando uma\\na\u00e7\u00e3o. O uso do estilo \u00e9 desativado quando\\na unidade \u00e9 enviada \u00e0 batalha em parceria\\nou quando a unidade \u00e9 equipada com\\nm\u00faltiplas habilidades que t\u00eam um estilo."
+	},
+	{
 		"key": "MSID_H_\u5b88\u9b54\u4fe1\u5ff5\u30fb\u6cbb\u7652",
 		"value": "$aNo in\u00edcio da fase do jogador ou da fase do\\ninimigo, concede\u3010Muralha\u3011\u00e0 unidade por uma\\nrodada e concede Def./Res. +6 e\u3010Interven\u00e7\u00e3o\u3011\\n\u00e0 unidade e aos aliados em um raio de 2\\nespa\u00e7os da unidade por uma rodada.\\n\\nConcede b\u00f4nus de Def./Res. \u00e0 unidade\\n= n\u00famero de aliados em um raio de 3 linhas\\nou 3 colunas centradas na unidade \u00d7 2\\n(m\u00e1x.: 6), a unidade inflige +5 pontos de dano\\n(exclui habilidades especiais com \u00e1rea de\\nefeito) e reduz o dano do primeiro ataque\\ndo inimigo em 5 pontos durante o combate\\n(\u201cprimeiro ataque\" normalmente significa\\napenas o primeiro golpe; para efeitos que\\nconcedem \"unidade ataca duas vezes\",\\nsignifica o primeiro e o segundo golpes).\\n\\n\u3010Muralha\u3011\\nInimigos com alcance = 1 n\u00e3o poder\u00e3o se\\nmover para espa\u00e7os adjacentes \u00e0 unidade (n\u00e3o\\nafeta inimigos com habilidades de passagem).\\nInimigos com alcance = 2 n\u00e3o poder\u00e3o se\\nmover por espa\u00e7os em um raio de 2 espa\u00e7os\\nda unidade (n\u00e3o afeta inimigos com habilidades\\nde passagem).\\n\\n\u3010Interven\u00e7\u00e3o\u3011\\nReduz em 50% o efeito de\u3010Feridas profundas\u3011\u00e0\\nunidade durante o combate, restaura 40% dos\\nPV m\u00e1ximos da unidade no in\u00edcio do combate\\nda unidade por uma rodada (ativada depois de\\nefeitos que infligem dano no in\u00edcio do combate;\\ns\u00f3 o valor mais alto se aplica; n\u00e3o cumulativo).\\n\\n\u3010Feridas profundas\u3011\\nOs PV da unidade n\u00e3o s\u00e3o restaurados\\nem sua pr\u00f3xima a\u00e7\u00e3o."
 	},
 	{
 		"key": "MSID_H_\u5b88\u9b54\u4fe1\u5ff5\u30fb\u6cbb\u7652_NOSKW",
 		"value": "$aNo in\u00edcio da fase do jogador ou da fase do\\ninimigo, concede\u3010Muralha\u3011\u00e0 unidade por uma\\nrodada e concede Def./Res. +6 e\u3010Interven\u00e7\u00e3o\u3011\\n\u00e0 unidade e aos aliados em um raio de 2\\nespa\u00e7os da unidade por uma rodada.\\n\\nConcede b\u00f4nus de Def./Res. \u00e0 unidade\\n= n\u00famero de aliados em um raio de 3 linhas\\nou 3 colunas centradas na unidade \u00d7 2\\n(m\u00e1x.: 6), a unidade inflige +5 pontos de dano\\n(exclui habilidades especiais com \u00e1rea de\\nefeito) e reduz o dano do primeiro ataque\\ndo inimigo em 5 pontos durante o combate\\n(\u201cprimeiro ataque\" normalmente significa\\napenas o primeiro golpe; para efeitos que\\nconcedem \"unidade ataca duas vezes\",\\nsignifica o primeiro e o segundo golpes)."
+	},
+	{
+		"key": "MSID_H_\u5b88\u9b54\u4fe1\u5ff5\u30fb\u6cbb\u7652_SKWINFO",
+		"value": "\u3010Muralha\u3011\\nMSKW_\u9632\u58c1_\u77ed_Data_v1008c_legend\\n\u3010Interven\u00e7\u00e3o\u3011\\nMSKW_\u6cbb\u7652_Data_v1008c_legend"
+	},
+	{
+		"key": "MSKW_\u6cbb\u7652_Data_v1008c_legend_SKWINFO",
+		"value": "\u3010Feridas profundas\u3011\\nMSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1008c_legend"
+	},
+	{
+		"key": "MSKW_\u9632\u58c1_\u77ed_Data_v1008c_legend",
+		"value": "Inimigos com alcance = 1 n\u00e3o poder\u00e3o se\\nmover para espa\u00e7os adjacentes \u00e0 unidade (n\u00e3o\\nafeta inimigos com habilidades de passagem).\\nInimigos com alcance = 2 n\u00e3o poder\u00e3o se\\nmover por espa\u00e7os em um raio de 2 espa\u00e7os\\nda unidade (n\u00e3o afeta inimigos com habilidades\\nde passagem)."
+	},
+	{
+		"key": "MSKW_\u6cbb\u7652_Data_v1008c_legend",
+		"value": "Reduz em 50% o efeito de\u3010Feridas profundas\u3011\u00e0\\nunidade durante o combate, restaura 40% dos\\nPV m\u00e1ximos da unidade no in\u00edcio do combate\\nda unidade por uma rodada (ativada depois de\\nefeitos que infligem dano no in\u00edcio do combate;\\ns\u00f3 o valor mais alto se aplica; n\u00e3o cumulativo)."
+	},
+	{
+		"key": "MSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1008c_legend",
+		"value": "Os PV da unidade n\u00e3o s\u00e3o restaurados\\nem sua pr\u00f3xima a\u00e7\u00e3o."
 	},
 	{
 		"key": "MID_STAGE_HONOR_L0104",

@@ -688,12 +688,44 @@
 		"value": "$aEn d\u00e9but de phase joueur ou ennemie, conf\u00e8re\\n\u3010Pouls pr\u00e9vention\u3011et\u3010Libert\u00e9 Atq\u3011\u00e0 l'unit\u00e9\\net aux alli\u00e9s \u00e0 2 cases ou moins de l'unit\u00e9\\npendant un tour.\\n\\nConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +5 \u00e0 l'unit\u00e9, r\u00e9duit\\nles d\u00e9g\u00e2ts des attaques de l'ennemi de 15\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone exclues)\\net rend 7 PV \u00e0 l'unit\u00e9 si elle inflige des d\u00e9g\u00e2ts\\n\u00e0 l'ennemi pendant le combat."
 	},
 	{
+		"key": "MSID_H_\u72fc\u9a0e\u58eb\u56e3\u5f8c\u99c6\u306e\u69cd_SKWINFO",
+		"value": "\u3010Pouls pr\u00e9vention\u3011\\nMSKW_\u521d\u6483\u306e\u9f13\u52d5_Data_v1003a_spring\\n\u3010Libert\u00e9 Atq\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1003a_spring_SKWINFO",
+		"value": "\u3010Bonus\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u521d\u6483\u306e\u9f13\u52d5_Data_v1003a_spring",
+		"value": "Conf\u00e8re compteur -1 \u00e0 l'unit\u00e9 avant sa premi\u00e8re\\nattaque pendant le combat."
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1003a_spring",
+		"value": "Conf\u00e8re un boost d'Atq pendant le combat\\n\u00e9quivalent au nombre d'effets\u3010Bonus\u3011\\naffectant l'unit\u00e9, bonus de caract\u00e9ristiques\\nexclus, +4 (8 maximum)."
+	},
+	{
+		"key": "MSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1003a_spring",
+		"value": "Inclut tous les effets conf\u00e9r\u00e9s pendant un tour\\nou valables pour ce tour uniquement\\n(caract\u00e9ristiques augment\u00e9es, effets des\\naptitudes comme Ralliement ou \u00c9lan, bonus\\nde d\u00e9placement, effets comme Supr\u00e9matie)."
+	},
+	{
 		"key": "MSID_H_\u98a8\u795e\u96f7\u795e\u5f13R",
 		"value": "$aEn d\u00e9but de tour et apr\u00e8s l'action de l'unit\u00e9\\n(et apr\u00e8s Mobilit\u00e9 si celle-ci se d\u00e9clenche), inflige\\nVit/D\u00e9f -7,\u3010Sabotage\u3011et\u3010Vuln\u00e9rabilit\u00e9\u3011\\naux ennemis les plus proches et aux ennemis\\n\u00e0 2 cases ou moins de ces derniers jusqu'\u00e0 la fin\\nde leur phase.\\n\\nConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +10 \u00e0 l'unit\u00e9 et r\u00e9duit\\nles d\u00e9g\u00e2ts des attaques de l'ennemi de 15\\npendant le combat (aptitudes sp\u00e9ciales \u00e0 effet\\nde zone exclues).\\n\\n\u3010Sabotage\u3011\\nInflige un malus d'Atq/Vit/D\u00e9f/R\u00e9s \u00e0 l'unit\u00e9\\npendant le combat \u00e9quivalent au malus le plus\\n\u00e9lev\u00e9 de chaque caract\u00e9ristique entre l'unit\u00e9\\net les alli\u00e9s \u00e0 2 cases ou moins de l'unit\u00e9.\\nLes malus de caract\u00e9ristiques sont calcul\u00e9s\\ns\u00e9par\u00e9ment.\\n\\n\u3010Vuln\u00e9rabilit\u00e9\u3011\\nLes attaques de l'ennemi infligent 10 d\u00e9g\u00e2ts\\nsuppl\u00e9mentaires."
 	},
 	{
 		"key": "MSID_H_\u98a8\u795e\u96f7\u795e\u5f13R_NOSKW",
 		"value": "$aEn d\u00e9but de tour et apr\u00e8s l'action de l'unit\u00e9\\n(et apr\u00e8s Mobilit\u00e9 si celle-ci se d\u00e9clenche), inflige\\nVit/D\u00e9f -7,\u3010Sabotage\u3011et\u3010Vuln\u00e9rabilit\u00e9\u3011\\naux ennemis les plus proches et aux ennemis\\n\u00e0 2 cases ou moins de ces derniers jusqu'\u00e0 la fin\\nde leur phase.\\n\\nConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +10 \u00e0 l'unit\u00e9 et r\u00e9duit\\nles d\u00e9g\u00e2ts des attaques de l'ennemi de 15\\npendant le combat (aptitudes sp\u00e9ciales \u00e0 effet\\nde zone exclues)."
+	},
+	{
+		"key": "MSID_H_\u98a8\u795e\u96f7\u795e\u5f13R_SKWINFO",
+		"value": "\u3010Sabotage\u3011\\nMSKW_\u6df7\u4e71_\u77ed_Data_v1003a_spring\\n\u3010Vuln\u00e9rabilit\u00e9\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u6df7\u4e71_\u77ed_Data_v1003a_spring",
+		"value": "Inflige un malus d'Atq/Vit/D\u00e9f/R\u00e9s \u00e0 l'unit\u00e9\\npendant le combat \u00e9quivalent au malus le plus\\n\u00e9lev\u00e9 de chaque caract\u00e9ristique entre l'unit\u00e9\\net les alli\u00e9s \u00e0 2 cases ou moins de l'unit\u00e9.\\nLes malus de caract\u00e9ristiques sont calcul\u00e9s\\ns\u00e9par\u00e9ment."
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1003a_spring",
+		"value": "Les attaques de l'ennemi infligent 10 d\u00e9g\u00e2ts\\nsuppl\u00e9mentaires."
 	},
 	{
 		"key": "MSID_H_\u795e\u8ecd\u5e2b\u306e\u66f8R",
@@ -706,6 +738,14 @@
 	{
 		"key": "MSID_H_\u30ed\u30b9\u30c8\u30f3\u306e\u970a\u6756R_NOSKW",
 		"value": "$aConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +10 \u00e0 l'unit\u00e9 et l'unit\u00e9\\ninflige 20 d\u00e9g\u00e2ts suppl\u00e9mentaires pendant le\\ncombat (aptitudes sp\u00e9ciales \u00e0 effet de zone\\nexclues), et si r\u00e9duire de 10 la diff\u00e9rence de Vit\\nn\u00e9cessaire pour r\u00e9aliser une double frappe devait\\nd\u00e9clencher une double frappe de l'unit\u00e9 (doubles\\nfrappes garanties ou annul\u00e9es exclues),\\n\u3010Double puissant 100 %\u3011se d\u00e9clenche\\npendant le combat."
+	},
+	{
+		"key": "MSID_H_\u30ed\u30b9\u30c8\u30f3\u306e\u970a\u6756R_SKWINFO",
+		"value": "\u3010Double puissant 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1003a_spring",
+		"value": "D\u00e9clenche une frappe suppl\u00e9mentaire\\ndirectement apr\u00e8s une double frappe standard\\nde l'unit\u00e9 et inflige des d\u00e9g\u00e2ts suppl\u00e9mentaires\\n\u00e0 hauteur de 100\u00a0% des d\u00e9g\u00e2ts de\\nl'attaque normale de l'unit\u00e9 (si l'unit\u00e9 ne peut pas\\nr\u00e9aliser une double frappe, cet effet se d\u00e9clenche\\nau moment o\u00f9 la double frappe standard aurait\\nlieu ; cet effet \u00e9tant trait\u00e9 comme une double\\nfrappe, les effets qui r\u00e9duisent les d\u00e9g\u00e2ts \u00e0\\nhauteur d'un certain pourcentage s'appliquent,\\nmais les effets emp\u00eachant les doubles frappes\\nou ceux permettant d'attaquer deux fois ne\\ns\u2019appliquent pas ; s'il y a plusieurs effets\\nsimilaires, seul le plus puissant s'applique)."
 	},
 	{
 		"key": "MSID_H_\u5973\u5091\u306e\u5927\u5263R",
@@ -724,12 +764,28 @@
 		"value": "$aActive\u3010Mobilit\u00e9 (Reste ; \uff11 minimum)\u3011.\\n\\nConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +10 \u00e0 l'unit\u00e9, l'unit\u00e9\\ninflige 20 d\u00e9g\u00e2ts suppl\u00e9mentaires (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues), et r\u00e9duit les\\nd\u00e9g\u00e2ts des attaques de l'ennemi de 7 pendant\\nle combat (aptitudes sp\u00e9ciales \u00e0 effet de zone\\nexclues)."
 	},
 	{
+		"key": "MSID_H_\u30c7\u30a3\u30a2\u30e1\u30eb\u5bb6\u306e\u5b9d\u5f13R_SKWINFO",
+		"value": "\u3010Mobilit\u00e9 (Reste ; \uff11 minimum)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u6b8b\u308a\u3001\u6700\u4f4e\uff09_\u88dc\u8db3\u77ed_\uff11_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u6b8b\u308a\u3001\u6700\u4f4e\uff09_\u88dc\u8db3\u77ed_\uff11_Data_v1003a_spring",
+		"value": "Apr\u00e8s une attaque, l'utilisation d'une aptitude\\nde soutien ou la destruction d'une structure,\\nl\u2019unit\u00e9 peut se d\u00e9placer du nombre de cases non\\nencore utilis\u00e9es pendant ce tour (\uff11 minimum ;\\nsi l'unit\u00e9 a utilis\u00e9 une aptitude de d\u00e9placement\\nlui permettant de se t\u00e9l\u00e9porter, elle peut se\\nd\u00e9placer de \uff11 case(s)). (Une fois par\\ntour. S'il y a plusieurs effets similaires, seul le\\nplus puissant s'applique.)"
+	},
+	{
 		"key": "MSID_H_\u72fc\u9a0e\u58eb\u56e3\u5f8c\u99c6\u306e\u69cdR",
 		"value": "$aActive\u3010Mobilit\u00e9 (Reste +1 ; \uff12 minimum)\u3011.\\n\\nConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +5 \u00e0 l'unit\u00e9, neutralise\\nles malus de l'unit\u00e9 et l'unit\u00e9 inflige 20 d\u00e9g\u00e2ts\\nsuppl\u00e9mentaires pendant le combat (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues).\\n\\n\u3010Mobilit\u00e9 (Reste +1 ; \uff12 minimum)\u3011\\nApr\u00e8s une attaque, l'utilisation d'une aptitude\\nde soutien ou la destruction d'une structure,\\nl\u2019unit\u00e9 peut se d\u00e9placer du nombre de cases non\\nencore utilis\u00e9es pendant ce tour +1 (\uff12\\nminimum ; si l'unit\u00e9 a utilis\u00e9 une aptitude de\\nd\u00e9placement lui permettant de se t\u00e9l\u00e9porter,\\nelle peut se d\u00e9placer de \uff12 case(s)).\\n\\nL'unit\u00e9 se d\u00e9place en fonction de son type de\\nmouvement. Une fois par tour. Attaque ou\\nsoutien impossible. S'il y a plusieurs effets\\nsimilaires, seul le plus puissant s'applique. Apr\u00e8s\\nle d\u00e9placement, si une aptitude permettant\\nd'agir \u00e0 nouveau (comme \u00c9lan victorieux) devait\\nse d\u00e9clencher, Mobilit\u00e9 se d\u00e9clenchera apr\u00e8s\\nl'action conf\u00e9r\u00e9e. Le mouvement de base de\\nl'unit\u00e9 n'a pas d'effet sur le mouvement conf\u00e9r\u00e9.\\nLa t\u00e9l\u00e9portation (via des aptitudes comme\\nSauvetage) ne peut pas exc\u00e9der une distance\\n\u00e9quivalente au d\u00e9placement que l'unit\u00e9\\nr\u00e9aliserait avec l'effet normal de Mobilit\u00e9."
 	},
 	{
 		"key": "MSID_H_\u72fc\u9a0e\u58eb\u56e3\u5f8c\u99c6\u306e\u69cdR_NOSKW",
 		"value": "$aActive\u3010Mobilit\u00e9 (Reste +1 ; \uff12 minimum)\u3011.\\n\\nConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +5 \u00e0 l'unit\u00e9, neutralise\\nles malus de l'unit\u00e9 et l'unit\u00e9 inflige 20 d\u00e9g\u00e2ts\\nsuppl\u00e9mentaires pendant le combat (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues)."
+	},
+	{
+		"key": "MSID_H_\u72fc\u9a0e\u58eb\u56e3\u5f8c\u99c6\u306e\u69cdR_SKWINFO",
+		"value": "\u3010Mobilit\u00e9 (Reste +1 ; \uff12 minimum)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u6b8b\u308a\uff0b\uff11\u3001\u6700\u4f4e\uff09_\uff12_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u6b8b\u308a\uff0b\uff11\u3001\u6700\u4f4e\uff09_\uff12_Data_v1003a_spring",
+		"value": "Apr\u00e8s une attaque, l'utilisation d'une aptitude\\nde soutien ou la destruction d'une structure,\\nl\u2019unit\u00e9 peut se d\u00e9placer du nombre de cases non\\nencore utilis\u00e9es pendant ce tour +1 (\uff12\\nminimum ; si l'unit\u00e9 a utilis\u00e9 une aptitude de\\nd\u00e9placement lui permettant de se t\u00e9l\u00e9porter,\\nelle peut se d\u00e9placer de \uff12 case(s)).\\n\\nL'unit\u00e9 se d\u00e9place en fonction de son type de\\nmouvement. Une fois par tour. Attaque ou\\nsoutien impossible. S'il y a plusieurs effets\\nsimilaires, seul le plus puissant s'applique. Apr\u00e8s\\nle d\u00e9placement, si une aptitude permettant\\nd'agir \u00e0 nouveau (comme \u00c9lan victorieux) devait\\nse d\u00e9clencher, Mobilit\u00e9 se d\u00e9clenchera apr\u00e8s\\nl'action conf\u00e9r\u00e9e. Le mouvement de base de\\nl'unit\u00e9 n'a pas d'effet sur le mouvement conf\u00e9r\u00e9.\\nLa t\u00e9l\u00e9portation (via des aptitudes comme\\nSauvetage) ne peut pas exc\u00e9der une distance\\n\u00e9quivalente au d\u00e9placement que l'unit\u00e9\\nr\u00e9aliserait avec l'effet normal de Mobilit\u00e9."
 	},
 	{
 		"key": "MSID_H_\u3053\u308c\u3082\u7b56\u306e\u3046\u2026\u30fb\u627f",
@@ -740,12 +796,36 @@
 		"value": "$aEn d\u00e9but de phase joueur ou ennemie, conf\u00e8re\\n\u3010Ralliement royal\u3011,\u3010Pouls initial\u3011\\net\u3010Mobilit\u00e9 (\uff11)\u3011\u00e0 l'unit\u00e9 et aux alli\u00e9s \u00e0 2 cases\\nou moins de l'unit\u00e9 pendant un tour.\\n\\nInflige Atq/Vit/R\u00e9s -9 aux ennemis et pour chaque\\ncaract\u00e9ristique (Atq/Vit/D\u00e9f/R\u00e9s), conf\u00e8re un\\nboost \u00e0 l'unit\u00e9 \u00e9gal au double du malus de l'unit\u00e9\\npendant le combat (les bonus de caract\u00e9ristiques\\nsont calcul\u00e9s s\u00e9par\u00e9ment), l'unit\u00e9 inflige 7 d\u00e9g\u00e2ts\\nsuppl\u00e9mentaires (aptitudes sp\u00e9ciales \u00e0 effet\\nde zone exclues), r\u00e9duit les d\u00e9g\u00e2ts des attaques\\nde l'ennemi de 7 (aptitudes sp\u00e9ciales \u00e0 effet\\nde zone exclues) et l'unit\u00e9 effectue une double\\nfrappe pendant le combat."
 	},
 	{
+		"key": "MSID_H_\u3053\u308c\u3082\u7b56\u306e\u3046\u2026\u30fb\u627f_SKWINFO",
+		"value": "\u3010Ralliement royal\u3011\\nMSKW_\u4e03\u8272\u306e\u53eb\u3073_Data_v1003a_spring\\n\u3010Pouls initial\u3011\\nMSKW_\u958b\u95e2\u306e\u9f13\u52d5_\u88dc\u8db3\u77ed_Data_v1003a_spring\\n\u3010Mobilit\u00e9 (\uff11)\u3011\\nMSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff11_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u4e03\u8272\u306e\u53eb\u3073_Data_v1003a_spring",
+		"value": "Conf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +5 \u00e0 l'unit\u00e9 pendant\\nle combat et si l'aptitude sp\u00e9ciale de l'unit\u00e9\\npeut \u00eatre activ\u00e9e en attaquant, conf\u00e8re\\ncompteur -X \u00e0 l'unit\u00e9 avant sa premi\u00e8re\\nattaque pendant le combat (X = 1 si l'unit\u00e9\\npeut d\u00e9clencher l'effet \u00ab l'unit\u00e9 attaque deux\\nfois \u00bb ou si la valeur max du compteur d'aptitude\\nsp\u00e9ciale de l'unit\u00e9 est r\u00e9duite lorsque l'activation\\ndes aptitudes sp\u00e9ciales est acc\u00e9l\u00e9r\u00e9e ; dans\\nle cas contraire, X = 2). (Valable pour ce tour\\nuniquement.)"
+	},
+	{
+		"key": "MSKW_\u958b\u95e2\u306e\u9f13\u52d5_\u88dc\u8db3\u77ed_Data_v1003a_spring",
+		"value": "Si l'aptitude sp\u00e9ciale de l'unit\u00e9 peut \u00eatre activ\u00e9e\\nen attaquant, conf\u00e8re compteur -X avant\\nla premi\u00e8re attaque de l'unit\u00e9 pendant le combat\\n(X = nombre d'effets Malus affectant l'ennemi,\\nmalus de caract\u00e9ristiques exclus ; 2 maximum).\\n(Pendant 1 tour.)"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff11_Data_v1003a_spring",
+		"value": "Apr\u00e8s une attaque, l'utilisation d'une aptitude\\nde soutien ou la destruction d'une structure,\\nl'unit\u00e9 peut se d\u00e9placer de \uff11 case(s).\\n(Une fois par tour. S'il y a plusieurs effets\\nsimilaires, seul le plus puissant s'applique.)"
+	},
+	{
 		"key": "MSID_H_\u53f1\u54a4\u6fc0\u52b1\u30fb\u627f",
 		"value": "$aEn d\u00e9but de phase joueur ou ennemie, conf\u00e8re\\ncompteur -1 par attaque pendant le combat\\n(s'il y a plusieurs effets similaires, seul le plus\\npuissant s'applique) et\u3010V\u00e9ritable invasion\u3011\\n\u00e0 l'unit\u00e9 et aux alli\u00e9s \u00e0 2 cases ou moins\\nde l'unit\u00e9 pendant un tour.\\n\\nInflige Atq/Vit/D\u00e9f/R\u00e9s -5 aux ennemis situ\u00e9s\\ndans une croix de 3\u00a0cases de long sur 3 de haut\\nayant pour centre l'unit\u00e9 pendant le combat.\\n\\nL'unit\u00e9 inflige 7 d\u00e9g\u00e2ts suppl\u00e9mentaires\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone incluses),\\nr\u00e9duit les d\u00e9g\u00e2ts des attaques de l'ennemi de 7\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone exclues),\\net r\u00e9duit de 50\u00a0% le pourcentage des aptitudes\\ndes ennemis (sauf aptitudes sp\u00e9ciales) qui\\nr\u00e9duisent les d\u00e9g\u00e2ts \u00e0 hauteur d'un certain\\npourcentage pendant le combat (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues), et si r\u00e9duire\\nde 10 la diff\u00e9rence de Vit n\u00e9cessaire pour r\u00e9aliser\\nune double frappe devait d\u00e9clencher une double\\nfrappe de l'unit\u00e9 (doubles frappes garanties\\nou annul\u00e9es exclues),\u3010Double puissant 100 %\u3011\\nse d\u00e9clenche pendant le combat.\\n\\n\u3010V\u00e9ritable invasion\u3011\\nL'unit\u00e9 peut se d\u00e9placer jusqu'\u00e0 3 cases sur\\nla m\u00eame ligne horizontale ou verticale sans\\n\u00eatre affect\u00e9e par des effets d'obstruction\\nde d\u00e9placement des aptitudes. (L'unit\u00e9 ne peut\\npas passer au travers des ennemis et des\\nterrains entravant le mouvement. Le mouvement\\nconf\u00e9r\u00e9 est consid\u00e9r\u00e9 comme une t\u00e9l\u00e9portation.)\\n\\n\u3010Double puissant 100 %\u3011\\nD\u00e9clenche une frappe suppl\u00e9mentaire\\ndirectement apr\u00e8s une double frappe standard\\nde l'unit\u00e9 et inflige des d\u00e9g\u00e2ts suppl\u00e9mentaires\\n\u00e0 hauteur de 100\u00a0% des d\u00e9g\u00e2ts de\\nl'attaque normale de l'unit\u00e9 (si l'unit\u00e9 ne peut pas\\nr\u00e9aliser une double frappe, cet effet se d\u00e9clenche\\nau moment o\u00f9 la double frappe standard aurait\\nlieu ; cet effet \u00e9tant trait\u00e9 comme une double\\nfrappe, les effets qui r\u00e9duisent les d\u00e9g\u00e2ts \u00e0\\nhauteur d'un certain pourcentage s'appliquent,\\nmais les effets emp\u00eachant les doubles frappes\\nou ceux permettant d'attaquer deux fois ne\\ns\u2019appliquent pas ; s'il y a plusieurs effets\\nsimilaires, seul le plus puissant s'applique)."
 	},
 	{
 		"key": "MSID_H_\u53f1\u54a4\u6fc0\u52b1\u30fb\u627f_NOSKW",
 		"value": "$aEn d\u00e9but de phase joueur ou ennemie, conf\u00e8re\\ncompteur -1 par attaque pendant le combat\\n(s'il y a plusieurs effets similaires, seul le plus\\npuissant s'applique) et\u3010V\u00e9ritable invasion\u3011\\n\u00e0 l'unit\u00e9 et aux alli\u00e9s \u00e0 2 cases ou moins\\nde l'unit\u00e9 pendant un tour.\\n\\nInflige Atq/Vit/D\u00e9f/R\u00e9s -5 aux ennemis situ\u00e9s\\ndans une croix de 3\u00a0cases de long sur 3 de haut\\nayant pour centre l'unit\u00e9 pendant le combat.\\n\\nL'unit\u00e9 inflige 7 d\u00e9g\u00e2ts suppl\u00e9mentaires\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone incluses),\\nr\u00e9duit les d\u00e9g\u00e2ts des attaques de l'ennemi de 7\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone exclues),\\net r\u00e9duit de 50\u00a0% le pourcentage des aptitudes\\ndes ennemis (sauf aptitudes sp\u00e9ciales) qui\\nr\u00e9duisent les d\u00e9g\u00e2ts \u00e0 hauteur d'un certain\\npourcentage pendant le combat (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues), et si r\u00e9duire\\nde 10 la diff\u00e9rence de Vit n\u00e9cessaire pour r\u00e9aliser\\nune double frappe devait d\u00e9clencher une double\\nfrappe de l'unit\u00e9 (doubles frappes garanties\\nou annul\u00e9es exclues),\u3010Double puissant 100 %\u3011\\nse d\u00e9clenche pendant le combat."
+	},
+	{
+		"key": "MSID_H_\u53f1\u54a4\u6fc0\u52b1\u30fb\u627f_SKWINFO",
+		"value": "\u3010V\u00e9ritable invasion\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1003a_spring\\n\u3010Double puissant 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u771f\u7a81\u6483_Data_v1003a_spring",
+		"value": "L'unit\u00e9 peut se d\u00e9placer jusqu'\u00e0 3 cases sur\\nla m\u00eame ligne horizontale ou verticale sans\\n\u00eatre affect\u00e9e par des effets d'obstruction\\nde d\u00e9placement des aptitudes. (L'unit\u00e9 ne peut\\npas passer au travers des ennemis et des\\nterrains entravant le mouvement. Le mouvement\\nconf\u00e9r\u00e9 est consid\u00e9r\u00e9 comme une t\u00e9l\u00e9portation.)"
 	},
 	{
 		"key": "MSID_H_\u6625\u96f7\u306e\u6226\u795e\u306e\u69cd",
@@ -760,12 +840,40 @@
 		"value": "$aAcc\u00e9l\u00e8re l'activation des aptitudes sp\u00e9ciales\\n(compteur -1).\\n\\nSi la Vit de l'unit\u00e9 est compar\u00e9e \u00e0 celle d'un\\nennemi ou d'un alli\u00e9 pour une autre aptitude,\\nconf\u00e8re Vit +7 \u00e0 l'unit\u00e9 le temps de la\\ncomparaison (la Vit r\u00e9elle n'est pas affect\u00e9e).\\n\\nEn d\u00e9but de phase joueur ou ennemie, conf\u00e8re\\nAtq/Vit +6,\u3010Double pouls\u3011et\u3010Esquive\u3011\\n\u00e0 l'unit\u00e9 et aux alli\u00e9s \u00e0 2\u00a0cases ou moins de l'unit\u00e9\\npendant un tour.\\n\\nConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +15 \u00e0 l'unit\u00e9, l'unit\u00e9\\ninflige 25\u00a0d\u00e9g\u00e2ts suppl\u00e9mentaires (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues), r\u00e9duit les\\nd\u00e9g\u00e2ts des attaques de l'ennemi de 15 (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues), et r\u00e9duit\\nde 50\u00a0% le pourcentage des aptitudes des\\nennemis (sauf aptitudes sp\u00e9ciales) qui r\u00e9duisent\\nles d\u00e9g\u00e2ts \u00e0 hauteur d'un certain pourcentage\\npendant le combat (aptitudes sp\u00e9ciales \u00e0 effet\\nde zone exclues).\\n\\nEffet\u00a0:\u3010Dague \uff17\u3011"
 	},
 	{
+		"key": "MSID_H_\u9b54\u5668\u30fb\u6625\u98a8\u306e\u65cb\u5203_SKWINFO",
+		"value": "\u3010Double pouls\u3011\\nMSKW_\u8ffd\u6483\u306e\u9f13\u52d5_Data_v1003a_spring\\n\u3010Esquive\u3011\\nMSKW_\u56de\u907f_\u77ed_Data_v1003a_spring\\n\u3010Dague \uff17\u3011\\nMSKW_\u6697\u5668_\uff17_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u8ffd\u6483\u306e\u9f13\u52d5_Data_v1003a_spring",
+		"value": "Conf\u00e8re compteur -2 \u00e0 l'unit\u00e9 avant sa premi\u00e8re\\ndouble frappe pendant le combat."
+	},
+	{
+		"key": "MSKW_\u56de\u907f_\u77ed_Data_v1003a_spring",
+		"value": "Si Vit de l'unit\u00e9 > Vit de l'ennemi, r\u00e9duit les\\nd\u00e9g\u00e2ts des attaques pendant le combat et\\ndes aptitudes sp\u00e9ciales \u00e0 effet de zone d'un\\npourcentage \u00e9gal \u00e0 4x la diff\u00e9rence (40\u00a0%\\nmaximum, aptitudes sp\u00e9ciales des striges\\nexclues)."
+	},
+	{
+		"key": "MSKW_\u6697\u5668_\uff17_Data_v1003a_spring",
+		"value": "Apr\u00e8s le combat, si l'unit\u00e9 a attaqu\u00e9, inflige\\nD\u00e9f/R\u00e9s -\uff17 \u00e0 la cible et aux ennemis \u00e0\\n2 cases ou moins de la cible jusqu'\u00e0 la fin de\\nleur phase."
+	},
+	{
 		"key": "MSID_H_\u6625\u6681\u306e\u512a\u3057\u304d\u5149",
 		"value": "$aAcc\u00e9l\u00e8re l'activation des aptitudes sp\u00e9ciales\\n(compteur -1).\\n\\nEn d\u00e9but de phase joueur ou ennemie, conf\u00e8re\\n\u3010Empathie\u3011\u00e0 l'unit\u00e9 et aux alli\u00e9s \u00e0 2 cases\\nou moins de l'unit\u00e9 pendant un tour.\\n\\nApr\u00e8s l'activation des effets se d\u00e9clenchant en\\nd\u00e9but de tour en phase joueur et ennemie (sauf\\ndans les duels d'invocateurs), pour l'unit\u00e9 et les\\nalli\u00e9s \u00e0 2 cases ou moins de l'unit\u00e9, convertit les\\nmalus de caract\u00e9ristiques en bonus, et neutralise\\ndeux effets de malus (ne s'applique pas aux\\neffets de malus s'appliquant en m\u00eame temps\u00a0;\\nneutralise les premiers effets de malus de la liste\\nd'effets actifs affectant l'unit\u00e9 ou l'alli\u00e9).\\n\\nConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +15 \u00e0 l'unit\u00e9, r\u00e9duit les\\nd\u00e9g\u00e2ts des attaques de l'ennemi de 15 (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues) et inflige des\\nd\u00e9g\u00e2ts suppl\u00e9mentaires \u00e9quivalents \u00e0 la valeur\\nmaximale du compteur d'aptitude sp\u00e9ciale\\nde l'unit\u00e9 \u00d712 lorsque l'aptitude sp\u00e9ciale se\\nd\u00e9clenche pendant le combat (aptitudes sp\u00e9ciales\\n\u00e0 effet de zone exclues).\\n\\nL'unit\u00e9 peut utiliser le\u3010Style\u3011suivant\u00a0:\\n\u2015\u2015\u2015\u2015 Style Aube vernale \u2015\u2015\u2015\u2015\\nL'unit\u00e9 peut attaquer les ennemis \u00e0 3\u00a0cases\\nde distance (l'unit\u00e9 ne peut pas attaquer\\nles ennemis \u00e0 2\u00a0cases de distance).\\n\\nL'unit\u00e9 inflige 10 d\u00e9g\u00e2ts suppl\u00e9mentaires et\\nd\u00e9sactive les effets des aptitudes de l'ennemi\\n(sauf aptitudes sp\u00e9ciales) qui r\u00e9duisent les d\u00e9g\u00e2ts\\n\u00e0 hauteur d'un certain pourcentage lorsque\\nl'aptitude sp\u00e9ciale de l'unit\u00e9 se d\u00e9clenche\\npendant le combat (sauf en cas de d\u00e9g\u00e2ts inflig\u00e9s\\npar des aptitudes sp\u00e9ciales \u00e0 effet de zone).\\n\\nL'unit\u00e9 ne peut pas traverser les cases \u00e0 3\u00a0cases\\nou moins d'un ennemi ayant d\u00e9clench\u00e9 l'effet\\nMuraille (n'affecte pas les unit\u00e9s dot\u00e9es de\\nl'aptitude Passage). L'unit\u00e9 subit une riposte\\nsi l'une des conditions suivantes est remplie\u00a0:\\nl'ennemi est une unit\u00e9 en armure avec une port\u00e9e\\nde 2 ou l'ennemi peut riposter peu importe la\\ndistance \u00e0 laquelle se trouve l'unit\u00e9.\\n\\nLes effets de d\u00e9placement d'apr\u00e8s combat n'ont\\npas lieu. La port\u00e9e de l'effet d'aptitude est\\nconsid\u00e9r\u00e9e comme \u00e9tant de 2. Ce style ne peut\\n\u00eatre utilis\u00e9 qu'une fois par tour.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n\\n\u3010Empathie\u3011\\nConf\u00e8re un boost d'Atq/Vit/D\u00e9f/R\u00e9s \u00e0 l'unit\u00e9\\n\u00e9quivalent au nombre de types d'effets de boost,\\nbonus de caract\u00e9ristiques exclus, et d'effets de\\nmalus, malus de caract\u00e9ristiques exclus, affectant\\nl'\u00e9quipe du joueur et l'\u00e9quipe ennemie pendant\\nle combat (7 maximum).\\n\\n\u3010Style\u3011\\nChangez de style en utilisant le bouton \u00ab Style \u00bb\\nen bas de l'\u00e9cran.\\n\\nLe style d'une unit\u00e9 est actif uniquement lorsque\\ncette unit\u00e9 est en train d'agir. L'utilisation du\\nstyle est d\u00e9sactiv\u00e9e quand l'unit\u00e9 est d\u00e9ploy\u00e9e\\navec Duo ou qu'elle est \u00e9quip\u00e9e de plusieurs\\naptitudes ayant un style."
 	},
 	{
 		"key": "MSID_H_\u6625\u6681\u306e\u512a\u3057\u304d\u5149_NOSKW",
 		"value": "$aAcc\u00e9l\u00e8re l'activation des aptitudes sp\u00e9ciales\\n(compteur -1).\\n\\nEn d\u00e9but de phase joueur ou ennemie, conf\u00e8re\\n\u3010Empathie\u3011\u00e0 l'unit\u00e9 et aux alli\u00e9s \u00e0 2 cases\\nou moins de l'unit\u00e9 pendant un tour.\\n\\nApr\u00e8s l'activation des effets se d\u00e9clenchant en\\nd\u00e9but de tour en phase joueur et ennemie (sauf\\ndans les duels d'invocateurs), pour l'unit\u00e9 et les\\nalli\u00e9s \u00e0 2 cases ou moins de l'unit\u00e9, convertit les\\nmalus de caract\u00e9ristiques en bonus, et neutralise\\ndeux effets de malus (ne s'applique pas aux\\neffets de malus s'appliquant en m\u00eame temps\u00a0;\\nneutralise les premiers effets de malus de la liste\\nd'effets actifs affectant l'unit\u00e9 ou l'alli\u00e9).\\n\\nConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +15 \u00e0 l'unit\u00e9, r\u00e9duit les\\nd\u00e9g\u00e2ts des attaques de l'ennemi de 15 (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues) et inflige des\\nd\u00e9g\u00e2ts suppl\u00e9mentaires \u00e9quivalents \u00e0 la valeur\\nmaximale du compteur d'aptitude sp\u00e9ciale\\nde l'unit\u00e9 \u00d712 lorsque l'aptitude sp\u00e9ciale se\\nd\u00e9clenche pendant le combat (aptitudes sp\u00e9ciales\\n\u00e0 effet de zone exclues).\\n\\nL'unit\u00e9 peut utiliser le\u3010Style\u3011suivant\u00a0:\\n\u2015\u2015\u2015\u2015 Style Aube vernale \u2015\u2015\u2015\u2015\\nL'unit\u00e9 peut attaquer les ennemis \u00e0 3\u00a0cases\\nde distance (l'unit\u00e9 ne peut pas attaquer\\nles ennemis \u00e0 2\u00a0cases de distance).\\n\\nL'unit\u00e9 inflige 10 d\u00e9g\u00e2ts suppl\u00e9mentaires et\\nd\u00e9sactive les effets des aptitudes de l'ennemi\\n(sauf aptitudes sp\u00e9ciales) qui r\u00e9duisent les d\u00e9g\u00e2ts\\n\u00e0 hauteur d'un certain pourcentage lorsque\\nl'aptitude sp\u00e9ciale de l'unit\u00e9 se d\u00e9clenche\\npendant le combat (sauf en cas de d\u00e9g\u00e2ts inflig\u00e9s\\npar des aptitudes sp\u00e9ciales \u00e0 effet de zone).\\n\\nL'unit\u00e9 ne peut pas traverser les cases \u00e0 3\u00a0cases\\nou moins d'un ennemi ayant d\u00e9clench\u00e9 l'effet\\nMuraille (n'affecte pas les unit\u00e9s dot\u00e9es de\\nl'aptitude Passage). L'unit\u00e9 subit une riposte\\nsi l'une des conditions suivantes est remplie\u00a0:\\nl'ennemi est une unit\u00e9 en armure avec une port\u00e9e\\nde 2 ou l'ennemi peut riposter peu importe la\\ndistance \u00e0 laquelle se trouve l'unit\u00e9.\\n\\nLes effets de d\u00e9placement d'apr\u00e8s combat n'ont\\npas lieu. La port\u00e9e de l'effet d'aptitude est\\nconsid\u00e9r\u00e9e comme \u00e9tant de 2. Ce style ne peut\\n\u00eatre utilis\u00e9 qu'une fois par tour.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
+	},
+	{
+		"key": "MSID_H_\u6625\u6681\u306e\u512a\u3057\u304d\u5149_SKWINFO",
+		"value": "\u3010Empathie\u3011\\nMSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1003a_spring\\n\u3010Style\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1003a_spring",
+		"value": "Conf\u00e8re un boost d'Atq/Vit/D\u00e9f/R\u00e9s \u00e0 l'unit\u00e9\\n\u00e9quivalent au nombre de types d'effets de boost,\\nbonus de caract\u00e9ristiques exclus, et d'effets de\\nmalus, malus de caract\u00e9ristiques exclus, affectant\\nl'\u00e9quipe du joueur et l'\u00e9quipe ennemie pendant\\nle combat (7 maximum)."
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1003a_spring",
+		"value": "Changez de style en utilisant le bouton \u00ab Style \u00bb\\nen bas de l'\u00e9cran.\\n\\nLe style d'une unit\u00e9 est actif uniquement lorsque\\ncette unit\u00e9 est en train d'agir. L'utilisation du\\nstyle est d\u00e9sactiv\u00e9e quand l'unit\u00e9 est d\u00e9ploy\u00e9e\\navec Duo ou qu'elle est \u00e9quip\u00e9e de plusieurs\\naptitudes ayant un style."
 	},
 	{
 		"key": "MSID_H_\u6625\u514e\u306e\u5375",
@@ -776,12 +884,20 @@
 		"value": "$aEn d\u00e9but de phase joueur ou ennemie, conf\u00e8re\\nAtq/R\u00e9s +6,\u3010Pouls pr\u00e9vention\u3011et l'effet suivant\\n\u00e0 l'unit\u00e9 et aux alli\u00e9s \u00e0 2 cases ou moins de l'unit\u00e9\\npendant un tour\u00a0: \u00ab\u00a0les bonus dont l'ennemi\\nb\u00e9n\u00e9ficie sont annul\u00e9s pendant le combat\u00a0\u00bb.\\n\\nConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +5 \u00e0 l'unit\u00e9, l'unit\u00e9\\ninflige 20 d\u00e9g\u00e2ts suppl\u00e9mentaires (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues), et r\u00e9duit\\nles d\u00e9g\u00e2ts des attaques de l'ennemi de 10\\npendant le combat (aptitudes sp\u00e9ciales \u00e0 effet\\nde zone exclues)."
 	},
 	{
+		"key": "MSID_H_\u6625\u514e\u306e\u5375_SKWINFO",
+		"value": "\u3010Pouls pr\u00e9vention\u3011\\nMSKW_\u521d\u6483\u306e\u9f13\u52d5_Data_v1003a_spring"
+	},
+	{
 		"key": "MSID_H_\u6625\u514e\u306e\u5375\uff0b",
 		"value": "$aEn d\u00e9but de phase joueur ou ennemie, conf\u00e8re\\nAtq/R\u00e9s +6,\u3010Pouls pr\u00e9vention\u3011et l'effet suivant\\n\u00e0 l'unit\u00e9 et aux alli\u00e9s \u00e0 2 cases ou moins de l'unit\u00e9\\npendant un tour\u00a0: \u00ab\u00a0les bonus dont l'ennemi\\nb\u00e9n\u00e9ficie sont annul\u00e9s pendant le combat\u00a0\u00bb.\\n\\nConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +5 \u00e0 l'unit\u00e9, l'unit\u00e9\\ninflige 20 d\u00e9g\u00e2ts suppl\u00e9mentaires (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues), et r\u00e9duit\\nles d\u00e9g\u00e2ts des attaques de l'ennemi de 10\\npendant le combat (aptitudes sp\u00e9ciales \u00e0 effet\\nde zone exclues).\\n\\n\u3010Pouls pr\u00e9vention\u3011\\nConf\u00e8re compteur -1 \u00e0 l'unit\u00e9 avant sa premi\u00e8re\\nattaque pendant le combat."
 	},
 	{
 		"key": "MSID_H_\u6625\u514e\u306e\u5375\uff0b_NOSKW",
 		"value": "$aEn d\u00e9but de phase joueur ou ennemie, conf\u00e8re\\nAtq/R\u00e9s +6,\u3010Pouls pr\u00e9vention\u3011et l'effet suivant\\n\u00e0 l'unit\u00e9 et aux alli\u00e9s \u00e0 2 cases ou moins de l'unit\u00e9\\npendant un tour\u00a0: \u00ab\u00a0les bonus dont l'ennemi\\nb\u00e9n\u00e9ficie sont annul\u00e9s pendant le combat\u00a0\u00bb.\\n\\nConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +5 \u00e0 l'unit\u00e9, l'unit\u00e9\\ninflige 20 d\u00e9g\u00e2ts suppl\u00e9mentaires (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues), et r\u00e9duit\\nles d\u00e9g\u00e2ts des attaques de l'ennemi de 10\\npendant le combat (aptitudes sp\u00e9ciales \u00e0 effet\\nde zone exclues)."
+	},
+	{
+		"key": "MSID_H_\u6625\u514e\u306e\u5375\uff0b_SKWINFO",
+		"value": "\u3010Pouls pr\u00e9vention\u3011\\nMSKW_\u521d\u6483\u306e\u9f13\u52d5_Data_v1003a_spring"
 	},
 	{
 		"key": "MSID_H_\u771f\u77ac\u6bba",
@@ -792,12 +908,28 @@
 		"value": "$aSi l'aptitude sp\u00e9ciale se d\u00e9clenche, augmente\\nles d\u00e9g\u00e2ts d'une valeur \u00e9gale \u00e0 la Vit ou la D\u00e9f\\nde l'ennemi en fonction de celle qui est la plus\\n\u00e9lev\u00e9e.\\n\\nPour la premi\u00e8re attaque de l'unit\u00e9 pendant le\\ncombat, si les d\u00e9g\u00e2ts inflig\u00e9s avant le calcul de\\nla r\u00e9duction de d\u00e9g\u00e2ts < PV de l'ennemi -1,\\nles d\u00e9g\u00e2ts avant la r\u00e9duction de d\u00e9g\u00e2ts sont\\n\u00e9quivalents aux PV de l'ennemi -1 (certains\\nennemis exclus, tels que les striges).\\n\\nR\u00e9duit les d\u00e9g\u00e2ts des attaques de l'ennemi\\nde 40\u00a0% (aptitudes sp\u00e9ciales \u00e0 effet de zone\\nexclues), d\u00e9sactive les aptitudes de tous les\\nennemis \u00e0 l'exception de l'ennemi en combat\\net neutralise les effets qui infligent compteur +X\\n\u00e0 l'unit\u00e9 pendant le combat, et si r\u00e9duire de 10\\nla diff\u00e9rence de Vit n\u00e9cessaire pour r\u00e9aliser une\\ndouble frappe devait d\u00e9clencher une double\\nfrappe de l'unit\u00e9 (doubles frappes garanties ou\\nannul\u00e9es exclues),\u3010Double puissant 100 %\u3011\\nse d\u00e9clenche.\\n\\nEn d\u00e9but de tour, conf\u00e8re la valeur de l'Atq/Vit\\nde\u3010Grand talent\u3011+2 \u00e0 l'unit\u00e9 et aux alli\u00e9s\\nsitu\u00e9s dans une croix de 3 cases de long sur 3\\nde haut ayant pour centre l'unit\u00e9.\\n\\nApr\u00e8s le combat, si l'aptitude sp\u00e9ciale de l'unit\u00e9\\ns'est d\u00e9clench\u00e9e, conf\u00e8re la valeur de l'Atq/Vit\\nde\u3010Grand talent\u3011+4 \u00e0 l'unit\u00e9 et aux alli\u00e9s\\nsitu\u00e9s dans une croix de 3 cases de long sur 3\\nde haut ayant pour centre l'unit\u00e9.\\n\\n(Cette aptitude conf\u00e8re un maximum\\nde\u3010Grand talent\u3011+20 \u00e0 l'unit\u00e9\\net\u3010Grand talent\u3011+10 aux alli\u00e9s.)"
 	},
 	{
+		"key": "MSID_H_\u771f\u77ac\u6bba_SKWINFO",
+		"value": "\u3010Double puissant 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1003a_spring\\n\u3010Grand talent\u3011\\nMSKW_\u5927\u5668_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1003a_spring",
+		"value": "Ajoute la valeur de Grand talent (+X) \u00e0 des\\ncaract\u00e9ristiques sp\u00e9cifi\u00e9es (jusqu'\u00e0 la fin\\ndu combat ; la valeur maximale de X est\\nd\u00e9termin\u00e9e par la caract\u00e9ristique atteignant\\nla limite de 99, chaque caract\u00e9ristique est\\ncalcul\u00e9e s\u00e9par\u00e9ment et ne peut exc\u00e9der la\\nvaleur maximale pour chaque aptitude ; les\\naugmentations de caract\u00e9ristiques ne sont pas\\nconsid\u00e9r\u00e9es comme des effets de boost)."
+	},
+	{
 		"key": "MSID_H_\u5929\u7a79\u30fb\u9b3c\u6ca1",
 		"value": "$aActive\u3010Mobilit\u00e9 (dist. +1 ; \uff14 maximum)\u3011.\\n\\nSi l'unit\u00e9 initie le combat ou si un alli\u00e9 se trouve\\ndans une croix de 3\u00a0cases de long sur 3 de haut\\nayant pour centre l'unit\u00e9, conf\u00e8re Atq/D\u00e9f +10\\n\u00e0 l'unit\u00e9, l'unit\u00e9 inflige X \u00d74 d\u00e9g\u00e2ts\\nsuppl\u00e9mentaires (aptitudes sp\u00e9ciales \u00e0 effet\\nde zone exclues), et r\u00e9duit les d\u00e9g\u00e2ts de\\nla premi\u00e8re attaque de l'ennemi de X \u00d73 pendant\\nle combat (de fa\u00e7on g\u00e9n\u00e9rale, la \u00ab\u00a0premi\u00e8re\\nattaque\u00a0\u00bb se r\u00e9f\u00e8re uniquement \u00e0 la premi\u00e8re\\nfrappe\u00a0; pour les effets qui conf\u00e8rent \u00ab\u00a0l'unit\u00e9\\nattaque deux fois\u00a0\u00bb, se r\u00e9f\u00e8re \u00e0 la premi\u00e8re\\net la deuxi\u00e8me frappe\u00a0; X = nombre d'alli\u00e9s\\nsitu\u00e9s dans une croix de 3\u00a0cases de long sur 3\\nde haut ayant pour centre l'unit\u00e9\u00a0; 3\u00a0maximum).\\n\\n\u3010Mobilit\u00e9 (dist. +1 ; \uff14 maximum)\u3011\\nApr\u00e8s une attaque, l'utilisation d'une aptitude\\nde soutien ou la destruction d'une structure,\\nl'unit\u00e9 peut se d\u00e9placer du nombre de cases\\nparcourues depuis le point de d\u00e9part jusqu'au\\npoint d'arriv\u00e9e par l'unit\u00e9 avant d'avoir r\u00e9alis\u00e9\\nl'action ci-dessus +1 (\uff14 maximum).\\n\\nL'unit\u00e9 se d\u00e9place en fonction de son type de\\nmouvement. Une fois par tour. Attaque ou\\nsoutien impossible. S'il y a plusieurs effets\\nsimilaires, seul le plus puissant s'applique. Apr\u00e8s\\nle d\u00e9placement, si une aptitude permettant\\nd'agir \u00e0 nouveau (comme \u00c9lan victorieux) devait\\nse d\u00e9clencher, Mobilit\u00e9 se d\u00e9clenchera apr\u00e8s\\nl'action conf\u00e9r\u00e9e. Le mouvement de base de\\nl'unit\u00e9 n'a pas d'effet sur le mouvement conf\u00e9r\u00e9.\\nLa t\u00e9l\u00e9portation (via des aptitudes comme\\nSauvetage) ne peut pas exc\u00e9der une distance\\n\u00e9quivalente au d\u00e9placement que l'unit\u00e9\\nr\u00e9aliserait avec l'effet normal de Mobilit\u00e9."
 	},
 	{
 		"key": "MSID_H_\u5929\u7a79\u30fb\u9b3c\u6ca1_NOSKW",
 		"value": "$aActive\u3010Mobilit\u00e9 (dist. +1 ; \uff14 maximum)\u3011.\\n\\nSi l'unit\u00e9 initie le combat ou si un alli\u00e9 se trouve\\ndans une croix de 3\u00a0cases de long sur 3 de haut\\nayant pour centre l'unit\u00e9, conf\u00e8re Atq/D\u00e9f +10\\n\u00e0 l'unit\u00e9, l'unit\u00e9 inflige X \u00d74 d\u00e9g\u00e2ts\\nsuppl\u00e9mentaires (aptitudes sp\u00e9ciales \u00e0 effet\\nde zone exclues), et r\u00e9duit les d\u00e9g\u00e2ts de\\nla premi\u00e8re attaque de l'ennemi de X \u00d73 pendant\\nle combat (de fa\u00e7on g\u00e9n\u00e9rale, la \u00ab\u00a0premi\u00e8re\\nattaque\u00a0\u00bb se r\u00e9f\u00e8re uniquement \u00e0 la premi\u00e8re\\nfrappe\u00a0; pour les effets qui conf\u00e8rent \u00ab\u00a0l'unit\u00e9\\nattaque deux fois\u00a0\u00bb, se r\u00e9f\u00e8re \u00e0 la premi\u00e8re\\net la deuxi\u00e8me frappe\u00a0; X = nombre d'alli\u00e9s\\nsitu\u00e9s dans une croix de 3\u00a0cases de long sur 3\\nde haut ayant pour centre l'unit\u00e9\u00a0; 3\u00a0maximum)."
+	},
+	{
+		"key": "MSID_H_\u5929\u7a79\u30fb\u9b3c\u6ca1_SKWINFO",
+		"value": "\u3010Mobilit\u00e9 (dist. +1 ; \uff14 maximum)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\uff14_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\uff14_Data_v1003a_spring",
+		"value": "Apr\u00e8s une attaque, l'utilisation d'une aptitude\\nde soutien ou la destruction d'une structure,\\nl'unit\u00e9 peut se d\u00e9placer du nombre de cases\\nparcourues depuis le point de d\u00e9part jusqu'au\\npoint d'arriv\u00e9e par l'unit\u00e9 avant d'avoir r\u00e9alis\u00e9\\nl'action ci-dessus +1 (\uff14 maximum).\\n\\nL'unit\u00e9 se d\u00e9place en fonction de son type de\\nmouvement. Une fois par tour. Attaque ou\\nsoutien impossible. S'il y a plusieurs effets\\nsimilaires, seul le plus puissant s'applique. Apr\u00e8s\\nle d\u00e9placement, si une aptitude permettant\\nd'agir \u00e0 nouveau (comme \u00c9lan victorieux) devait\\nse d\u00e9clencher, Mobilit\u00e9 se d\u00e9clenchera apr\u00e8s\\nl'action conf\u00e9r\u00e9e. Le mouvement de base de\\nl'unit\u00e9 n'a pas d'effet sur le mouvement conf\u00e9r\u00e9.\\nLa t\u00e9l\u00e9portation (via des aptitudes comme\\nSauvetage) ne peut pas exc\u00e9der une distance\\n\u00e9quivalente au d\u00e9placement que l'unit\u00e9\\nr\u00e9aliserait avec l'effet normal de Mobilit\u00e9."
 	},
 	{
 		"key": "MSID_H_\u771f\u6708\u306e\u8155\u8f2a",
@@ -808,12 +940,32 @@
 		"value": "$aActive\u3010Mobilit\u00e9 (dist. ; \uff13 max. ; \uff11 min.)\u3011.\\n\\nEn d\u00e9but de tour et apr\u00e8s l'action de l'unit\u00e9\\n(et apr\u00e8s Mobilit\u00e9 si celle-ci se d\u00e9clenche),\\ninflige Vit/R\u00e9s -7,\u3010Panique\u3011, et un malus\\nqui neutralise l'effet suivant de l'aptitude (sauf\\naptitudes sp\u00e9ciales) aux ennemis les plus proches\\net aux ennemis \u00e0 2 cases ou moins de ces\\nderniers jusqu'\u00e0 la fin de leur phase\u00a0: \u00ab\u00a0l'unit\u00e9\\nsurvit \u00e0 un coup mortel avec 1 PV restant\u00a0\u00bb.\\n\\nInflige Atq/Vit/R\u00e9s -5 \u00e0 l'ennemi, r\u00e9duit les d\u00e9g\u00e2ts\\ndes attaques de l'ennemi de 7 (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues), et neutralise\\nles effets qui garantissent \u00e0 l'ennemi de r\u00e9aliser\\ndes doubles frappes ou emp\u00eachent l'unit\u00e9 d'en\\nr\u00e9aliser pendant le combat, et si l'aptitude\\nsp\u00e9ciale se d\u00e9clenche, inflige des d\u00e9g\u00e2ts\\nsuppl\u00e9mentaires \u00e0 hauteur de X\u00a0% de la Vit\\nou de la R\u00e9s de l'ennemi en fonction de celle\\nqui est la plus \u00e9lev\u00e9e (X = 20 + valeur maximale\\ndu compteur d'aptitude sp\u00e9ciale de l'unit\u00e9 \u00d710\u00a0;\\naptitudes sp\u00e9ciales \u00e0 effet de zone exclues).\\n\\nSi l'aptitude sp\u00e9ciale de l'unit\u00e9 peut \u00eatre activ\u00e9e\\nen attaquant, conf\u00e8re compteur -Y \u00e0 l'unit\u00e9 avant\\nsa premi\u00e8re attaque et compteur -Z \u00e0 l'unit\u00e9\\navant sa premi\u00e8re double frappe pendant le\\ncombat (Y = nombre d'effets de boost affectant\\nl'unit\u00e9, bonus de caract\u00e9ristiques exclus,\\nmax = valeur du compteur d'aptitude sp\u00e9ciale\\nde l'unit\u00e9 au d\u00e9but du combat\u00a0; Z = nombre\\nd'effets de boost affectant l'unit\u00e9, bonus de\\ncaract\u00e9ristiques exclus, - la valeur du compteur\\nd'aptitude sp\u00e9ciale de l'unit\u00e9 au d\u00e9but du\\ncombat\u00a0; 0\u00a0minimum)."
 	},
 	{
+		"key": "MSID_H_\u771f\u6708\u306e\u8155\u8f2a_SKWINFO",
+		"value": "\u3010Mobilit\u00e9 (dist. ; \uff13 max. ; \uff11 min.)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1003a_spring\\n\u3010Panique\u3011\\nMSKW_\u30d1\u30cb\u30c3\u30af_\u77ed_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1003a_spring",
+		"value": "Apr\u00e8s une attaque, l'utilisation d'une aptitude\\nde soutien ou la destruction d'une structure,\\nl'unit\u00e9 peut se d\u00e9placer du nombre de cases\\nparcourues depuis le point de d\u00e9part jusqu'au\\npoint d'arriv\u00e9e par l'unit\u00e9 avant d'agir\\n(\uff13 maximum ; \uff11 minimum ;\\nsi l'unit\u00e9 a utilis\u00e9 une aptitude de d\u00e9placement\\nlui permettant de se t\u00e9l\u00e9porter, elle peut\\nse d\u00e9placer de \uff11 case(s))."
+	},
+	{
+		"key": "MSKW_\u30d1\u30cb\u30c3\u30af_\u77ed_Data_v1003a_spring",
+		"value": "Convertit les bonus de l'unit\u00e9 en malus."
+	},
+	{
 		"key": "MSID_H_\u7f60\u89e3\u9664\u30fb\u6d41\u8a00",
 		"value": "$aEn d\u00e9but de tour et apr\u00e8s l'action de l'unit\u00e9\\n(et apr\u00e8s Mobilit\u00e9 si celle-ci se d\u00e9clenche),\\ninflige Vit/D\u00e9f -7, et\u3010Discorde\u3011aux ennemis\\nles plus proches et aux ennemis \u00e0 2 cases ou\\nmoins de ces derniers jusqu'\u00e0 la fin de leur phase.\\n\\nInflige Vit/D\u00e9f -4 aux ennemis, l'unit\u00e9 inflige 15\\nd\u00e9g\u00e2ts suppl\u00e9mentaires (aptitudes sp\u00e9ciales\\n\u00e0 effet de zone exclues), et r\u00e9duit les d\u00e9g\u00e2ts\\nde la premi\u00e8re attaque de l'ennemi de 7 pendant\\nle combat (de fa\u00e7on g\u00e9n\u00e9rale, la \u00ab\u00a0premi\u00e8re\\nattaque\u00a0\u00bb se r\u00e9f\u00e8re uniquement \u00e0 la premi\u00e8re\\nfrappe\u00a0; pour les effets qui conf\u00e8rent \u00ab\u00a0l'unit\u00e9\\nattaque deux fois\u00a0\u00bb, se r\u00e9f\u00e8re \u00e0 la premi\u00e8re\\net la deuxi\u00e8me frappe).\\n\\nLors d'une attaque dans le mode Raid c\u00e9leste,\\nsi l'unit\u00e9 s'arr\u00eate sur un pi\u00e8ge \u00e9clair ou lourd,\\nl'effet du pi\u00e8ge est annul\u00e9\u00a0; si l'unit\u00e9 s'arr\u00eate\\nsur un pi\u00e8ge maudit, sa condition d'activation\\nest r\u00e9duite de 10\u00a0PV.\\n\\n\u3010Discorde\u3011\\nInflige Atq/Vit/D\u00e9f/R\u00e9s -X \u00e0 l'unit\u00e9 pendant\\nle combat (X = 2 + nombre d'alli\u00e9s situ\u00e9s\\n\u00e0 2 cases ou moins de l'unit\u00e9 ; 5 maximum)."
 	},
 	{
 		"key": "MSID_H_\u7f60\u89e3\u9664\u30fb\u6d41\u8a00_NOSKW",
 		"value": "$aEn d\u00e9but de tour et apr\u00e8s l'action de l'unit\u00e9\\n(et apr\u00e8s Mobilit\u00e9 si celle-ci se d\u00e9clenche),\\ninflige Vit/D\u00e9f -7, et\u3010Discorde\u3011aux ennemis\\nles plus proches et aux ennemis \u00e0 2 cases ou\\nmoins de ces derniers jusqu'\u00e0 la fin de leur phase.\\n\\nInflige Vit/D\u00e9f -4 aux ennemis, l'unit\u00e9 inflige 15\\nd\u00e9g\u00e2ts suppl\u00e9mentaires (aptitudes sp\u00e9ciales\\n\u00e0 effet de zone exclues), et r\u00e9duit les d\u00e9g\u00e2ts\\nde la premi\u00e8re attaque de l'ennemi de 7 pendant\\nle combat (de fa\u00e7on g\u00e9n\u00e9rale, la \u00ab\u00a0premi\u00e8re\\nattaque\u00a0\u00bb se r\u00e9f\u00e8re uniquement \u00e0 la premi\u00e8re\\nfrappe\u00a0; pour les effets qui conf\u00e8rent \u00ab\u00a0l'unit\u00e9\\nattaque deux fois\u00a0\u00bb, se r\u00e9f\u00e8re \u00e0 la premi\u00e8re\\net la deuxi\u00e8me frappe).\\n\\nLors d'une attaque dans le mode Raid c\u00e9leste,\\nsi l'unit\u00e9 s'arr\u00eate sur un pi\u00e8ge \u00e9clair ou lourd,\\nl'effet du pi\u00e8ge est annul\u00e9\u00a0; si l'unit\u00e9 s'arr\u00eate\\nsur un pi\u00e8ge maudit, sa condition d'activation\\nest r\u00e9duite de 10\u00a0PV."
+	},
+	{
+		"key": "MSID_H_\u7f60\u89e3\u9664\u30fb\u6d41\u8a00_SKWINFO",
+		"value": "\u3010Discorde\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u4e0d\u548c_\u77ed_Data_v1003a_spring",
+		"value": "Inflige Atq/Vit/D\u00e9f/R\u00e9s -X \u00e0 l'unit\u00e9 pendant\\nle combat (X = 2 + nombre d'alli\u00e9s situ\u00e9s\\n\u00e0 2 cases ou moins de l'unit\u00e9 ; 5 maximum)."
 	},
 	{
 		"key": "MSID_H_\u771f\u795e\u69cc\u5927\u5730\u3092\u7a7f\u3064",
@@ -828,12 +980,36 @@
 		"value": "$aEn d\u00e9but de phase joueur ou ennemie, conf\u00e8re\\n\u3010Libert\u00e9 Atq\u3011et\u3010Libert\u00e9 Vit\u3011\u00e0 l'unit\u00e9\\net aux alli\u00e9s les plus proches des ennemis\\n(unit\u00e9 exclue) pendant un tour.\\n\\nConf\u00e8re Atq/Vit +4 \u00e0 l'unit\u00e9 pendant le combat.\\n\\nPour l'unit\u00e9 et les alli\u00e9s sur la carte affect\u00e9s\\npar l'effet\u3010Libert\u00e9 Atq\u3011ou\u3010Libert\u00e9 Vit\u3011,\\ninflige des d\u00e9g\u00e2ts suppl\u00e9mentaires \u00e9quivalents\\nau nombre d'effets\u3010Bonus\u3011affectant\\nl'unit\u00e9 ou l'alli\u00e9 +5 pendant le combat,\\nbonus de caract\u00e9ristiques exclus (10\u00a0maximum ;\\naptitudes sp\u00e9ciales \u00e0 effet de zone exclues)."
 	},
 	{
+		"key": "MSID_H_\u653b\u6483\u901f\u3055\u306e\u89e3\u653e_SKWINFO",
+		"value": "\u3010Libert\u00e9 Atq\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1003a_spring\\n\u3010Libert\u00e9 Vit\u3011\\nMSKW_\u901f\u3055\u306e\u89e3\u653e_Data_v1003a_spring\\n\u3010Bonus\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u89e3\u653e_Data_v1003a_spring_SKWINFO",
+		"value": "\u3010Bonus\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u89e3\u653e_Data_v1003a_spring",
+		"value": "Conf\u00e8re un boost de Vit pendant le combat\\n\u00e9quivalent au nombre d'effets\u3010Bonus\u3011\\naffectant l'unit\u00e9, bonus de caract\u00e9ristiques\\nexclus, +4 (8 maximum)."
+	},
+	{
 		"key": "MSID_H_\u53cc\u754c\u30a8\u30a4\u30ea\u30fc\u30af",
 		"value": "$aConf\u00e8re\u3010\u00c9cho : lames\u3011\u00e0 l'unit\u00e9 et aux alli\u00e9s\\ndu m\u00eame jeu que l'unit\u00e9.\\n\\nInflige Atq/Vit/D\u00e9f/R\u00e9s -7,\u3010Sabotage\u3011et\\n\u3010Altruisme +\u3011aux ennemis les plus proches\\net aux ennemis \u00e0 2\u00a0cases ou moins de ces\\nderniers jusqu'\u00e0 la fin de leur phase.\\n\\n\u3010\u00c9cho : lames\u3011\\nConf\u00e8re Atq/Vit +4 pendant un tour en combat.\\n\\n\u3010Sabotage\u3011\\nInflige un malus d'Atq/Vit/D\u00e9f/R\u00e9s \u00e0 l'unit\u00e9\\npendant le combat \u00e9quivalent au malus le plus\\n\u00e9lev\u00e9 de chaque caract\u00e9ristique entre l'unit\u00e9\\net les alli\u00e9s \u00e0 2 cases ou moins de l'unit\u00e9.\\nLes malus de caract\u00e9ristiques sont calcul\u00e9s\\ns\u00e9par\u00e9ment.\\n\\n\u3010Altruisme +\u3011\\nInflige Atq/Vit/D\u00e9f/R\u00e9s -5 \u00e0 l'unit\u00e9 pendant\\nle combat et d\u00e9sactive les effets des aptitudes\\nde l'unit\u00e9 (sauf aptitudes sp\u00e9ciales) qui r\u00e9duisent\\nles d\u00e9g\u00e2ts \u00e0 hauteur d'un certain pourcentage\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone exclues).\\n\\nUne fois par tour pour toute la carte, si l'ennemi\\ninitie le combat et l'unit\u00e9 est vaincue en combat,\\npermet \u00e0 cet ennemi d'agir \u00e0 nouveau apr\u00e8s le\\ncombat (cet effet a la priorit\u00e9 sur d'autres effets\\nsimilaires en dehors d'Altruisme ; si ce statut\\net Altruisme sont actifs en m\u00eame temps, ils sont\\nconsid\u00e9r\u00e9s comme ayant \u00e9t\u00e9 d\u00e9clench\u00e9s ; les\\nautres effets similaires en dehors d'Altruisme sont\\nconsid\u00e9r\u00e9s comme n'ayant pas \u00e9t\u00e9 d\u00e9clench\u00e9s)."
 	},
 	{
 		"key": "MSID_H_\u53cc\u754c\u30a8\u30a4\u30ea\u30fc\u30af_NOSKW",
 		"value": "$aConf\u00e8re\u3010\u00c9cho : lames\u3011\u00e0 l'unit\u00e9 et aux alli\u00e9s\\ndu m\u00eame jeu que l'unit\u00e9.\\n\\nInflige Atq/Vit/D\u00e9f/R\u00e9s -7,\u3010Sabotage\u3011et\\n\u3010Altruisme +\u3011aux ennemis les plus proches\\net aux ennemis \u00e0 2\u00a0cases ou moins de ces\\nderniers jusqu'\u00e0 la fin de leur phase."
+	},
+	{
+		"key": "MSID_H_\u53cc\u754c\u30a8\u30a4\u30ea\u30fc\u30af_SKWINFO",
+		"value": "\u3010\u00c9cho : lames\u3011\\nMSKW_\u53cc\u754c\u52b9\u679c\u30fb\u5203_Data_v1003a_spring\\n\u3010Sabotage\u3011\\nMSKW_\u6df7\u4e71_\u77ed_Data_v1003a_spring\\n\u3010Altruisme +\u3011\\nMSKW_\u6226\u679c\u79fb\u8b72\u30fb\u5e83\u57df_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u53cc\u754c\u52b9\u679c\u30fb\u5203_Data_v1003a_spring",
+		"value": "Conf\u00e8re Atq/Vit +4 pendant un tour en combat."
+	},
+	{
+		"key": "MSKW_\u6226\u679c\u79fb\u8b72\u30fb\u5e83\u57df_Data_v1003a_spring",
+		"value": "Inflige Atq/Vit/D\u00e9f/R\u00e9s -5 \u00e0 l'unit\u00e9 pendant\\nle combat et d\u00e9sactive les effets des aptitudes\\nde l'unit\u00e9 (sauf aptitudes sp\u00e9ciales) qui r\u00e9duisent\\nles d\u00e9g\u00e2ts \u00e0 hauteur d'un certain pourcentage\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone exclues).\\n\\nUne fois par tour pour toute la carte, si l'ennemi\\ninitie le combat et l'unit\u00e9 est vaincue en combat,\\npermet \u00e0 cet ennemi d'agir \u00e0 nouveau apr\u00e8s le\\ncombat (cet effet a la priorit\u00e9 sur d'autres effets\\nsimilaires en dehors d'Altruisme ; si ce statut\\net Altruisme sont actifs en m\u00eame temps, ils sont\\nconsid\u00e9r\u00e9s comme ayant \u00e9t\u00e9 d\u00e9clench\u00e9s ; les\\nautres effets similaires en dehors d'Altruisme sont\\nconsid\u00e9r\u00e9s comme n'ayant pas \u00e9t\u00e9 d\u00e9clench\u00e9s)."
 	},
 	{
 		"key": "MSID_H_\u98a8\u795e\u96f7\u795e\u5f13\u6539",
@@ -844,6 +1020,10 @@
 		"value": "$aActive\u3010Mobilit\u00e9 (dist. ; \uff13 max. ; \uff11 min.)\u3011.\\n\\nAcc\u00e9l\u00e8re l'activation des aptitudes sp\u00e9ciales\\n(compteur -1). Efficace contre les unit\u00e9s en\\narmure et volantes.\\n\\nConf\u00e8re Atq/Vit +6 et D\u00e9f/R\u00e9s +5 \u00e0 l'unit\u00e9,\\nl'unit\u00e9 inflige 25 d\u00e9g\u00e2ts suppl\u00e9mentaires\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone incluses),\\net neutralise les effets qui garantissent \u00e0 l'ennemi\\nde r\u00e9aliser des doubles frappes ou emp\u00eachent\\nl'unit\u00e9 d'en r\u00e9aliser pendant le combat, et si\\nl'unit\u00e9 a l'avantage tactique ou si Vit de l'unit\u00e9\\n> Vit de l'ennemi, l'ennemi ne peut pas riposter."
 	},
 	{
+		"key": "MSID_H_\u98a8\u795e\u96f7\u795e\u5f13\u6539_SKWINFO",
+		"value": "\u3010Mobilit\u00e9 (dist. ; \uff13 max. ; \uff11 min.)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1003a_spring"
+	},
+	{
 		"key": "MSID_H_\u795e\u8ecd\u5e2b\u306e\u66f8\u6539",
 		"value": "$aAcc\u00e9l\u00e8re l'activation des aptitudes sp\u00e9ciales\\n(compteur -1).\\n\\nEn d\u00e9but de phase joueur ou ennemie, conf\u00e8re\\n\u3010Grande strat\u00e9gie\u3011\u00e0 l'unit\u00e9 et aux alli\u00e9s\\n\u00e0 2 cases ou moins de l'unit\u00e9 pendant un tour,\\ninflige Atq/Vit/D\u00e9f/R\u00e9s -4 \u00e0 l'unit\u00e9 jusqu'\u00e0 la fin\\nde sa phase et inflige -6 \u00e0 la caract\u00e9ristique\\nla plus \u00e9lev\u00e9e et la deuxi\u00e8me plus \u00e9lev\u00e9e entre\\nl'Atq, la Vit, la D\u00e9f et la R\u00e9s pour chaque alli\u00e9\\n\u00e0 2 cases ou moins de l'unit\u00e9 jusqu'\u00e0 la fin de\\nleur phase (soustraire 15 \u00e0 l'Atq lors de la\\ncomparaison).\\n\\nEn d\u00e9but de phase joueur ou ennemie, et apr\u00e8s\\nl'action de l'unit\u00e9 (et apr\u00e8s Mobilit\u00e9 si celle-ci\\nse d\u00e9clenche), inflige Atq/Vit/D\u00e9f/R\u00e9s -7,\\n\u3010Sabotage\u3011et\u3010Discorde\u3011aux ennemis\\nles plus proches et aux ennemis \u00e0 3 cases ou\\nmoins de ces derniers jusqu'\u00e0 la fin de leur phase.\\n\\nInflige Atq/Vit/R\u00e9s -5 aux ennemis, emp\u00eache\\nl'ennemi de r\u00e9aliser une double frappe, et r\u00e9duit\\nles d\u00e9g\u00e2ts des attaques de l'ennemi de 15\\npendant le combat (aptitudes sp\u00e9ciales \u00e0 effet\\nde zone exclues).\\n\\n\u3010Grande strat\u00e9gie\u3011\\nPour chaque caract\u00e9ristique (Atq/Vit/D\u00e9f/R\u00e9s),\\nconf\u00e8re un boost \u00e9gal au double du malus\\nactuel de l'unit\u00e9 pendant un tour en combat.\\n(Par exemple, si l'unit\u00e9 voit son Atq affect\u00e9e\\npar un malus de -7, lui conf\u00e8re Atq +14, ce\\nqui fait un boost net de +7.)\\n\\nLes effets n\u00e9gatifs de l'unit\u00e9 agissant jusqu'\u00e0\\nla fin de la phase de l'unit\u00e9 resteront actifs\\njusqu'\u00e0 ce que ce statut (Grande strat\u00e9gie)\\nsoit neutralis\u00e9.\\n\\n\u3010Sabotage\u3011\\nInflige un malus d'Atq/Vit/D\u00e9f/R\u00e9s \u00e0 l'unit\u00e9\\npendant le combat \u00e9quivalent au malus le plus\\n\u00e9lev\u00e9 de chaque caract\u00e9ristique entre l'unit\u00e9\\net les alli\u00e9s \u00e0 2 cases ou moins de l'unit\u00e9.\\nLes malus de caract\u00e9ristiques sont calcul\u00e9s\\ns\u00e9par\u00e9ment.\\n\\n\u3010Discorde\u3011\\nInflige Atq/Vit/D\u00e9f/R\u00e9s -X \u00e0 l'unit\u00e9 pendant\\nle combat (X = 2 + nombre d'alli\u00e9s situ\u00e9s\\n\u00e0 2 cases ou moins de l'unit\u00e9 ; 5 maximum)."
 	},
@@ -852,12 +1032,24 @@
 		"value": "$aAcc\u00e9l\u00e8re l'activation des aptitudes sp\u00e9ciales\\n(compteur -1).\\n\\nEn d\u00e9but de phase joueur ou ennemie, conf\u00e8re\\n\u3010Grande strat\u00e9gie\u3011\u00e0 l'unit\u00e9 et aux alli\u00e9s\\n\u00e0 2 cases ou moins de l'unit\u00e9 pendant un tour,\\ninflige Atq/Vit/D\u00e9f/R\u00e9s -4 \u00e0 l'unit\u00e9 jusqu'\u00e0 la fin\\nde sa phase et inflige -6 \u00e0 la caract\u00e9ristique\\nla plus \u00e9lev\u00e9e et la deuxi\u00e8me plus \u00e9lev\u00e9e entre\\nl'Atq, la Vit, la D\u00e9f et la R\u00e9s pour chaque alli\u00e9\\n\u00e0 2 cases ou moins de l'unit\u00e9 jusqu'\u00e0 la fin de\\nleur phase (soustraire 15 \u00e0 l'Atq lors de la\\ncomparaison).\\n\\nEn d\u00e9but de phase joueur ou ennemie, et apr\u00e8s\\nl'action de l'unit\u00e9 (et apr\u00e8s Mobilit\u00e9 si celle-ci\\nse d\u00e9clenche), inflige Atq/Vit/D\u00e9f/R\u00e9s -7,\\n\u3010Sabotage\u3011et\u3010Discorde\u3011aux ennemis\\nles plus proches et aux ennemis \u00e0 3 cases ou\\nmoins de ces derniers jusqu'\u00e0 la fin de leur phase.\\n\\nInflige Atq/Vit/R\u00e9s -5 aux ennemis, emp\u00eache\\nl'ennemi de r\u00e9aliser une double frappe, et r\u00e9duit\\nles d\u00e9g\u00e2ts des attaques de l'ennemi de 15\\npendant le combat (aptitudes sp\u00e9ciales \u00e0 effet\\nde zone exclues)."
 	},
 	{
+		"key": "MSID_H_\u795e\u8ecd\u5e2b\u306e\u66f8\u6539_SKWINFO",
+		"value": "\u3010Grande strat\u00e9gie\u3011\\nMSKW_\u795e\u8ecd\u5e2b\u306e\u7b56_Data_v1003a_spring\\n\u3010Sabotage\u3011\\nMSKW_\u6df7\u4e71_\u77ed_Data_v1003a_spring\\n\u3010Discorde\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u795e\u8ecd\u5e2b\u306e\u7b56_Data_v1003a_spring",
+		"value": "Pour chaque caract\u00e9ristique (Atq/Vit/D\u00e9f/R\u00e9s),\\nconf\u00e8re un boost \u00e9gal au double du malus\\nactuel de l'unit\u00e9 pendant un tour en combat.\\n(Par exemple, si l'unit\u00e9 voit son Atq affect\u00e9e\\npar un malus de -7, lui conf\u00e8re Atq +14, ce\\nqui fait un boost net de +7.)\\n\\nLes effets n\u00e9gatifs de l'unit\u00e9 agissant jusqu'\u00e0\\nla fin de la phase de l'unit\u00e9 resteront actifs\\njusqu'\u00e0 ce que ce statut (Grande strat\u00e9gie)\\nsoit neutralis\u00e9."
+	},
+	{
 		"key": "MSID_H_\u30ed\u30b9\u30c8\u30f3\u306e\u970a\u6756\u6539",
 		"value": "$aLes d\u00e9g\u00e2ts du b\u00e2ton sont calcul\u00e9s comme ceux\\ndes autres armes. Acc\u00e9l\u00e8re l'activation des\\naptitudes sp\u00e9ciales (compteur -1\u00a0; la valeur\\nmaximale du compteur d'aptitude ne peut pas\\ndescendre en dessous de 1).\\n\\nEn d\u00e9but de tour et apr\u00e8s l'action de l'unit\u00e9\\n(et apr\u00e8s Mobilit\u00e9 si celle-ci se d\u00e9clenche), inflige\\nVit/R\u00e9s -7,\u3010Vuln\u00e9rabilit\u00e9\u3011et emp\u00eache\\nles ennemis les plus proches et les ennemis\\n\u00e0 2 cases ou moins de ces derniers de riposter\\njusqu'\u00e0 la fin de leur phase.\\n\\nConf\u00e8re Atq/Vit +6 et D\u00e9f/R\u00e9s +5 \u00e0 l'unit\u00e9,\\nneutralise les effets qui infligent compteur +X\\n\u00e0 l'unit\u00e9, et conf\u00e8re compteur -1 \u00e0 l'unit\u00e9 avant\\nsa premi\u00e8re attaque pendant le combat.\\n\\n\u3010Vuln\u00e9rabilit\u00e9\u3011\\nLes attaques de l'ennemi infligent 10 d\u00e9g\u00e2ts\\nsuppl\u00e9mentaires."
 	},
 	{
 		"key": "MSID_H_\u30ed\u30b9\u30c8\u30f3\u306e\u970a\u6756\u6539_NOSKW",
 		"value": "$aLes d\u00e9g\u00e2ts du b\u00e2ton sont calcul\u00e9s comme ceux\\ndes autres armes. Acc\u00e9l\u00e8re l'activation des\\naptitudes sp\u00e9ciales (compteur -1\u00a0; la valeur\\nmaximale du compteur d'aptitude ne peut pas\\ndescendre en dessous de 1).\\n\\nEn d\u00e9but de tour et apr\u00e8s l'action de l'unit\u00e9\\n(et apr\u00e8s Mobilit\u00e9 si celle-ci se d\u00e9clenche), inflige\\nVit/R\u00e9s -7,\u3010Vuln\u00e9rabilit\u00e9\u3011et emp\u00eache\\nles ennemis les plus proches et les ennemis\\n\u00e0 2 cases ou moins de ces derniers de riposter\\njusqu'\u00e0 la fin de leur phase.\\n\\nConf\u00e8re Atq/Vit +6 et D\u00e9f/R\u00e9s +5 \u00e0 l'unit\u00e9,\\nneutralise les effets qui infligent compteur +X\\n\u00e0 l'unit\u00e9, et conf\u00e8re compteur -1 \u00e0 l'unit\u00e9 avant\\nsa premi\u00e8re attaque pendant le combat."
+	},
+	{
+		"key": "MSID_H_\u30ed\u30b9\u30c8\u30f3\u306e\u970a\u6756\u6539_SKWINFO",
+		"value": "\u3010Vuln\u00e9rabilit\u00e9\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1003a_spring"
 	},
 	{
 		"key": "MSID_H_\u5973\u5091\u306e\u5927\u5263\u6539",
@@ -874,6 +1066,14 @@
 	{
 		"key": "MSID_H_\u30c7\u30a3\u30a2\u30e1\u30eb\u5bb6\u306e\u5b9d\u5f13\u6539_NOSKW",
 		"value": "$aEfficace contre les unit\u00e9s volantes.\\nConf\u00e8re Vit +3.\\n\\nSi une aptitude Ralliement ou une aptitude de\\nsoutien de d\u00e9placement est utilis\u00e9e par l'unit\u00e9,\\npermet \u00e0 la cible de se d\u00e9placer d'une case\\nsuppl\u00e9mentaire (valable pour ce tour\\nuniquement\u00a0; non cumulable\u00a0; aucun effet sur\\nles cavaliers avec une port\u00e9e de 2), et permet\\n\u00e0 l'unit\u00e9 d'agir \u00e0 nouveau (une fois par tour\u00a0;\\nsi un autre effet permettant \u00e0 l'unit\u00e9 d'agir\\n\u00e0 nouveau a \u00e9t\u00e9 activ\u00e9 en m\u00eame temps, cet\\neffet est consid\u00e9r\u00e9 comme ayant \u00e9t\u00e9 d\u00e9clench\u00e9).\\n\\nSi une aptitude Ralliement ou une aptitude\\nde soutien de d\u00e9placement est utilis\u00e9e par\\nl'unit\u00e9, conf\u00e8re Atq/Vit +6,\u3010Hyperbonus\u3011et\\n\u3010Pouls pr\u00e9vention\u3011aux alli\u00e9s \u00e0 2\u00a0cases ou moins\\nde la cible et de l'unit\u00e9 apr\u00e8s s'\u00eatre d\u00e9plac\u00e9s\\npendant un tour (unit\u00e9 et cible comprises).\\n\\nConf\u00e8re Atq/Vit +6 et D\u00e9f/R\u00e9s +5 \u00e0 l'unit\u00e9,\\nles bonus dont l'ennemi b\u00e9n\u00e9ficie sont annul\u00e9s,\\net neutralise les effets qui garantissent \u00e0 l'ennemi\\nde r\u00e9aliser des doubles frappes ou emp\u00eachent\\nl'unit\u00e9 d'en r\u00e9aliser pendant le combat."
+	},
+	{
+		"key": "MSID_H_\u30c7\u30a3\u30a2\u30e1\u30eb\u5bb6\u306e\u5b9d\u5f13\u6539_SKWINFO",
+		"value": "\u3010Hyperbonus\u3011\\nMSKW_\u771f\u5f37\u5316\u5897\u5e45_Data_v1003a_spring\\n\u3010Pouls pr\u00e9vention\u3011\\nMSKW_\u521d\u6483\u306e\u9f13\u52d5_Data_v1003a_spring"
+	},
+	{
+		"key": "MSKW_\u771f\u5f37\u5316\u5897\u5e45_Data_v1003a_spring",
+		"value": "Pour chaque caract\u00e9ristique (Atq/Vit/D\u00e9f/R\u00e9s),\\nconf\u00e8re un boost \u00e9gal au boost le plus \u00e9lev\u00e9 de\\nchaque caract\u00e9ristique entre l'unit\u00e9 et les alli\u00e9s\\n\u00e0 2 cases ou moins de l'unit\u00e9 pendant le combat,\\npendant un tour. Les bonus de caract\u00e9ristiques\\nsont calcul\u00e9s s\u00e9par\u00e9ment."
 	},
 	{
 		"key": "MID_CHAPTER_TITLE_CX121",

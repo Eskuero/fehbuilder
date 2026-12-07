@@ -16,6 +16,14 @@
 		"value": "$aGrants bonus to Def during combat = number\\nof\u3010Bonus\u3011effects active on unit, excluding\\nstat bonuses, + 4 (max 8). (For 1 turn.)"
 	},
 	{
+		"key": "MID_ENHANCE_FORMAL_HELP_111_SKWINFO",
+		"value": "\u3010Bonus\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1006b_summer",
+		"value": "All effects that last \"for 1 turn\" or \"that turn\\nonly.\" Includes bonuses granted by a skill\\nlike Rally or Hone and positive status effects\\n(extra movement or effects like Dominance)."
+	},
+	{
 		"key": "MID_ENHANCE_HELP_111",
 		"value": "Grants Def bonus = number of Bonuses on\\n  unit + 4 (max 8)"
 	},
@@ -572,6 +580,14 @@
 		"value": "$aAccelerates Special trigger (cooldown count-1).\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\\n+25 damage (excluding area-of-effect\\nSpecials), reduces damage from foe's attacks\\nby 15 (excluding area-of-effect Specials),\\nreduces damage from foe's Specials by an\\nadditional 15 (excluding area-of-effect\\nSpecials), and reduces the percentage of\\nfoe's non-Special \"reduces damage by\\nX%\" skills by 50% during combat (excluding\\narea-of-effect Specials), and also, if\\ndecreasing the Spd difference necessary to\\nmake a follow-up attack by 10 would allow\\nunit to trigger a follow-up attack (excluding\\nguaranteed or prevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011during combat.\\n\\nIf unit's support partner or ally within 3 spaces\\nof unit initiates combat, grants another action\\nto that ally after combat (if a skill belonging\\nto that ally triggers an effect that grants them\\nanother action, such as Galeforce, this effect\\nis treated as not having triggered; if a skill not\\nbelonging to that ally triggers an effect that\\ngrants that ally another action at the same\\ntime as this effect, this effect is also considered\\nto have been triggered; once per turn; \"within 3\\nspaces\" is calculated based on the position\\nafter triggering post-combat skill effects that\\nchange positioning)."
 	},
 	{
+		"key": "MSID_H_\u7279\u88fd\u30d0\u30fc\u30d9\u30ad\u30e5\u30fc_SKWINFO",
+		"value": "\u3010Potent Follow 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1006b_summer",
+		"value": "Triggers an additional follow-up attack\\nimmediately after unit's standard follow-up\\nattack and deals damage = 100% of\\nunit's normal attack damage (if unit cannot\\nmake a follow-up attack, this effect triggers\\nwhen the standard follow-up attack would\\noccur; this effect is treated like a follow-up\\nattack, so effects like \"reduce damage by\\nX%\" still apply, but this effect is not affected\\nby effects that prevent follow-ups or\\n\"attacks twice\" effects; only highest\\nvalue applied; does not stack)."
+	},
+	{
 		"key": "MSID_H_\u30d3\u30fc\u30c1\u30d1\u30e9\u30bd\u30eb",
 		"value": "$aAccelerates Special trigger (cooldown count-1).\\n\\nAt start of player phase or enemy phase,\\ngrants\u3010Preempt Pulse\u3011,\u3010Atk Liberate\u3011, and\\n\u3010Def Liberate\u3011to unit and allies within 2\\nspaces of unit for 1 turn.\\n\\nGrants Atk/Def/Res+16 to unit, unit deals +25\\ndamage (excluding area-of-effect Specials),\\nreduces damage from foe's attacks by 15\\n(including area-of-effect Specials; excluding\\nR\u00f8kkr area-of-effect Specials), reduces\\ndamage from foe's Specials by an additional\\n15 (including area-of-effect Specials; excluding\\nR\u00f8kkr area-of-effect Specials), and unit makes\\na guaranteed follow-up attack during combat,\\nand also, if unit's Def > foe's Def or the number\\nof allies within 3 rows or 3 columns centered\\non unit \u2265 2, unit attacks twice during combat.\\n\\n\u3010Preempt Pulse\u3011\\nGrants Special cooldown count-1 to unit\\nbefore unit's first attack during combat.\\n\\n\u3010Atk Liberate\u3011\\nGrants bonus to Atk during combat = number\\nof\u3010Bonus\u3011effects active on unit, excluding\\nstat bonuses, + 4 (max 8).\\n\\n\u3010Def Liberate\u3011\\nGrants bonus to Def during combat = number\\nof\u3010Bonus\u3011effects active on unit, excluding\\nstat bonuses, + 4 (max 8).\\n\\n\u3010Bonus\u3011\\nAll effects that last \"for 1 turn\" or \"that turn\\nonly.\" Includes bonuses granted by a skill\\nlike Rally or Hone and positive status effects\\n(extra movement or effects like Dominance)."
 	},
@@ -580,12 +596,48 @@
 		"value": "$aAccelerates Special trigger (cooldown count-1).\\n\\nAt start of player phase or enemy phase,\\ngrants\u3010Preempt Pulse\u3011,\u3010Atk Liberate\u3011, and\\n\u3010Def Liberate\u3011to unit and allies within 2\\nspaces of unit for 1 turn.\\n\\nGrants Atk/Def/Res+16 to unit, unit deals +25\\ndamage (excluding area-of-effect Specials),\\nreduces damage from foe's attacks by 15\\n(including area-of-effect Specials; excluding\\nR\u00f8kkr area-of-effect Specials), reduces\\ndamage from foe's Specials by an additional\\n15 (including area-of-effect Specials; excluding\\nR\u00f8kkr area-of-effect Specials), and unit makes\\na guaranteed follow-up attack during combat,\\nand also, if unit's Def > foe's Def or the number\\nof allies within 3 rows or 3 columns centered\\non unit \u2265 2, unit attacks twice during combat."
 	},
 	{
+		"key": "MSID_H_\u30d3\u30fc\u30c1\u30d1\u30e9\u30bd\u30eb_SKWINFO",
+		"value": "\u3010Preempt Pulse\u3011\\nMSKW_\u521d\u6483\u306e\u9f13\u52d5_Data_v1006b_summer\\n\u3010Atk Liberate\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1006b_summer\\n\u3010Def Liberate\u3011\\nMSKW_\u5b88\u5099\u306e\u89e3\u653e_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1006b_summer_SKWINFO",
+		"value": "\u3010Bonus\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u89e3\u653e_Data_v1006b_summer_SKWINFO",
+		"value": "\u3010Bonus\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u521d\u6483\u306e\u9f13\u52d5_Data_v1006b_summer",
+		"value": "Grants Special cooldown count-1 to unit\\nbefore unit's first attack during combat."
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1006b_summer",
+		"value": "Grants bonus to Atk during combat = number\\nof\u3010Bonus\u3011effects active on unit, excluding\\nstat bonuses, + 4 (max 8)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u89e3\u653e_Data_v1006b_summer",
+		"value": "Grants bonus to Def during combat = number\\nof\u3010Bonus\u3011effects active on unit, excluding\\nstat bonuses, + 4 (max 8)."
+	},
+	{
 		"key": "MSID_H_\u5929\u306e\u9577\u59c9\u672b\u59b9\u306e\u796d\u5668",
 		"value": "$aNeutralizes \"effective against flying\" bonuses.\\nAccelerates Special trigger (cooldown count-1).\\n\\nFor unit and allies within 3 rows or 3 columns\\ncentered on unit, grants Atk/Spd/Def/Res+X\\n(for unit, X = 15; for allies, X = 5), and also,\\nif unit's or ally's Spd > foe's Spd, neutralizes\\neffects that guarantee foe's follow-up attacks\\nand effects that prevent unit's or ally's\\nfollow-up attacks during combat.\\n\\nFor unit and allies within 3 spaces of unit, if\\nunit's or ally's HP > 1 and foe would reduce HP\\nto 0 during combat, unit or ally survives with\\n1 HP, and after combat, restores\\n40 HP and grants Atk/Spd\u3010Great Talent\u3011+10 to\\nunit or ally (for unit, the above effects will not\\ntrigger again for 2 turns after triggering; for\\nallies, the above effects only trigger for player's\\nteam once per map; does not stack with\\nnon-Special effects that allow unit to survive\\nwith 1 HP if foe's attack would reduce unit's\\nHP to 0; when any other such effect triggers,\\nthis effect will trigger too).\\n\\nUnit deals +25 damage (excluding\\narea-of-effect Specials), reduces damage from\\nfoe's attacks by Y (excluding area-of-effect\\nSpecials), reduces damage from foe's Specials\\nby an additional Y (excluding area-of-effect\\nSpecials; if unit has weapon-triangle\\ndisadvantage, Y = 20% of unit's Spd; otherwise,\\nY = 50% of unit's Spd), and neutralizes effects\\nthat inflict \"Special cooldown charge -X\" on unit\\nduring combat.\\n\\nUnit can use the following\u3010Style\u3011:\\n\u2015\u2015\u2015\u2015 Weapon Triangle: Red Style \u2015\u2015\u2015\u2015\\nWhen determining weapon triangle, counts unit\\nas red (does not affect skill effects that trigger\\nbased on attribute, such as \"if in combat\\nagainst a red foe\"). This Style can be used only\\nonce per turn.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n(This skill grants max of\u3010Great Talent\u3011+10.)\\n\\n\u3010Great Talent\u3011\\nAdds value of Great Talent (+X) to specified\\nstats (until end of battle; max value of X is\\ndetermined by the stat reaching the limit of 99,\\neach stat calculated separately and cannot\\nexceed max value for each skill; stat increases\\nare not treated as Bonus effects).\\n\\n\u3010Style\u3011\\nChange Style using the Style button at the\\nbottom of the screen.\\n\\nA unit's Style is only active when that unit\\nis taking an action. Style use is disabled when\\nunit is deployed using Pair Up or when unit is\\nequipped with multiple skills that have a Style."
 	},
 	{
 		"key": "MSID_H_\u5929\u306e\u9577\u59c9\u672b\u59b9\u306e\u796d\u5668_NOSKW",
 		"value": "$aNeutralizes \"effective against flying\" bonuses.\\nAccelerates Special trigger (cooldown count-1).\\n\\nFor unit and allies within 3 rows or 3 columns\\ncentered on unit, grants Atk/Spd/Def/Res+X\\n(for unit, X = 15; for allies, X = 5), and also,\\nif unit's or ally's Spd > foe's Spd, neutralizes\\neffects that guarantee foe's follow-up attacks\\nand effects that prevent unit's or ally's\\nfollow-up attacks during combat.\\n\\nFor unit and allies within 3 spaces of unit, if\\nunit's or ally's HP > 1 and foe would reduce HP\\nto 0 during combat, unit or ally survives with\\n1 HP, and after combat, restores\\n40 HP and grants Atk/Spd\u3010Great Talent\u3011+10 to\\nunit or ally (for unit, the above effects will not\\ntrigger again for 2 turns after triggering; for\\nallies, the above effects only trigger for player's\\nteam once per map; does not stack with\\nnon-Special effects that allow unit to survive\\nwith 1 HP if foe's attack would reduce unit's\\nHP to 0; when any other such effect triggers,\\nthis effect will trigger too).\\n\\nUnit deals +25 damage (excluding\\narea-of-effect Specials), reduces damage from\\nfoe's attacks by Y (excluding area-of-effect\\nSpecials), reduces damage from foe's Specials\\nby an additional Y (excluding area-of-effect\\nSpecials; if unit has weapon-triangle\\ndisadvantage, Y = 20% of unit's Spd; otherwise,\\nY = 50% of unit's Spd), and neutralizes effects\\nthat inflict \"Special cooldown charge -X\" on unit\\nduring combat.\\n\\nUnit can use the following\u3010Style\u3011:\\n\u2015\u2015\u2015\u2015 Weapon Triangle: Red Style \u2015\u2015\u2015\u2015\\nWhen determining weapon triangle, counts unit\\nas red (does not affect skill effects that trigger\\nbased on attribute, such as \"if in combat\\nagainst a red foe\"). This Style can be used only\\nonce per turn.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n(This skill grants max of\u3010Great Talent\u3011+10.)"
+	},
+	{
+		"key": "MSID_H_\u5929\u306e\u9577\u59c9\u672b\u59b9\u306e\u796d\u5668_SKWINFO",
+		"value": "\u3010Great Talent\u3011\\nMSKW_\u5927\u5668_Data_v1006b_summer\\n\u3010Style\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1006b_summer",
+		"value": "Adds value of Great Talent (+X) to specified\\nstats (until end of battle; max value of X is\\ndetermined by the stat reaching the limit of 99,\\neach stat calculated separately and cannot\\nexceed max value for each skill; stat increases\\nare not treated as Bonus effects)."
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1006b_summer",
+		"value": "Change Style using the Style button at the\\nbottom of the screen.\\n\\nA unit's Style is only active when that unit\\nis taking an action. Style use is disabled when\\nunit is deployed using Pair Up or when unit is\\nequipped with multiple skills that have a Style."
 	},
 	{
 		"key": "MSID_H_\u9b54\u5668\u30fb\u5929\u5973\u306e\u65e5\u5098",
@@ -604,6 +656,22 @@
 		"value": "$aEnables\u3010Canto (Dist.; Max \uff13, Min \uff11)\u3011.\\n\\nAt start of turn and after unit acts (if Canto\\ntriggers, after Canto), inflicts\u3010Triangle Adept\u3011\\nand\u3010Exposure\u3011on closest foes and foes\\nwithin 2 spaces of those foes through their\\nnext actions.\\n\\nGrants Atk/Spd/Def/Res+9 to unit, grants an\\nadditional bonus to unit's Atk/Spd/Def/Res =\\nhighest bonus on each stat between target\\nand foes within 2 spaces of target (calculates\\neach stat bonus independently), unit deals +7\\ndamage (excluding area-of-effect Specials),\\nand reduces damage from foe's attacks by 7\\nduring combat (excluding area-of effect\\nSpecials), and also, if\u3010Exposure\u3011is active on\\nfoe or if unit has weapon-triangle advantage,\\nunit attacks twice."
 	},
 	{
+		"key": "MSID_H_\u771f\u5929\u306b\u4ee3\u308f\u308a\u3066_SKWINFO",
+		"value": "\u3010Canto (Dist.; Max \uff13, Min \uff11)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1006b_summer\\n\u3010Triangle Adept\u3011\\nMSKW_\u76f8\u6027\u6fc0\u5316_Data_v1006b_summer\\n\u3010Exposure\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1006b_summer",
+		"value": "After an attack, Assist skill, or structure\\ndestruction, unit can move spaces = number\\nof spaces from start position to end position\\nunit moved prior to taking action (max \uff13;\\nmin \uff11; if unit used a movement skill\\nthat warped them, unit can move \uff11 space(s).)"
+	},
+	{
+		"key": "MSKW_\u76f8\u6027\u6fc0\u5316_Data_v1006b_summer",
+		"value": "If unit has weapon-triangle advantage, boosts Atk\\nby 20% through its next action, and if unit has\\nweapon-triangle disadvantage, reduces Atk by 20%\\nthrough its next action."
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1006b_summer",
+		"value": "Foe's attacks deal +10 damage."
+	},
+	{
 		"key": "MSID_H_\u653b\u5b88\u306e\u770b\u7834\u30fb\u4fef\u77b0",
 		"value": "For foes on the map whose Res < unit's Res at\\nstart of combat, inflicts Atk/Def-5, neutralizes\\nfoe's bonuses to Atk/Def, and foe suffers +10\\ndamage during combat (excluding\\narea-of-effect Specials).\\n\\nInflicts Atk/Def-4 on foe, and unit deals +8\\ndamage during combat (excluding\\narea-of-effect Specials)."
 	},
@@ -616,12 +684,24 @@
 		"value": "$aAt start of turn, grants Atk/Spd\u3010Great Talent\u3011+1\\nto unit.\\n\\nAfter combat, if unit attacked, grants\\nAtk/Spd\u3010Great Talent\u3011+4 to unit.\\n\\nInflicts Spd/Def-4 on foe, neutralizes unit's\\npenalties to Atk/Spd, unit deals damage =\\n20% of unit's Spd (excluding area-of-effect\\nSpecials), reduces damage from foe's attacks\\nby 20% of unit's Spd (excluding area-of-effect\\nSpecials), neutralizes effects that inflict \"Special\\ncooldown charge -X\" on unit, and grants Special\\ncooldown count-1 to unit before unit's first\\nattack during combat.\\n\\n(This skill grants max of\u3010Great Talent\u3011+20.)"
 	},
 	{
+		"key": "MSID_H_\u653b\u901f\u5438\u53ce\u30fb\u521d\u6483\u9f13\u52d5_SKWINFO",
+		"value": "\u3010Great Talent\u3011\\nMSKW_\u5927\u5668_Data_v1006b_summer"
+	},
+	{
 		"key": "MSID_H_\u771f\u30fb\u771f\u5b9f\u306e\u5f01\u8b77\u8005",
 		"value": "$aIf defending in Aether Raids, after combat for\\nunit or allies on the map, destroys foe's Safety\\nFence (O) structure (triggers even if unit or ally\\nis defeated in combat).\\n\\nFor allies within 3 rows or 3 columns centered\\non unit, if foe initiates combat, ally's HP > 1,\\nand foe would reduce ally's HP to 0 during\\ncombat, ally survives with 1 HP (once per turn;\\ndoes not stack with non-Special effects that\\nallow unit to survive with 1 HP if foe's attack\\nwould reduce unit's HP to 0; when any other\\nsuch effect triggers, this effect will trigger too).\\n\\nFor unit and allies within 3 rows or 3 columns\\ncentered on unit, restores 40% of maximum HP\\nas combat begins (triggers after effects that\\ndeal damage as combat begins; only highest\\nvalue applied; does not stack), grants\\nAtk/Spd/Def/Res+5, reduces damage from\\nfoe's attacks by 7 (excluding area-of-effect\\nSpecials), and reduces the effect of\\n\u3010Deep Wounds\u3011by 50% during combat.\\n\\nNeutralizes penalties on unit, unit deals +X \u00d7 5\\ndamage (excluding area-of-effect Specials),\\nand grants Special cooldown count-X to unit\\nbefore unit's first attack during combat (X =\\nnumber of allies within 3 rows or 3 columns\\ncentered on unit; max 3), and also, if unit's\\nHP > 1 and foe would reduce unit's HP to 0,\\nunit survives with 1 HP (once per combat;\\ndoes not stack with non-Special effects that\\nallow unit to survive with 1 HP if foe's attack\\nwould reduce HP to 0).\\n\\n\u3010Deep Wounds\u3011\\nUnit's HP cannot be healed through its\\nnext action."
 	},
 	{
 		"key": "MSID_H_\u771f\u30fb\u771f\u5b9f\u306e\u5f01\u8b77\u8005_NOSKW",
 		"value": "$aIf defending in Aether Raids, after combat for\\nunit or allies on the map, destroys foe's Safety\\nFence (O) structure (triggers even if unit or ally\\nis defeated in combat).\\n\\nFor allies within 3 rows or 3 columns centered\\non unit, if foe initiates combat, ally's HP > 1,\\nand foe would reduce ally's HP to 0 during\\ncombat, ally survives with 1 HP (once per turn;\\ndoes not stack with non-Special effects that\\nallow unit to survive with 1 HP if foe's attack\\nwould reduce unit's HP to 0; when any other\\nsuch effect triggers, this effect will trigger too).\\n\\nFor unit and allies within 3 rows or 3 columns\\ncentered on unit, restores 40% of maximum HP\\nas combat begins (triggers after effects that\\ndeal damage as combat begins; only highest\\nvalue applied; does not stack), grants\\nAtk/Spd/Def/Res+5, reduces damage from\\nfoe's attacks by 7 (excluding area-of-effect\\nSpecials), and reduces the effect of\\n\u3010Deep Wounds\u3011by 50% during combat.\\n\\nNeutralizes penalties on unit, unit deals +X \u00d7 5\\ndamage (excluding area-of-effect Specials),\\nand grants Special cooldown count-X to unit\\nbefore unit's first attack during combat (X =\\nnumber of allies within 3 rows or 3 columns\\ncentered on unit; max 3), and also, if unit's\\nHP > 1 and foe would reduce unit's HP to 0,\\nunit survives with 1 HP (once per combat;\\ndoes not stack with non-Special effects that\\nallow unit to survive with 1 HP if foe's attack\\nwould reduce HP to 0)."
+	},
+	{
+		"key": "MSID_H_\u771f\u30fb\u771f\u5b9f\u306e\u5f01\u8b77\u8005_SKWINFO",
+		"value": "\u3010Deep Wounds\u3011\\nMSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1006b_summer",
+		"value": "Unit's HP cannot be healed through its\\nnext action."
 	},
 	{
 		"key": "MSID_H_\u771f\u3042\u306a\u305f\u306e\u30b7\u30e3\u30ed\u30f3",
@@ -632,12 +712,40 @@
 		"value": "$aAt start of turn, grants \"unit can move 1 extra\\nspace\" to unit (that turn only; does not stack)\\nand grants Atk/Spd\u3010Great Talent\u3011+3 to unit\\nand allies within 3 spaces of unit.\\n\\nAt start of player phase or enemy phase, grants\\n\u3010Empathy\u3011and\u3010Dodge\u3011to unit and allies\\nwithin 3 spaces of unit for 1 turn.\\n\\nGrants Atk/Spd/Def/Res+5 to unit, unit deals\\ndamage = total value of Atk/Spd\u3010Great Talent\u3011\\n(excluding area-of-effect Specials), and\\nreduces damage from foe's attacks by 7\\nduring combat (excluding area-of-effect\\nSpecials), and restores 7 HP to unit after\\ncombat.\\n\\nAfter unit acts, if support partner or an ally\\nwithin 3 spaces of unit initiates combat, grants\\nanother action to unit after ally's combat, and if\\nCanto has already been triggered, re-enables\\nCanto (once per turn; if another effect that\\ngrants action to unit has been activated at the\\nsame time, this effect is also considered to\\nhave been triggered; \"within 3 spaces\" is\\ncalculated based on the position after\\ntriggering post-combat skill effects that\\nchange positioning).\\n\\n(This skill grants max of\u3010Great Talent\u3011+20\\nfor unit and\u3010Great Talent\u3011+9 for allies.)"
 	},
 	{
+		"key": "MSID_H_\u771f\u3042\u306a\u305f\u306e\u30b7\u30e3\u30ed\u30f3_SKWINFO",
+		"value": "\u3010Great Talent\u3011\\nMSKW_\u5927\u5668_Data_v1006b_summer\\n\u3010Empathy\u3011\\nMSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1006b_summer\\n\u3010Dodge\u3011\\nMSKW_\u56de\u907f_\u77ed_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1006b_summer",
+		"value": "Grants bonus to unit's Atk/Spd/Def/Res =\\nnumber of types of Bonus effects, excluding\\nstat bonuses, and Penalty effects, excluding\\nstat penalties, active on player team and\\nenemy team during combat (max 7)."
+	},
+	{
+		"key": "MSKW_\u56de\u907f_\u77ed_Data_v1006b_summer",
+		"value": "If unit's Spd > foe's Spd, reduces damage from\\nattacks during combat and from area-of-effect\\nSpecials (excluding R\u00f8kkr area-of-effect\\nSpecials) by percentage = difference between\\nstats \u00d7 4 (max 40%)."
+	},
+	{
 		"key": "MSID_H_\u6bd4\u7ffc\u30d0\u30eb\u30c9\u30eb2",
 		"value": "$aGrants\u3010Drain Cancel\u3011and\u3010Cancel Affinity\u3011to\\nunit and allies within 3 spaces of unit for 1 turn.\\n\\nIf unit is equipped with their character-specific\\nweapon skill, re-enables the following weapon\\neffects that have already been triggered:\\neffects for unit that will not trigger again for 2\\nturns after triggering and effects for allies\\nthat trigger for player's team only once per\\nmap.\\n\\n\u3010Drain Cancel\u3011\\nGrants Atk/Spd/Def/Res+4 to unit during\\ncombat.\\n\\nWhen a foe triggers both \"grants the\u3010Bonus\u3011\\neffects active on foe\" and \"neutralizes any\\n\u3010Bonus\u3011active on foe\" effects from skills\\nsuch as Essence Drain on unit with this status\\nactive, prevents those effects on unit and\\nother targets and neutralizes any\u3010Bonus\u3011effects\\nactive on that foe (does not neutralize\u3010Bonus\u3011\\neffects applied at the same time).\\n\\n\u3010Cancel Affinity\u3011\\nIf unit has weapon-triangle disadvantage,\\nreverses weapon-triangle advantage granted\\nby foe's skills for 1 turn.\\n\\n\u3010Bonus\u3011\\nAll effects that last \"for 1 turn\" or \"that turn\\nonly.\" Includes bonuses granted by a skill\\nlike Rally or Hone and positive status effects\\n(extra movement or effects like Dominance)."
 	},
 	{
 		"key": "MSID_H_\u6bd4\u7ffc\u30d0\u30eb\u30c9\u30eb2_NOSKW",
 		"value": "$aGrants\u3010Drain Cancel\u3011and\u3010Cancel Affinity\u3011to\\nunit and allies within 3 spaces of unit for 1 turn.\\n\\nIf unit is equipped with their character-specific\\nweapon skill, re-enables the following weapon\\neffects that have already been triggered:\\neffects for unit that will not trigger again for 2\\nturns after triggering and effects for allies\\nthat trigger for player's team only once per\\nmap."
+	},
+	{
+		"key": "MSID_H_\u6bd4\u7ffc\u30d0\u30eb\u30c9\u30eb2_SKWINFO",
+		"value": "\u3010Drain Cancel\u3011\\nMSKW_\u72b6\u614b\u596a\u53d6\u7121\u52b9_Data_v1006b_summer\\n\u3010Cancel Affinity\u3011\\nMSKW_\u76f8\u6027\u76f8\u6bba_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u72b6\u614b\u596a\u53d6\u7121\u52b9_Data_v1006b_summer_SKWINFO",
+		"value": "\u3010Bonus\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u72b6\u614b\u596a\u53d6\u7121\u52b9_Data_v1006b_summer",
+		"value": "Grants Atk/Spd/Def/Res+4 to unit during\\ncombat.\\n\\nWhen a foe triggers both \"grants the\u3010Bonus\u3011\\neffects active on foe\" and \"neutralizes any\\n\u3010Bonus\u3011active on foe\" effects from skills\\nsuch as Essence Drain on unit with this status\\nactive, prevents those effects on unit and\\nother targets and neutralizes any\u3010Bonus\u3011effects\\nactive on that foe (does not neutralize\u3010Bonus\u3011\\neffects applied at the same time)."
+	},
+	{
+		"key": "MSKW_\u76f8\u6027\u76f8\u6bba_Data_v1006b_summer",
+		"value": "If unit has weapon-triangle disadvantage,\\nreverses weapon-triangle advantage granted\\nby foe's skills for 1 turn."
 	},
 	{
 		"key": "MID_CHAPTER_TITLE_CX124",

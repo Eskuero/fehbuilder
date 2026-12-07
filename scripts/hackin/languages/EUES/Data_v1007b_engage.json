@@ -640,6 +640,18 @@
 		"value": "$aFacilita la ejecuci\u00f3n de habilidades especiales:\\n- 1 a la cuenta atr\u00e1s.\\n\\nAl inicio del turno del jugador o del turno del rival,\\nla unidad y los aliados situados en un radio de\\n2 casillas de esta obtienen, durante 1 turno, Ata\\ny Vel + 6 y los efectos\u3010Dracomaleficio\u3011\\ny\u3010Sortilegio\u3011.\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 15, inflige\\n25 puntos de da\u00f1o adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto), se\\nreduce en 15 puntos el da\u00f1o de los ataques\\nenemigos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto), se reduce en 15 puntos\\nadicionales el da\u00f1o de las habilidades especiales\\ndel rival (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y, si el rival cuenta con\\nhabilidades que no sean especiales y que\\nreduzcan el da\u00f1o porcentualmente, el efecto\\nde dichas habilidades disminuye a la mitad\\nen combate (sin contar las habilidades especiales\\ncon \u00e1rea de efecto)."
 	},
 	{
+		"key": "MSID_H_\u9b54\u5668\u30fb\u795e\u7adc\u738b\u306e\u5263_SKWINFO",
+		"value": "\u3010Dracomaleficio\u3011\\nMSKW_\u7adc\u546a_Data_v1007b_engage\\n\u3010Sortilegio\u3011\\nMSKW_\u9b54\u5203_Data_v1007b_engage"
+	},
+	{
+		"key": "MSKW_\u7adc\u546a_Data_v1007b_engage",
+		"value": "Inflige Ata, Vel, Def y Res - 5 al enemigo en\\ncombate y una penalizaci\u00f3n a cada uno de\\ndichos atributos igual a 5 - la penalizaci\u00f3n actual\\nde cada uno de ellos durante el enfrentamiento\\nhasta el final del turno (m\u00edn.: 0; cada penalizaci\u00f3n\\nse aplica por separado)."
+	},
+	{
+		"key": "MSKW_\u9b54\u5203_Data_v1007b_engage",
+		"value": "El da\u00f1o se calcula a partir de la Def o Res\\nen combate del enemigo (la que tenga el valor\\nm\u00e1s bajo) hasta el final del turno (incluso\\ncuando se inflige da\u00f1o al ejecutar una habilidad\\nespecial activada antes del enfrentamiento)."
+	},
+	{
 		"key": "MSID_H_\u935b\u932c\u306e\u65a7",
 		"value": "Al inicio del turno del jugador o del turno del rival,\\nla unidad y los aliados situados en un radio\\nde 3 casillas de esta obtienen Ata y Def + 6\\ndurante 1 turno.\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 5, inflige\\nX puntos de da\u00f1o adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto) y se\\nreduce en un 50 % de X el da\u00f1o de los ataques\\nenemigos en combate (sin contar las habilidades\\nespeciales con \u00e1rea de efecto), donde X equivale\\na la mayor bonificaci\u00f3n total de entre las que\\nposeen la unidad y los aliados situados en un\\nradio de 3 casillas de esta."
 	},
@@ -656,6 +668,18 @@
 		"value": "$aAl inicio del turno, y hasta que concluya su\\npr\u00f3xima acci\u00f3n, los enemigos m\u00e1s cercanos a\\nla unidad y los situados en un radio de 2 casillas\\nde estos sufren Vel y Def - 7, as\u00ed como los\\nefectos\u3010Grillete de Vel\u3011y\u3010Grillete de Def\u3011,\\ntras actuar la unidad (si usa Movilidad, despu\u00e9s\\nde haberla usado ya).\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 5, inflige\\n20 puntos de da\u00f1o adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto), y se\\nreduce en 15 puntos el da\u00f1o de los ataques\\nenemigos en combate (sin contar las habilidades\\nespeciales con \u00e1rea de efecto)."
 	},
 	{
+		"key": "MSID_H_\u67b7\u306e\u65a7_SKWINFO",
+		"value": "\u3010Grillete de Vel\u3011\\nMSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1007b_engage\\n\u3010Grillete de Def\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1007b_engage"
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1007b_engage",
+		"value": "Inflige una penalizaci\u00f3n en combate a la Vel\\nde la unidad igual al n\u00famero de efectos\\nde penalizaci\u00f3n activos en ella + 4\\n(m\u00e1x.: 8; sin contar las penalizaciones\\na los atributos)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1007b_engage",
+		"value": "Inflige una penalizaci\u00f3n en combate a la Def\\nde la unidad igual al n\u00famero de efectos\\nde penalizaci\u00f3n activos en ella + 4\\n(m\u00e1x.: 8; sin contar las penalizaciones\\na los atributos)."
+	},
+	{
 		"key": "MSID_H_\u67b7\u306e\u65a7\uff0b",
 		"value": "$aAl inicio del turno, y hasta que concluya su\\npr\u00f3xima acci\u00f3n, los enemigos m\u00e1s cercanos a\\nla unidad y los situados en un radio de 2 casillas\\nde estos sufren Vel y Def - 7, as\u00ed como los\\nefectos\u3010Grillete de Vel\u3011y\u3010Grillete de Def\u3011,\\ntras actuar la unidad (si usa Movilidad, despu\u00e9s\\nde haberla usado ya).\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 5, inflige\\n20 puntos de da\u00f1o adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto), y se\\nreduce en 15 puntos el da\u00f1o de los ataques\\nenemigos en combate (sin contar las habilidades\\nespeciales con \u00e1rea de efecto).\\n\\n\u3010Grillete de Vel\u3011\\nInflige una penalizaci\u00f3n en combate a la Vel\\nde la unidad igual al n\u00famero de efectos\\nde penalizaci\u00f3n activos en ella + 4\\n(m\u00e1x.: 8; sin contar las penalizaciones\\na los atributos).\\n\\n\u3010Grillete de Def\u3011\\nInflige una penalizaci\u00f3n en combate a la Def\\nde la unidad igual al n\u00famero de efectos\\nde penalizaci\u00f3n activos en ella + 4\\n(m\u00e1x.: 8; sin contar las penalizaciones\\na los atributos)."
 	},
@@ -664,12 +688,32 @@
 		"value": "$aAl inicio del turno, y hasta que concluya su\\npr\u00f3xima acci\u00f3n, los enemigos m\u00e1s cercanos a\\nla unidad y los situados en un radio de 2 casillas\\nde estos sufren Vel y Def - 7, as\u00ed como los\\nefectos\u3010Grillete de Vel\u3011y\u3010Grillete de Def\u3011,\\ntras actuar la unidad (si usa Movilidad, despu\u00e9s\\nde haberla usado ya).\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 5, inflige\\n20 puntos de da\u00f1o adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto), y se\\nreduce en 15 puntos el da\u00f1o de los ataques\\nenemigos en combate (sin contar las habilidades\\nespeciales con \u00e1rea de efecto)."
 	},
 	{
+		"key": "MSID_H_\u67b7\u306e\u65a7\uff0b_SKWINFO",
+		"value": "\u3010Grillete de Vel\u3011\\nMSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1007b_engage\\n\u3010Grillete de Def\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1007b_engage"
+	},
+	{
 		"key": "MSID_H_\u771f\u7d46\u30fb\u795e\u7adc\u7834",
 		"value": "$aCuando se ejecuta la habilidad especial,\\nla unidad aumenta el da\u00f1o en una cuant\u00eda\\nequivalente a su Vel.\\n\\nPermite contratacar independientemente\\nde lo lejos que est\u00e9 el enemigo.\\n\\nAl inicio del turno del jugador o, al defender\\nen los asaltos et\u00e9reos, al inicio del primer turno\\ndel enemigo, si no hay aliados en el mapa\\ncon los que la unidad comparta una relaci\u00f3n\\nde apoyo, otorga el efecto\u3010V\u00ednculo\u3011a los aliados\\ncon el valor de Ata m\u00e1s alto al inicio de la batalla\\n(\"al inicio de la batalla\" excluye los aumentos\\nde Ata otorgados tras desplegar a dichos aliados,\\ncomo los efectos m\u00edticos o legendarios, h\u00e9roes\\nde temporada, Gran talento, etc.).\\n\\nAl inicio del turno del jugador o del turno del rival,\\nla unidad y los aliados situados en un radio\\nde 3 casillas de esta obtienen, durante 1 turno,\\nlos efectos\u3010Inspiraci\u00f3n divina\u3011y \"aumenta\\nen 10 puntos la diferencia de Vel necesaria para\\nque el rival ejecute un ataque doble en combate\".\\n\\nSe reduce en un 40 % el da\u00f1o de los ataques\\nenemigos durante el enfrentamiento a los aliados\\ncon los que la unidad comparta una relaci\u00f3n\\nde apoyo y a los aliados con el efecto\u3010V\u00ednculo\u3011\\nactivo (sin contar las habilidades especiales\\ncon \u00e1rea de efecto; se considera equivalente\\nal efecto de reducci\u00f3n de da\u00f1o de una habilidad\\nespecial; este efecto se activa solo 1 vez por\\nturno si el rival inicia el ataque y el n\u00famero\\nde casillas existentes entre la de dichos aliados\\ny la del rival \u2014incluyendo la de dicho rival\u2014\\nes \u2264 3; este efecto se puede activar m\u00faltiples\\nveces si los aliados inician el ataque, o si el rival\\ninicia el ataque y el n\u00famero de casillas existentes\\nentre la de dichos aliados y la del rival\\n\u2014incluyendo la de dicho rival\u2014 es \u2265 4).\\n\\nSe reduce en un 40 % el da\u00f1o de los ataques\\nenemigos en combate (sin contar las habilidades\\nespeciales con \u00e1rea de efecto) y, adem\u00e1s,\\nsi la unidad puede realizar un ataque doble\\nal reducirse en 10 puntos la diferencia de Vel\\nnecesaria para ejecutarlo (sin contar los ataques\\ndobles que se han garantizado o impedido),\\nactiva\u3010Ataque incesante 100 %\u3011durante\\nel enfrentamiento.\\n\\n\u3010V\u00ednculo\u3011\\nOtorga un estado que puede activar los efectos\\nde determinadas habilidades de la unidad\\nhasta el final del turno.\\n\\n\u3010Inspiraci\u00f3n divina\u3011\\nEl Ata, Vel, Def y Res de la unidad aumentan\\nen una cuant\u00eda equivalente a X \u00d7 3 en combate,\\ndonde X equivale al n\u00famero de aliados situados\\nen un radio de 3 casillas de la unidad que\\ncuenten con el efecto Inspiraci\u00f3n divina\\n(excluyendo a la unidad; m\u00e1x.: 2). Adem\u00e1s,\\ndurante el enfrentamiento, la unidad obtiene\\n- X a su cuenta atr\u00e1s antes del primer ataque\\ndel rival y recupera X \u00d7 4 PV tras atacar\\na su rival en combate.\\n\\n\u3010Ataque incesante 100 %\u3011\\nInmediatamente despu\u00e9s de ejecutar un ataque\\ndoble, la unidad realiza otro ataque adicional\\ne inflige un 100 % de su da\u00f1o normal\\n(si la unidad no puede ejecutar un ataque doble,\\neste efecto se activa en el momento en el que\\nel segundo ataque hubiera tenido lugar; este\\nefecto se considera un ataque doble, as\u00ed que\\nlos efectos que reducen el da\u00f1o en combate\\nse siguen aplicando, pero se ignoran los que\\nimpiden los ataques dobles o que se ataque\\ndos veces; solo se aplica el valor m\u00e1s alto;\\nno acumulable)."
 	},
 	{
 		"key": "MSID_H_\u771f\u7d46\u30fb\u795e\u7adc\u7834_NOSKW",
 		"value": "$aCuando se ejecuta la habilidad especial,\\nla unidad aumenta el da\u00f1o en una cuant\u00eda\\nequivalente a su Vel.\\n\\nPermite contratacar independientemente\\nde lo lejos que est\u00e9 el enemigo.\\n\\nAl inicio del turno del jugador o, al defender\\nen los asaltos et\u00e9reos, al inicio del primer turno\\ndel enemigo, si no hay aliados en el mapa\\ncon los que la unidad comparta una relaci\u00f3n\\nde apoyo, otorga el efecto\u3010V\u00ednculo\u3011a los aliados\\ncon el valor de Ata m\u00e1s alto al inicio de la batalla\\n(\"al inicio de la batalla\" excluye los aumentos\\nde Ata otorgados tras desplegar a dichos aliados,\\ncomo los efectos m\u00edticos o legendarios, h\u00e9roes\\nde temporada, Gran talento, etc.).\\n\\nAl inicio del turno del jugador o del turno del rival,\\nla unidad y los aliados situados en un radio\\nde 3 casillas de esta obtienen, durante 1 turno,\\nlos efectos\u3010Inspiraci\u00f3n divina\u3011y \"aumenta\\nen 10 puntos la diferencia de Vel necesaria para\\nque el rival ejecute un ataque doble en combate\".\\n\\nSe reduce en un 40 % el da\u00f1o de los ataques\\nenemigos durante el enfrentamiento a los aliados\\ncon los que la unidad comparta una relaci\u00f3n\\nde apoyo y a los aliados con el efecto\u3010V\u00ednculo\u3011\\nactivo (sin contar las habilidades especiales\\ncon \u00e1rea de efecto; se considera equivalente\\nal efecto de reducci\u00f3n de da\u00f1o de una habilidad\\nespecial; este efecto se activa solo 1 vez por\\nturno si el rival inicia el ataque y el n\u00famero\\nde casillas existentes entre la de dichos aliados\\ny la del rival \u2014incluyendo la de dicho rival\u2014\\nes \u2264 3; este efecto se puede activar m\u00faltiples\\nveces si los aliados inician el ataque, o si el rival\\ninicia el ataque y el n\u00famero de casillas existentes\\nentre la de dichos aliados y la del rival\\n\u2014incluyendo la de dicho rival\u2014 es \u2265 4).\\n\\nSe reduce en un 40 % el da\u00f1o de los ataques\\nenemigos en combate (sin contar las habilidades\\nespeciales con \u00e1rea de efecto) y, adem\u00e1s,\\nsi la unidad puede realizar un ataque doble\\nal reducirse en 10 puntos la diferencia de Vel\\nnecesaria para ejecutarlo (sin contar los ataques\\ndobles que se han garantizado o impedido),\\nactiva\u3010Ataque incesante 100 %\u3011durante\\nel enfrentamiento."
+	},
+	{
+		"key": "MSID_H_\u771f\u7d46\u30fb\u795e\u7adc\u7834_SKWINFO",
+		"value": "\u3010V\u00ednculo\u3011\\nMSKW_\u7e01_Data_v1007b_engage\\n\u3010Inspiraci\u00f3n divina\u3011\\nMSKW_\u795e\u7adc\u306e\u7d50\u675f_Data_v1007b_engage\\n\u3010Ataque incesante 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1007b_engage"
+	},
+	{
+		"key": "MSKW_\u7e01_Data_v1007b_engage",
+		"value": "Otorga un estado que puede activar los efectos\\nde determinadas habilidades de la unidad\\nhasta el final del turno."
+	},
+	{
+		"key": "MSKW_\u795e\u7adc\u306e\u7d50\u675f_Data_v1007b_engage",
+		"value": "El Ata, Vel, Def y Res de la unidad aumentan\\nen una cuant\u00eda equivalente a X \u00d7 3 en combate,\\ndonde X equivale al n\u00famero de aliados situados\\nen un radio de 3 casillas de la unidad que\\ncuenten con el efecto Inspiraci\u00f3n divina\\n(excluyendo a la unidad; m\u00e1x.: 2). Adem\u00e1s,\\ndurante el enfrentamiento, la unidad obtiene\\n- X a su cuenta atr\u00e1s antes del primer ataque\\ndel rival y recupera X \u00d7 4 PV tras atacar\\na su rival en combate."
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1007b_engage",
+		"value": "Inmediatamente despu\u00e9s de ejecutar un ataque\\ndoble, la unidad realiza otro ataque adicional\\ne inflige un 100 % de su da\u00f1o normal\\n(si la unidad no puede ejecutar un ataque doble,\\neste efecto se activa en el momento en el que\\nel segundo ataque hubiera tenido lugar; este\\nefecto se considera un ataque doble, as\u00ed que\\nlos efectos que reducen el da\u00f1o en combate\\nse siguen aplicando, pero se ignoran los que\\nimpiden los ataques dobles o que se ataque\\ndos veces; solo se aplica el valor m\u00e1s alto;\\nno acumulable)."
 	},
 	{
 		"key": "MSID_H_\u7adc\u306e\u708e\u8328",
@@ -684,6 +728,14 @@
 		"value": "$aPermite contratacar independientemente\\nde lo lejos que est\u00e9 el enemigo.\\n\\nAl inicio del turno del jugador o del turno del rival,\\nla unidad y los aliados situados en un radio\\nde 3 casillas de esta obtienen, durante 1 turno,\\nlos efectos\u3010Inspiraci\u00f3n divina\u3011,\u3010Muro\u3011y\\n\"se reduce en un 80 % el da\u00f1o de las habilidades\\nespeciales con \u00e1rea de efecto (sin contar\\nlas efectuadas por Sombras)\".\\n\\nSi el n\u00famero de aliados situados en un radio\\nde 3 casillas de la unidad es \u2265 3, tras activarse\\nlos efectos de inicio del turno del rival o tras\\nun combate iniciado por el enemigo, se anulan\\nlas penalizaciones de la unidad (sin contar\\nlas penalizaciones que se aplican a la vez).\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 9, inflige\\nX puntos de da\u00f1o adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto)\\ny se reduce en X puntos el da\u00f1o que sufre\\nla unidad durante el enfrentamiento (incluso\\nal ocasionar da\u00f1o con una habilidad especial\\ncon \u00e1rea de efecto; sin contar las efectuadas\\npor Sombras; si el efecto de esta habilidad que\\nsolo se activa 1 vez por mapa para el batall\u00f3n\\ndel jugador ya se ha activado al empezar el\\ncombate, X = 20; de lo contrario, X = 10).\\n\\nSi el n\u00famero de aliados situados en un radio\\nde 3 casillas de la unidad es \u2265 3, el rival inicia\\nel ataque y la unidad tiene PV > 1, esta sobrevive\\na un ataque mortal durante el enfrentamiento\\ncon 1 PV restante y, tras el combate, la unidad\\nrecupera 99 PV (el efecto solo se activa\\n1 vez por mapa para el batall\u00f3n del jugador;\\nno acumulable con efectos de habilidades no\\nespeciales que permitan a la unidad sobrevivir\\ncon 1 PV a un ataque mortal; cuando se active\\notro efecto semejante en una unidad a la que\\nse haya otorgado este efecto, el efecto\\nde esta habilidad tambi\u00e9n se activar\u00e1)."
 	},
 	{
+		"key": "MSID_H_\u771f\u7d0b\u7ae0\u306e\u5947\u8de1_SKWINFO",
+		"value": "\u3010Inspiraci\u00f3n divina\u3011\\nMSKW_\u795e\u7adc\u306e\u7d50\u675f_Data_v1007b_engage\\n\u3010Muro\u3011\\nMSKW_\u9632\u58c1_\u77ed_Data_v1007b_engage"
+	},
+	{
+		"key": "MSKW_\u9632\u58c1_\u77ed_Data_v1007b_engage",
+		"value": "Los enemigos con un alcance de 1 no se podr\u00e1n\\ndesplazar por las casillas adyacentes a la unidad\\n(sin efecto frente a la habilidad Pasar). Los\\nenemigos con un alcance de 2 no se podr\u00e1n\\ndesplazar por un radio de dos casillas de la\\nunidad (sin efecto frente a la habilidad Pasar)."
+	},
+	{
 		"key": "MSID_H_\u653b\u901f\u7121\u6b20\u30fb\u751f\u547d",
 		"value": "Otorga PV + 7.\\n\\nAl inicio del combate, si la unidad tiene\\nPV \u2265 25 %, o si se encuentra en un radio\\nde 3 casillas de un aliado, obtiene Ata y Vel + 9,\\ninflige 7 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto)\\ny se reduce en 7 puntos el da\u00f1o que inflige\\nel primer ataque del enemigo durante\\nel enfrentamiento (\"primer ataque\" suele referirse\\nsolo al primer golpe; en cambio, con efectos que\\notorgan \"la unidad ataca 2 veces\", se refiere\\nal primero y al segundo). Adem\u00e1s, si la Vel\\nde la unidad supera la Vel del rival, se anulan\\nlos efectos que garantizan un ataque doble\\nde los enemigos y los efectos que impiden que\\nsea la unidad quien ejecute uno en combate.\\n\\nAl inicio del enfrentamiento, si la unidad tiene\\nPV \u2265 25 % y se encuentra en un radio de\\n3 casillas de un aliado, obtiene una bonificaci\u00f3n\\nadicional de Ata y Vel + 3 en combate.\\n\\nAl inicio del enfrentamiento, si la unidad tiene\\nPV \u2265 25 %, o si se encuentra en un radio\\nde 3 casillas de un aliado, recupera 7 PV\\ntras el combate."
 	},
@@ -696,6 +748,22 @@
 		"value": "$aLa unidad puede atravesar casillas ocupadas\\npor rivales.\\n\\nSi la unidad usa habilidades de potenciar\\natributos o de apoyo de desplazamiento\\nsobre un aliado, este obtiene\u3010Persuasi\u00f3n\u3011\\ndurante 1 turno.\\n\\nSi la unidad usa habilidades de potenciar\\natributos o de apoyo de desplazamiento sobre\\nun aliado, o viceversa, otorga, durante 1 turno,\\nAta y Vel + 6,\u3010Empat\u00eda\u3011y\u3010Portal del tiempo\u3011a\\nla unidad, a dicho aliado, y a los aliados situados\\nen un radio de 2 casillas de la unidad y de dicho\\naliado despu\u00e9s de moverse, as\u00ed como - 1\\na sus cuentas atr\u00e1s (1 vez por turno).\\n\\nLa unidad y los aliados en el mapa que tengan\\nel efecto\u3010Persuasi\u00f3n\u3011activo infligen X puntos\\nde da\u00f1o adicionales en combate (donde X\\nequivale a la mayor bonificaci\u00f3n total de\\nAta + Vel de entre las que poseen la unidad y los\\naliados con el efecto\u3010Persuasi\u00f3n\u3011activo + 10;\\nsin contar las habilidades especiales con \u00e1rea\\nde efecto) y, si Protecci\u00f3n no se activa,\\natacan 2 veces durante el enfrentamiento.\\n\\nLos aliados en el mapa que tengan el\\nefecto\u3010Empat\u00eda\u3011activo, pero que no tengan\\nel efecto\u3010Persuasi\u00f3n\u3011activo, infligen 10 puntos\\nde da\u00f1o adicionales en combate (sin contar\\nlas habilidades especiales con \u00e1rea de efecto).\\n\\nLos enemigos sufren Ata, Vel y Res - 5, se reduce\\nen 15 puntos el da\u00f1o de los ataques enemigos\\n(sin contar las habilidades especiales con \u00e1rea\\nde efecto), se anulan los efectos que garantizan\\nun ataque doble de los enemigos y los efectos\\nque impiden que sea la unidad quien ejecute uno\\ny, adem\u00e1s, la unidad obtiene - 1 a la cuenta atr\u00e1s\\npor cada ataque durante el enfrentamiento\\n(solo se aplica el valor m\u00e1s alto; no acumulable)."
 	},
 	{
+		"key": "MSID_H_\u5149\u306e\u5973\u795e\u306e\u5a18_SKWINFO",
+		"value": "\u3010Persuasi\u00f3n\u3011\\nMSKW_\u304a\u306d\u3060\u308a_Data_v1007b_engage\\n\u3010Empat\u00eda\u3011\\nMSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1007b_engage\\n\u3010Portal del tiempo\u3011\\nMSKW_\u6642\u306e\u9580_Data_v1007b_engage"
+	},
+	{
+		"key": "MSKW_\u304a\u306d\u3060\u308a_Data_v1007b_engage",
+		"value": "Otorga un estado que puede activar ciertos\\nefectos de habilidades en la unidad."
+	},
+	{
+		"key": "MSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1007b_engage",
+		"value": "El Ata, Vel, Def y Res de la unidad aumentan\\nen una cuant\u00eda equivalente al n\u00famero de tipos\\nde efectos de bonificaci\u00f3n y penalizaci\u00f3n\\nactivos en el batall\u00f3n del jugador y del rival en\\ncombate (m\u00e1x.: 7; sin contar las bonificaciones\\ny las penalizaciones a los atributos)."
+	},
+	{
+		"key": "MSKW_\u6642\u306e\u9580_Data_v1007b_engage",
+		"value": "Los aliados situados en un radio de 4 casillas\\nde la unidad podr\u00e1n moverse a una de sus\\ncasillas adyacentes (solo ese turno)."
+	},
+	{
 		"key": "MSID_H_\u9739\u9742\u9583\u96fb\u30fb\u9b3c\u6ca1",
 		"value": "$aPermite usar\u3010Movilidad (Dist. +1; M\u00e1ximo: \uff14)\u3011.\\n\\nAl inicio del turno, la unidad podr\u00e1 moverse\\n1 casilla m\u00e1s (solo ese turno; no acumulable).\\n\\nLa unidad obtiene Ata, Vel, Def y Res + X\\n(donde X equivale a 2 \u00d7 el n\u00famero de casillas\\nexistentes entre la posici\u00f3n inicial y la final\\nde quien haya iniciado el ataque; m\u00e1x.: 6), inflige\\n5 puntos de da\u00f1o adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto)\\ny se reduce en 5 puntos el da\u00f1o que inflige\\nel primer ataque del enemigo en combate\\n(\"primer ataque\" suele referirse solo al primer\\ngolpe; en cambio, con efectos que otorgan\\n\"la unidad ataca 2 veces\", se refiere\\nal primero y al segundo).\\n\\n\u3010Movilidad (Dist. +1; M\u00e1ximo: \uff14)\u3011\\nDespu\u00e9s de atacar, usar una habilidad de apoyo\\no destruir una estructura, la unidad puede\\nmoverse un n\u00famero de casillas igual a las que\\nhubiera entre su posici\u00f3n inicial y final antes\\nde realizar dicha acci\u00f3n + 1 (m\u00e1x.: \uff14).\\n\\n(La unidad se desplaza seg\u00fan su tipo\\nde movimiento y una vez por turno. No puede\\natacar ni usar habilidades de apoyo. Solo se\\naplica el valor m\u00e1s alto. No acumulable.\\nDespu\u00e9s de moverse, si se activa una habilidad\\nque otorgue otra acci\u00f3n \u2014como Impacto final\u2014,\\nMovilidad se activar\u00e1 despu\u00e9s de la acci\u00f3n\\notorgada. El movimiento base de la unidad no\\ntiene efecto en el movimiento otorgado. No\\npuede desplazarse \u2014usando habilidades como\\nRescate\u2014 m\u00e1s casillas de las que le permitir\u00eda\\nel efecto normal de Movilidad.)"
 	},
@@ -704,12 +772,28 @@
 		"value": "$aPermite usar\u3010Movilidad (Dist. +1; M\u00e1ximo: \uff14)\u3011.\\n\\nAl inicio del turno, la unidad podr\u00e1 moverse\\n1 casilla m\u00e1s (solo ese turno; no acumulable).\\n\\nLa unidad obtiene Ata, Vel, Def y Res + X\\n(donde X equivale a 2 \u00d7 el n\u00famero de casillas\\nexistentes entre la posici\u00f3n inicial y la final\\nde quien haya iniciado el ataque; m\u00e1x.: 6), inflige\\n5 puntos de da\u00f1o adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto)\\ny se reduce en 5 puntos el da\u00f1o que inflige\\nel primer ataque del enemigo en combate\\n(\"primer ataque\" suele referirse solo al primer\\ngolpe; en cambio, con efectos que otorgan\\n\"la unidad ataca 2 veces\", se refiere\\nal primero y al segundo)."
 	},
 	{
+		"key": "MSID_H_\u9739\u9742\u9583\u96fb\u30fb\u9b3c\u6ca1_SKWINFO",
+		"value": "\u3010Movilidad (Dist. +1; M\u00e1ximo: \uff14)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\uff14_Data_v1007b_engage"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\uff14_Data_v1007b_engage",
+		"value": "Despu\u00e9s de atacar, usar una habilidad de apoyo\\no destruir una estructura, la unidad puede\\nmoverse un n\u00famero de casillas igual a las que\\nhubiera entre su posici\u00f3n inicial y final antes\\nde realizar dicha acci\u00f3n + 1 (m\u00e1x.: \uff14).\\n\\n(La unidad se desplaza seg\u00fan su tipo\\nde movimiento y una vez por turno. No puede\\natacar ni usar habilidades de apoyo. Solo se\\naplica el valor m\u00e1s alto. No acumulable.\\nDespu\u00e9s de moverse, si se activa una habilidad\\nque otorgue otra acci\u00f3n \u2014como Impacto final\u2014,\\nMovilidad se activar\u00e1 despu\u00e9s de la acci\u00f3n\\notorgada. El movimiento base de la unidad no\\ntiene efecto en el movimiento otorgado. No\\npuede desplazarse \u2014usando habilidades como\\nRescate\u2014 m\u00e1s casillas de las que le permitir\u00eda\\nel efecto normal de Movilidad.)"
+	},
+	{
 		"key": "MSID_H_\u5f71\u52a9\u30fb\u5f15\u623b\u30fb\u5341\u7d0b\u7ae0",
 		"value": "$aCuando se activa Movilidad, permite a la unidad\\nusar\u3010Refugio\u3011en un aliado (no se considera\\ncomo una habilidad de apoyo; no se activa\\nsi ya hay efectos similares activos).\\n\\nLa unidad y los aliados situados en una cruz de\\n3 columnas y 3 filas respecto a esta obtienen\\nAta, Vel, Def y Res + 4 en combate y recuperan\\n7 PV tras el enfrentamiento.\\n\\nLa unidad inflige 5 puntos de da\u00f1o adicionales\\n(sin contar las habilidades especiales con \u00e1rea\\nde efecto) y se reduce en 5 puntos el da\u00f1o que\\ninflige el primer ataque del enemigo en combate\\n(\"primer ataque\" suele referirse solo al primer\\ngolpe; en cambio, con efectos que otorgan\\n\"la unidad ataca 2 veces\", se refiere\\nal primero y al segundo).\\n\\n\u3010Refugio\u3011\\nAlcance de 1. Desplaza al objetivo desde\\nuna casilla adyacente a la unidad a su opuesta."
 	},
 	{
 		"key": "MSID_H_\u5f71\u52a9\u30fb\u5f15\u623b\u30fb\u5341\u7d0b\u7ae0_NOSKW",
 		"value": "$aCuando se activa Movilidad, permite a la unidad\\nusar\u3010Refugio\u3011en un aliado (no se considera\\ncomo una habilidad de apoyo; no se activa\\nsi ya hay efectos similares activos).\\n\\nLa unidad y los aliados situados en una cruz de\\n3 columnas y 3 filas respecto a esta obtienen\\nAta, Vel, Def y Res + 4 en combate y recuperan\\n7 PV tras el enfrentamiento.\\n\\nLa unidad inflige 5 puntos de da\u00f1o adicionales\\n(sin contar las habilidades especiales con \u00e1rea\\nde efecto) y se reduce en 5 puntos el da\u00f1o que\\ninflige el primer ataque del enemigo en combate\\n(\"primer ataque\" suele referirse solo al primer\\ngolpe; en cambio, con efectos que otorgan\\n\"la unidad ataca 2 veces\", se refiere\\nal primero y al segundo)."
+	},
+	{
+		"key": "MSID_H_\u5f71\u52a9\u30fb\u5f15\u623b\u30fb\u5341\u7d0b\u7ae0_SKWINFO",
+		"value": "\u3010Refugio\u3011\\nMSKW_\u5f15\u304d\u623b\u3057_Data_v1007b_engage"
+	},
+	{
+		"key": "MSKW_\u5f15\u304d\u623b\u3057_Data_v1007b_engage",
+		"value": "Alcance de 1. Desplaza al objetivo desde\\nuna casilla adyacente a la unidad a su opuesta."
 	},
 	{
 		"key": "MID_CHAPTER_TITLE_C1009",

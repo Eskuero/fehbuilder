@@ -596,6 +596,26 @@
 		"value": "$aConferisce PS +5.\\n\\nSe l'unit\u00e0 pu\u00f2 trasformarsi, le trasformazioni\\nottengono la condizione di attivazione \"se l'unit\u00e0\\nsi trova entro 2 spazi da un alleato drago o\\nbestia, o se \u00e8 adiacente a 2 o meno alleati che\\nnon sono drago o bestia\" in aggiunta a quelle\\npreesistenti.\\n\\nSe in difesa in Blitz eterei e se le condizioni per\\nla trasformazione sono soddisfatte all'inizio del\\nturno 1 del nemico, l'unit\u00e0 si trasforma.\\n\\nConferisce\u3010Ozio\u3011e\u3010Salus\u3011all'unit\u00e0 e agli alleati\\nentro 3 spazi dall'unit\u00e0 per 1 turno all'inizio della\\nfase del giocatore o di quella nemica.\\n\\nConferisce Att/Vel/Dif/Res +9 all'unit\u00e0, l'unit\u00e0\\ninfligge +7 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto), riduce di 7 il danno da\\nattacchi del nemico (incluse le abilit\u00e0 speciali\\ncon area d'effetto; escluse quelle dei r\u00f8kkr) e\\nconferisce contatore -2 all'unit\u00e0 prima del primo\\nattacco del nemico durante lo scontro."
 	},
 	{
+		"key": "MSID_H_\u306e\u3093\u3073\u308a\u3060\u3089\u30fc\u3093_SKWINFO",
+		"value": "\u3010Ozio\u3011\\nMSKW_\u306e\u3093\u3073\u308a\u3060\u3089\u30fc\u3093_Data_v1006c_legend\\n\u3010Salus\u3011\\nMSKW_\u6cbb\u7652_Data_v1006c_legend"
+	},
+	{
+		"key": "MSKW_\u6cbb\u7652_Data_v1006c_legend_SKWINFO",
+		"value": "\u3010Ferite profonde\u3011\\nMSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1006c_legend"
+	},
+	{
+		"key": "MSKW_\u306e\u3093\u3073\u308a\u3060\u3089\u30fc\u3093_Data_v1006c_legend",
+		"value": "Conferisce Att/Vel/Dif/Res +4 all'unit\u00e0,\\nAtt/Vel/Dif/Res dell'unit\u00e0 aumentano\\nulteriormente di un valore pari alla pi\u00f9 alta\\ntra le penalit\u00e0 attive su ognuno di quei\\nparametri degli alleati entro 2 spazi dall'unit\u00e0\\n(ogni parametro \u00e8 calcolato singolarmente),\\nrimuove le penalit\u00e0 dall'unit\u00e0 e riduce di 7\\nil danno da attacchi del nemico durante\\nlo scontro (incluse le abilit\u00e0 speciali con\\narea d'effetto; escluse quelle dei r\u00f8kkr)."
+	},
+	{
+		"key": "MSKW_\u6cbb\u7652_Data_v1006c_legend",
+		"value": "Riduce l'effetto di\u3010Ferite profonde\u3011sull'unit\u00e0\\ndel 50% durante lo scontro e ripristina il 40%\\ndei PS massimi dell'unit\u00e0 dopo l'inizio dello\\nscontro dell'unit\u00e0 per 1 turno (si attiva dopo\\ngli effetti che infliggono danni dopo l'inizio\\ndello scontro; non cumulabile; si applica solo\\nil valore pi\u00f9 alto)."
+	},
+	{
+		"key": "MSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1006c_legend",
+		"value": "I PS dell'unit\u00e0 non possono essere ripristinati\\ndurante la sua prossima azione."
+	},
+	{
 		"key": "MSID_H_\u9244\u58c1\u968a\u5f62",
 		"value": "Infligge Att/Dif/Res -4 al nemico, infligge danni\\naggiuntivi pari al 25% della Dif dell'unit\u00e0 (escluse\\nle abilit\u00e0 speciali con area d'effetto), riduce del\\n25% della Dif dell'unit\u00e0 il danno da attacchi del\\nnemico (escluse le abilit\u00e0 speciali con area\\nd'effetto) e l'unit\u00e0 esegue un attacco doppio\\ndurante lo scontro.\\n\\nSe il nemico attacca per primo e se l'unit\u00e0 ha\\nDif uguale o superiore alla Dif del nemico +5 e\\nil numero di spazi dallo spazio dell'unit\u00e0 allo\\nspazio del nemico \u00e8 uguale o superiore a 4 o,\\nse \u00e8 il primo scontro di questo turno in cui\\nil nemico attacca per primo l'unit\u00e0 e il numero di\\nspazi dallo spazio dell'unit\u00e0 allo spazio del\\nnemico \u00e8 minore o uguale a 3, riduce di\\nun massimo di 1 il danno dell'attacco doppio\\ndel nemico durante lo scontro."
 	},
@@ -606,6 +626,14 @@
 	{
 		"key": "MSID_H_\u76fe\u306e\u8b77\u308a\u624b\u30fb\u9060\u30fb\u8328_NOSKW",
 		"value": "$aSe un nemico con 2 di Rgg attacca per primo\\nun alleato entro 2 spazi dall'unit\u00e0,\\nattiva\u3010Aiuto\u3011sull'unit\u00e0.\\n\\nSe il nemico ha 2 di Rgg, conferisce Dif/Res +4\\nall'unit\u00e0 e riduce di 5 il danno del primo attacco\\ndel nemico durante lo scontro (con \"primo\\nattacco\" si intende normalmente il primo colpo,\\nmentre per gli effetti che conferiscono \"esegue\\ndue attacchi\", si intende il primo e il secondo\\ncolpo) e l'attacco successivo dell'unit\u00e0 infligge\\ndanni aggiuntivi pari al 40% del danno inflitto\\ndall'attacco del nemico prima della riduzione\\n(si azzera alla fine dello scontro; non cumulabile;\\nsi applica solo il valore pi\u00f9 alto)."
+	},
+	{
+		"key": "MSID_H_\u76fe\u306e\u8b77\u308a\u624b\u30fb\u9060\u30fb\u8328_SKWINFO",
+		"value": "\u3010Aiuto\u3011\\nMSKW_\u8b77\u308a\u624b_Data_v1006c_legend"
+	},
+	{
+		"key": "MSKW_\u8b77\u308a\u624b_Data_v1006c_legend",
+		"value": "L'unit\u00e0 occupa lo spazio dell'alleato, partecipa\\nallo scontro al posto di quell'alleato e riceve\\ntutti gli effetti che si verificano dopo lo scontro.\\n\\nAiuto non si attiva se l'alleato \u00e8 su un terreno in\\ncui l'unit\u00e0 non pu\u00f2 spostarsi o se pi\u00f9 unit\u00e0 sono\\nin grado di usare Aiuto durante lo stesso scontro.\\nSe Aiuto si attiva, gli effetti sul movimento dopo\\nlo scontro non si verificano."
 	},
 	{
 		"key": "MID_STAGE_HONOR_L0102",

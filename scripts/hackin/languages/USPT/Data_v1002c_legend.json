@@ -608,12 +608,32 @@
 		"value": "$aAcelera a execu\u00e7\u00e3o de habilidades especiais\\n(contagem regressiva -1).\\nEficaz contra drag\u00f5es.\\n\\nSe o alcance do inimigo = 2, calcula o dano\\nusando Def. ou Res. do inimigo (a que tiver\\nvalor mais baixo).\\n\\nNo in\u00edcio da fase do jogador ou da fase\\ndo inimigo, concede Atq./Res. +6,\\n\u3010Selo de fogo\u3011e \"concede -1 \u00e0 contagem\\nregressiva da habilidade especial por cada\\nataque durante o combate (s\u00f3 o valor mais\\nalto se aplica; n\u00e3o cumulativo)\" \u00e0 unidade\\ne aos aliados em um raio de 3 espa\u00e7os\\nda unidade por uma rodada.\\n\\nPara a unidade e aliados em um raio de\\n3 espa\u00e7os da unidade, impede a neutraliza\u00e7\u00e3o\\nde b\u00f4nus de atributos e efeitos de\u3010B\u00f4nus\u3011\\nap\u00f3s a ativa\u00e7\u00e3o dos efeitos de in\u00edcio de\\nrodada na fase do jogador ou na fase\\ndo inimigo, ou quando o inimigo usa\\nhabilidades duplas ou harmonizadas,\\n(n\u00e3o impede efeitos que nomeiam um efeito\\nde estado especifico a ser cancelado).\\n\\nConcede Atq./Vel./Def./Res. +15 \u00e0 unidade,\\na unidade inflige +25 pontos de dano (exclui\\nhabilidades especiais com \u00e1rea de efeito),\\nreduz o dano de ataques do inimigo em\\n15 pontos (exclui habilidades especiais com\\n\u00e1rea de efeito) e reduz o dano em mais 15\\nquando o ataque do inimigo ativa a habilidade\\nespecial dele (exclui habilidades especiais com\\n\u00e1rea de efeito), e tamb\u00e9m, se o ataque\\ndo inimigo pode ativar a habilidade especial\\ndele e Res. (uni.) \u2265 Res. (ini.) +5, ativa\\nos seguintes efeitos durante o combate:\\ninflige +1 \u00e0 contagem regressiva da habilidade\\nespecial do inimigo antes do primeiro ataque\\ndo inimigo e, se o inimigo \"ataca duas vezes\",\\nantes do segundo golpe do inimigo tamb\u00e9m\\n(n\u00e3o pode superar o valor m\u00e1ximo da contagem\\nregressiva da habilidade especial do inimigo)."
 	},
 	{
+		"key": "MSID_H_\u899a\u9192\u306e\u30d6\u30ec\u30b9_SKWINFO",
+		"value": "\u3010Selo de fogo\u3011\\nMSKW_\u708e\u306e\u7d0b\u7ae0_Data_v1002c_legend\\n\u3010B\u00f4nus\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1002c_legend"
+	},
+	{
+		"key": "MSKW_\u708e\u306e\u7d0b\u7ae0_Data_v1002c_legend",
+		"value": "Neutraliza b\u00f4nus de efic\u00e1cia contra todos\\nos tipos de movimentos.\\n\\nConcede b\u00f4nus de Atq./Vel./Def./Res. \u00e0 unidade\\n= o valor mais alto de cada b\u00f4nus de atributo\\nentre a unidade e os aliados em um raio de 2\\nespa\u00e7os da unidade (calcula cada b\u00f4nus de\\natributo separadamente) e reduz o dano do\\nprimeiro ataque do inimigo em 10% durante o\\ncombate (\"primeiro ataque\" normalmente\\nsignifica apenas o primeiro golpe; para efeitos\\nque concedem \"unidade ataca duas vezes\",\\nsignifica o primeiro e o segundo golpes)."
+	},
+	{
+		"key": "MSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1002c_legend",
+		"value": "Todos os efeitos ativados \"por uma rodada\"\\nou \"apenas naquela rodada\". Inclui b\u00f4nus de\\nhabilidades como n\u00edmias e elevadas e os\\nefeitos positivos, como movimento extra ou\\nde habilidades como Dom\u00ednio."
+	},
+	{
 		"key": "MSID_H_\u91cd\u88c5\u306e\u53cc\u6c37",
 		"value": "$aQuando a habilidade especial \u00e9 ativada,\\naumenta o dano com base na Res. (uni.).\\n\\nReduz o dano dos ataques do inimigo em 40%\\ndurante o combate (duas vezes por combate;\\nexclui habilidades especiais com \u00e1rea de efeito).\\n\\nNo in\u00edcio da rodada, concede Atq./Res.\\n\u3010Grande talento\u3011+2 \u00e0 unidade. Ap\u00f3s o combate,\\nse a habilidade especial da unidade tiver\\nsido ativada, concede Atq./Res.\u3010Grande talento\u3011\\n+4 \u00e0 unidade.\\n\\n(Esta habilidade concede um m\u00e1ximo\\nde\u3010Grande talento\u3011+10).\\n\\n\u3010Grande talento\u3011\\nAdiciona o valor de Grande Talento (+X) aos\\natributos especificados (at\u00e9 o final da batalha;\\no valor m\u00e1ximo de X \u00e9 determinado pelo\\natributo com um limite de 99, sendo cada\\natributo calculado separadamente sem poder\\nultrapassar o valor m\u00e1ximo de cada habilidade;\\nmelhorias aos atributos n\u00e3o s\u00e3o consideradas\\nefeitos de b\u00f4nus)."
 	},
 	{
 		"key": "MSID_H_\u91cd\u88c5\u306e\u53cc\u6c37_NOSKW",
 		"value": "$aQuando a habilidade especial \u00e9 ativada,\\naumenta o dano com base na Res. (uni.).\\n\\nReduz o dano dos ataques do inimigo em 40%\\ndurante o combate (duas vezes por combate;\\nexclui habilidades especiais com \u00e1rea de efeito).\\n\\nNo in\u00edcio da rodada, concede Atq./Res.\\n\u3010Grande talento\u3011+2 \u00e0 unidade. Ap\u00f3s o combate,\\nse a habilidade especial da unidade tiver\\nsido ativada, concede Atq./Res.\u3010Grande talento\u3011\\n+4 \u00e0 unidade.\\n\\n(Esta habilidade concede um m\u00e1ximo\\nde\u3010Grande talento\u3011+10)."
+	},
+	{
+		"key": "MSID_H_\u91cd\u88c5\u306e\u53cc\u6c37_SKWINFO",
+		"value": "\u3010Grande talento\u3011\\nMSKW_\u5927\u5668_Data_v1002c_legend"
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1002c_legend",
+		"value": "Adiciona o valor de Grande Talento (+X) aos\\natributos especificados (at\u00e9 o final da batalha;\\no valor m\u00e1ximo de X \u00e9 determinado pelo\\natributo com um limite de 99, sendo cada\\natributo calculado separadamente sem poder\\nultrapassar o valor m\u00e1ximo de cada habilidade;\\nmelhorias aos atributos n\u00e3o s\u00e3o consideradas\\nefeitos de b\u00f4nus)."
 	},
 	{
 		"key": "MSID_H_\u771f\u65b0\u305f\u306a\u308b\u795e\u7adc\u738b",

@@ -596,6 +596,18 @@
 		"value": "$aFacilita la ejecuci\u00f3n de habilidades especiales:\\n- 1 a la cuenta atr\u00e1s. Contra enemigos con\\nalcance de 2, el da\u00f1o se calcula a partir de\\nsu Def o Res (la que tenga el valor m\u00e1s bajo).\\n\\nAl inicio del turno del jugador o del turno del rival,\\nla unidad y los aliados situados en un radio de\\n2 casillas de esta obtienen, durante 1 turno,\\nAta y Vel + 6, as\u00ed como los efectos\u3010Reflejar\u3011,\\n\u3010Megabonificaci\u00f3n\u3011y \"el rival no podr\u00e1 ejecutar\\nun ataque doble\".\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 15,\\ninflige 25 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto),\\nse reduce en 15 puntos el da\u00f1o de los ataques\\nenemigos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto), se reduce en 15 puntos\\nadicionales el da\u00f1o de las habilidades especiales\\ndel rival (sin contar las habilidades especiales\\ncon \u00e1rea de efecto), se reduce en X puntos\\nla diferencia de Vel necesaria para que la unidad\\nejecute un ataque doble y aumenta en X puntos\\nla diferencia de Vel necesaria para que lo haga\\nel rival (si la Def de la unidad supera la del rival,\\nX = 10 + la diferencia de atributos de Def \u00d7 2;\\nde lo contrario, X = 10) y, adem\u00e1s, la unidad\\nobtiene - 2 a la cuenta atr\u00e1s antes de su primer\\nataque doble en combate."
 	},
 	{
+		"key": "MSID_H_\u96a0\u68f2\u306e\u30d6\u30ec\u30b9_SKWINFO",
+		"value": "\u3010Reflejar\u3011\\nMSKW_\u53cd\u5c04_Data_v1008c_legend\\n\u3010Megabonificaci\u00f3n\u3011\\nMSKW_\u771f\u5f37\u5316\u5897\u5e45_Data_v1008c_legend"
+	},
+	{
+		"key": "MSKW_\u53cd\u5c04_Data_v1008c_legend",
+		"value": "Se reduce en 7 puntos el da\u00f1o que inflige\\nel primer ataque del enemigo en combate\\n(\"primer ataque\" suele referirse solo\\nal primer golpe; en cambio, con efectos que\\notorgan \"la unidad ataca dos veces\", se refiere\\nal primero y al segundo) y el siguiente ataque\\nde la unidad inflige una cantidad de da\u00f1o\\nadicional equivalente a la penalizaci\u00f3n que\\nsufre el primer ataque del rival (de cualquier\\norigen, habilidades incluidas; el efecto\\nse reinicia al final del combate). (Hasta\\nel final del turno.)"
+	},
+	{
+		"key": "MSKW_\u771f\u5f37\u5316\u5897\u5e45_Data_v1008c_legend",
+		"value": "Ata, Vel, Def y Res de la unidad aumentan\\nen combate, y hasta el final del turno, una\\ncuant\u00eda equivalente a la bonificaci\u00f3n m\u00e1s\\nalta de cada atributo entre los de la unidad\\ny los aliados situados en un radio de dos\\ncasillas. Cada mejora se aplica por separado."
+	},
+	{
 		"key": "MSID_H_\u5b9d\u676f\u306e\u5100",
 		"value": "Cuando se ejecuta la habilidad especial, la unidad\\naumenta el da\u00f1o en una cuant\u00eda equivalente\\na su Def.\\n\\nLa unidad y los aliados situados en una cruz\\nde 3 columnas y 3 filas respecto a esta obtienen\\nAta, Vel, Def y Res + 5 y pueden contratacar\\nindependientemente de lo lejos que est\u00e9\\nel enemigo en combate.\\n\\nSe reduce en un 40 % el da\u00f1o de los ataques\\nenemigos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y se anulan los efectos\\nque infligen + X a la cuenta atr\u00e1s de la unidad\\ndurante el enfrentamiento. Si la unidad tiene\\nPV > 1, esta sobrevive a un ataque mortal\\nen combate con 1 PV restante (solo 1 vez\\npor enfrentamiento; no acumulable con efectos\\nsimilares; cuando se activa este efecto,\\nse considera que los efectos similares otorgados\\na la unidad tambi\u00e9n se han activado, y viceversa).\\n\\nSi el rival inicia el ataque, otorga el siguiente\\nefecto a ciertos aliados objetivos: \"Si la unidad\\ntiene PV > 1, sobrevive a un ataque mortal\\ncon 1 PV restante y, tras el combate, recupera\\n99 PV\" (el efecto solo se activa 1 vez por mapa\\npara el batall\u00f3n del jugador; no acumulable con\\nefectos similares; cuando se activa este efecto,\\nse considera que los efectos similares otorgados\\na los aliados tambi\u00e9n se han activado,\\ny viceversa). Si el batall\u00f3n cuenta con 1 o m\u00e1s\\naliados con los que la unidad comparta\\nuna relaci\u00f3n de apoyo, el aliado objetivo ser\u00e1\\ncualquiera de esos aliados; de lo contrario,\\nel aliado objetivo ser\u00e1 el aliado del batall\u00f3n\\ncon la Res m\u00e1s alta al inicio de la batalla,\\nexcluyendo a la unidad; \"al inicio de la batalla\"\\nexcluye los aumentos de Res otorgados tras\\ndesplegar a dicho aliado, como los efectos\\nm\u00edticos o legendarios, h\u00e9roes de temporada,\\nGran talento, etc."
 	},
@@ -608,12 +620,40 @@
 		"value": "$aInflige Ata, Def y Res - 4 al rival, la unidad inflige\\nun 20 % de su Def o Res como da\u00f1o adicional\\n(la que tenga el valor m\u00e1s alto; sin contar\\nlas habilidades especiales con \u00e1rea de efecto),\\nse reduce el da\u00f1o en un 20 % de la Def o la Res\\nde la unidad (la que tenga el valor m\u00e1s alto;\\nsin contar las habilidades especiales con \u00e1rea\\nde efecto) y la unidad ejecuta un ataque doble\\ngarantizado en combate.\\n\\nCuando en el batall\u00f3n del jugador no haya aliados\\ncon el mismo\u3010Estilo\u3011, la unidad puede usar\\nel\u3010Estilo\u3011siguiente:\\n\u2015\u2015\u2015\u2015\u2015 Estilo Aliento distante \u2015\u2015\u2015\u2015\u2015\\nLa unidad puede atacar a enemigos situados en\\nun radio de 5 casillas a su alrededor y en\\nuna cruz de 3 columnas y 3 filas respecto a ella\\nindependientemente de su alcance.\\n\\nLa unidad sufre un contrataque si se cumple una\\nde las condiciones siguientes: si el rival es una\\nunidad acorazada; si el rival puede contratacar\\nindependientemente del alcance de la unidad;\\no si el alcance del rival es igual a la distancia\\nentre la unidad y dicho enemigo.\\n\\nLa unidad no se puede mover o atacar\\nestructuras, se anulan los efectos que alteran\\nel movimiento tras el enfrentamiento, no puede\\nactivar habilidades especiales con \u00e1rea de efecto\\ny el movimiento restante otorgado por Movilidad\\nse considera 0. El alcance del efecto de esta\\nhabilidad se considera 1. Una vez utilizado,\\neste estilo no se puede usar durante 2 turnos.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
 	},
 	{
+		"key": "MSID_H_\u9577\u8ddd\u96e2\u30d6\u30ec\u30b9_SKWINFO",
+		"value": "\u3010Estilo\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1008c_legend"
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1008c_legend",
+		"value": "Cambia de estilo tocando el bot\u00f3n \"Estilo\"\\nen la parte inferior de la pantalla.\\n\\nEl estilo de una unidad solo se activa cuando\\nesta act\u00faa. El uso de Estilo se desactiva cuando\\nla unidad se despliega con Agrupar o cuando\\nest\u00e9 equipada con varias habilidades que\\ntengan un estilo."
+	},
+	{
 		"key": "MSID_H_\u5b88\u9b54\u4fe1\u5ff5\u30fb\u6cbb\u7652",
 		"value": "$aAl inicio del turno del jugador o del turno del rival,\\nla unidad obtiene el efecto\u3010Muro\u3011durante\\n1 turno, y la unidad y los aliados situados en un\\nradio de 2 casillas de esta obtienen Def y Res + 6\\ny el efecto\u3010Regeneraci\u00f3n\u3011durante 1 turno.\\n\\nLa Def y Res de la unidad aumentan en una\\ncuant\u00eda equivalente al n\u00famero de aliados situados\\nen una cruz de 3 columnas y 3 filas respecto\\na ella \u00d7 2 (m\u00e1x.: 6), la unidad inflige 5 puntos\\nde da\u00f1o adicionales (sin contar las habilidades\\nespeciales con \u00e1rea de efecto) y se reduce\\nen 5 puntos el da\u00f1o que inflige el primer ataque\\ndel enemigo en combate (\"primer ataque\" suele\\nreferirse solo al primer golpe; en cambio, con\\nefectos que otorgan \"la unidad ataca 2 veces\",\\nse refiere al primero y al segundo).\\n\\n\u3010Muro\u3011\\nLos enemigos con un alcance de 1 no se podr\u00e1n\\ndesplazar por las casillas adyacentes a la unidad\\n(sin efecto frente a la habilidad Pasar). Los\\nenemigos con un alcance de 2 no se podr\u00e1n\\ndesplazar por un radio de dos casillas de la\\nunidad (sin efecto frente a la habilidad Pasar).\\n\\n\u3010Regeneraci\u00f3n\u3011\\nHasta el final del turno, se reduce el efecto\\nde\u3010Heridas profundas\u3011en la unidad en un 50 %\\nen combate y la unidad recupera un 40 %\\nde sus PV m\u00e1ximos cuando empieza\\nsu enfrentamiento (se activa tras los efectos\\nque infligen da\u00f1o cuando empieza el combate;\\nsolo se aplica el valor m\u00e1s alto; no acumulable).\\n\\n\u3010Heridas profundas\u3011\\nNo se pueden curar los PV de la unidad en su\\nsiguiente acci\u00f3n."
 	},
 	{
 		"key": "MSID_H_\u5b88\u9b54\u4fe1\u5ff5\u30fb\u6cbb\u7652_NOSKW",
 		"value": "$aAl inicio del turno del jugador o del turno del rival,\\nla unidad obtiene el efecto\u3010Muro\u3011durante\\n1 turno, y la unidad y los aliados situados en un\\nradio de 2 casillas de esta obtienen Def y Res + 6\\ny el efecto\u3010Regeneraci\u00f3n\u3011durante 1 turno.\\n\\nLa Def y Res de la unidad aumentan en una\\ncuant\u00eda equivalente al n\u00famero de aliados situados\\nen una cruz de 3 columnas y 3 filas respecto\\na ella \u00d7 2 (m\u00e1x.: 6), la unidad inflige 5 puntos\\nde da\u00f1o adicionales (sin contar las habilidades\\nespeciales con \u00e1rea de efecto) y se reduce\\nen 5 puntos el da\u00f1o que inflige el primer ataque\\ndel enemigo en combate (\"primer ataque\" suele\\nreferirse solo al primer golpe; en cambio, con\\nefectos que otorgan \"la unidad ataca 2 veces\",\\nse refiere al primero y al segundo)."
+	},
+	{
+		"key": "MSID_H_\u5b88\u9b54\u4fe1\u5ff5\u30fb\u6cbb\u7652_SKWINFO",
+		"value": "\u3010Muro\u3011\\nMSKW_\u9632\u58c1_\u77ed_Data_v1008c_legend\\n\u3010Regeneraci\u00f3n\u3011\\nMSKW_\u6cbb\u7652_Data_v1008c_legend"
+	},
+	{
+		"key": "MSKW_\u6cbb\u7652_Data_v1008c_legend_SKWINFO",
+		"value": "\u3010Heridas profundas\u3011\\nMSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1008c_legend"
+	},
+	{
+		"key": "MSKW_\u9632\u58c1_\u77ed_Data_v1008c_legend",
+		"value": "Los enemigos con un alcance de 1 no se podr\u00e1n\\ndesplazar por las casillas adyacentes a la unidad\\n(sin efecto frente a la habilidad Pasar). Los\\nenemigos con un alcance de 2 no se podr\u00e1n\\ndesplazar por un radio de dos casillas de la\\nunidad (sin efecto frente a la habilidad Pasar)."
+	},
+	{
+		"key": "MSKW_\u6cbb\u7652_Data_v1008c_legend",
+		"value": "Hasta el final del turno, se reduce el efecto\\nde\u3010Heridas profundas\u3011en la unidad en un 50 %\\nen combate y la unidad recupera un 40 %\\nde sus PV m\u00e1ximos cuando empieza\\nsu enfrentamiento (se activa tras los efectos\\nque infligen da\u00f1o cuando empieza el combate;\\nsolo se aplica el valor m\u00e1s alto; no acumulable)."
+	},
+	{
+		"key": "MSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1008c_legend",
+		"value": "No se pueden curar los PV de la unidad en su\\nsiguiente acci\u00f3n."
 	},
 	{
 		"key": "MID_STAGE_HONOR_L0104",

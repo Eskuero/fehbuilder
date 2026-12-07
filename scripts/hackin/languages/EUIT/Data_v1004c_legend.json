@@ -700,6 +700,22 @@
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1).\\n\\nConferisce un vantaggio sui nemici equipaggiati\\ncon armi non previste dal triangolo delle armi\\ndurante lo scontro.\\n\\nInfligge\u3010Frena Att\u3011,\u3010Frena Res\u3011e\u3010Discordia\u3011\\nai nemici pi\u00f9 vicini e ai nemici entro 2 spazi\\nda quei nemici durante le loro prossime azioni\\nall'inizio del turno e dopo l'azione dell'unit\u00e0\\n(se Mobilit\u00e0 si attiva, dopo Mobilit\u00e0).\\n\\nInfligge danni aggiuntivi al nemico pari a X%\\ndell'Att dell'unit\u00e0 o del nemico (il valore pi\u00f9 alto)\\ndopo l'inizio dello scontro (se l'unit\u00e0 \u00e8 in\\nvantaggio nel triangolo delle armi o se ha Res\\nsuperiore rispetto al nemico, il valore di X \u00e8\\npari a 40; altrimenti, \u00e8 pari a 20; si attiva\\nsolo quando l'unit\u00e0 pu\u00f2 attaccare nel corso\\ndello scontro; non si applicano gli effetti che\\nriducono i danni durante lo scontro; i PS del\\nnemico non possono arrivare a 0).\\n\\nConferisce Att/Dif/Res +16 all'unit\u00e0, l'unit\u00e0\\ninfligge +25 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto) e riduce di 15 il danno da\\nattacchi del nemico durante lo scontro (escluse\\nle abilit\u00e0 speciali con area d'effetto)."
 	},
 	{
+		"key": "MSID_H_\u9ed2\u767d\u30ca\u30b0\u30eb\u30d5\u30a1\u30eb_SKWINFO",
+		"value": "\u3010Frena Att\u3011\\nMSKW_\u653b\u6483\u306e\u67b7_\u77ed_Data_v1004c_legend\\n\u3010Frena Res\u3011\\nMSKW_\u9b54\u9632\u306e\u67b7_\u77ed_Data_v1004c_legend\\n\u3010Discordia\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1004c_legend"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u67b7_\u77ed_Data_v1004c_legend",
+		"value": "L'Att dell'unit\u00e0 diminuisce durante lo scontro di\\nun valore pari al numero di Penalit\u00e0 attive\\nsull'unit\u00e0 pi\u00f9 4, escluse le penalit\u00e0 ai parametri\\n(massimo 8)."
+	},
+	{
+		"key": "MSKW_\u9b54\u9632\u306e\u67b7_\u77ed_Data_v1004c_legend",
+		"value": "La Res dell'unit\u00e0 diminuisce durante lo scontro\\ndi un valore pari al numero di penalit\u00e0 attive\\nsull'unit\u00e0 pi\u00f9 4, escluse le penalit\u00e0 ai parametri\\n(massimo 8)."
+	},
+	{
+		"key": "MSKW_\u4e0d\u548c_\u77ed_Data_v1004c_legend",
+		"value": "Infligge Att/Vel/Dif/Res -X all'unit\u00e0 durante\\nlo scontro (il valore di X \u00e8 pari a 2 pi\u00f9 il numero\\ndi alleati entro 2 spazi dall'unit\u00e0; massimo 5)."
+	},
+	{
 		"key": "MSID_H_\u90aa\u7adc\u30ce\u6ce2\u52d5",
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1). L'unit\u00e0 pu\u00f2 contrattaccare da\\nqualunque distanza. Contro nemici con 2 di Rgg,\\nil danno \u00e8 calcolato usando Dif o Res del nemico\\n(il valore pi\u00f9 basso).\\n\\nConferisce Att/Dif/Res +16 all'unit\u00e0, i bonus del\\nnemico sono annullati, l'unit\u00e0 infligge +25 di\\ndanno (escluse le abilit\u00e0 speciali con area\\nd'effetto), riduce di 15 il danno da attacchi del\\nnemico (escluse le abilit\u00e0 speciali con area\\nd'effetto), riduce ulteriormente di 15 il danno da\\nabilit\u00e0 speciali del nemico (escluse le abilit\u00e0\\nspeciali con area d'effetto) e l'unit\u00e0 esegue\\nun attacco doppio durante lo scontro.\\n\\nL'unit\u00e0 pu\u00f2 usare il seguente\u3010Stile\u3011:\\n\u2015\u2015\u2015\u2015\u2015\u2015 Stile Raggio ruggente \u2015\u2015\u2015\u2015\u2015\\nL'unit\u00e0 pu\u00f2 attaccare da qualunque distanza\\ni nemici entro 5 spazi dall'unit\u00e0 e in un'area di\\n3 righe o 3 colonne con al centro l'unit\u00e0. Il danno\\ninflitto dagli attacchi dell'unit\u00e0 e il danno degli\\nattacchi nemici durante quello scontro sono\\nridotti a 0 e gli effetti Aiuto dei nemici non si\\nattivano. (I r\u00f8kkr subiscono almeno 1 di danno.)\\n\\nInfligge 20 di danno al nemico e ai nemici entro 2\\nspazi da quel nemico, infligge\u3010Ferite profonde\u3011a\\nquei nemici e applica\u3010Vena div. (nebbia)\u3011allo\\nspazio del nemico e a tutti gli spazi entro 2 spazi\\nda quello spazio per 1 turno dopo lo scontro.\\n\\nSe una delle seguenti condizioni si verifica, l'unit\u00e0\\nsubisce un contrattacco: il nemico \u00e8 corazzato,\\nil nemico pu\u00f2 contrattaccare da qualsiasi distanza\\no il nemico ha Rgg pari alla distanza tra l'unit\u00e0 e\\nil nemico.\\n\\nL'unit\u00e0 non pu\u00f2 spostarsi o attaccare strutture,\\ngli effetti sul movimento dopo lo scontro non si\\nverificano, le abilit\u00e0 speciali con area d'effetto\\ndell'unit\u00e0 non si attivano e il movimento restante\\nconferito da Mobilit\u00e0 viene considerato pari a 0.\\nIl Rgg degli effetti delle abilit\u00e0 viene considerato\\npari a 1. Questo Stile pu\u00f2 essere usato una sola\\nvolta per turno.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n\\n\u3010Stile\u3011\\nCambia Stile usando il pulsante Stile in basso\\nsullo schermo.\\n\\nLo Stile di un'unit\u00e0 si attiva solo quando questa\\nagisce. L'uso di Stile viene disattivato quando\\nl'unit\u00e0 viene schierata usando l'abilit\u00e0 Duo o\\nquando \u00e8 dotata di molteplici abilit\u00e0 con\\nuno Stile.\\n\\n\u3010Ferite profonde\u3011\\nI PS dell'unit\u00e0 non possono essere ripristinati\\ndurante la sua prossima azione.\\n\\n\u3010Vena div. (nebbia)\u3011\\nApplica i seguenti effetti sullo spazio: infligge\\nAtt/Vel/Dif/Res -5 al nemico e i bonus del\\nnemico sono annullati durante lo scontro."
 	},
@@ -708,12 +724,48 @@
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1). L'unit\u00e0 pu\u00f2 contrattaccare da\\nqualunque distanza. Contro nemici con 2 di Rgg,\\nil danno \u00e8 calcolato usando Dif o Res del nemico\\n(il valore pi\u00f9 basso).\\n\\nConferisce Att/Dif/Res +16 all'unit\u00e0, i bonus del\\nnemico sono annullati, l'unit\u00e0 infligge +25 di\\ndanno (escluse le abilit\u00e0 speciali con area\\nd'effetto), riduce di 15 il danno da attacchi del\\nnemico (escluse le abilit\u00e0 speciali con area\\nd'effetto), riduce ulteriormente di 15 il danno da\\nabilit\u00e0 speciali del nemico (escluse le abilit\u00e0\\nspeciali con area d'effetto) e l'unit\u00e0 esegue\\nun attacco doppio durante lo scontro.\\n\\nL'unit\u00e0 pu\u00f2 usare il seguente\u3010Stile\u3011:\\n\u2015\u2015\u2015\u2015\u2015\u2015 Stile Raggio ruggente \u2015\u2015\u2015\u2015\u2015\\nL'unit\u00e0 pu\u00f2 attaccare da qualunque distanza\\ni nemici entro 5 spazi dall'unit\u00e0 e in un'area di\\n3 righe o 3 colonne con al centro l'unit\u00e0. Il danno\\ninflitto dagli attacchi dell'unit\u00e0 e il danno degli\\nattacchi nemici durante quello scontro sono\\nridotti a 0 e gli effetti Aiuto dei nemici non si\\nattivano. (I r\u00f8kkr subiscono almeno 1 di danno.)\\n\\nInfligge 20 di danno al nemico e ai nemici entro 2\\nspazi da quel nemico, infligge\u3010Ferite profonde\u3011a\\nquei nemici e applica\u3010Vena div. (nebbia)\u3011allo\\nspazio del nemico e a tutti gli spazi entro 2 spazi\\nda quello spazio per 1 turno dopo lo scontro.\\n\\nSe una delle seguenti condizioni si verifica, l'unit\u00e0\\nsubisce un contrattacco: il nemico \u00e8 corazzato,\\nil nemico pu\u00f2 contrattaccare da qualsiasi distanza\\no il nemico ha Rgg pari alla distanza tra l'unit\u00e0 e\\nil nemico.\\n\\nL'unit\u00e0 non pu\u00f2 spostarsi o attaccare strutture,\\ngli effetti sul movimento dopo lo scontro non si\\nverificano, le abilit\u00e0 speciali con area d'effetto\\ndell'unit\u00e0 non si attivano e il movimento restante\\nconferito da Mobilit\u00e0 viene considerato pari a 0.\\nIl Rgg degli effetti delle abilit\u00e0 viene considerato\\npari a 1. Questo Stile pu\u00f2 essere usato una sola\\nvolta per turno.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
 	},
 	{
+		"key": "MSID_H_\u90aa\u7adc\u30ce\u6ce2\u52d5_SKWINFO",
+		"value": "\u3010Stile\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1004c_legend\\n\u3010Ferite profonde\u3011\\nMSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1004c_legend\\n\u3010Vena div. (nebbia)\u3011\\nMSKW_\u5929\u8108\u30fb\u7634\u6c17_\u77ed_Data_v1004c_legend"
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1004c_legend",
+		"value": "Cambia Stile usando il pulsante Stile in basso\\nsullo schermo.\\n\\nLo Stile di un'unit\u00e0 si attiva solo quando questa\\nagisce. L'uso di Stile viene disattivato quando\\nl'unit\u00e0 viene schierata usando l'abilit\u00e0 Duo o\\nquando \u00e8 dotata di molteplici abilit\u00e0 con\\nuno Stile."
+	},
+	{
+		"key": "MSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1004c_legend",
+		"value": "I PS dell'unit\u00e0 non possono essere ripristinati\\ndurante la sua prossima azione."
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u7634\u6c17_\u77ed_Data_v1004c_legend",
+		"value": "Applica i seguenti effetti sullo spazio: infligge\\nAtt/Vel/Dif/Res -5 al nemico e i bonus del\\nnemico sono annullati durante lo scontro."
+	},
+	{
 		"key": "MSID_H_\u771f\u920d\u8272\u306e\u8ff7\u5922",
 		"value": "$aConferisce Att/Dif/Res +10. Gli effetti Aiuto dei\\nnemici non si attivano durante gli scontri\\ndell'unit\u00e0.\\n\\nConferisce\u3010Maleficio\u3011e\u3010Battito iniziale\u3011\\nall'unit\u00e0 e agli alleati entro 2 spazi dall'unit\u00e0\\nper 1 turno all'inizio della fase del giocatore\\no di quella nemica.\\n\\nL'Att dell'unit\u00e0 aumenta di un valore pari al limite\\nmassimo del contatore dell'unit\u00e0 moltiplicato per\\n3 e riduce di 7 il danno da attacchi del nemico\\ndurante lo scontro (escluse le abilit\u00e0 speciali con\\narea d'effetto).\\n\\nSe l'unit\u00e0 attacca per prima, infligge \"dopo\\nl'attivazione di abilit\u00e0 all'inizio del turno, l'azione\\ntermina immediatamente\" (per i nemici che non\\nhanno ancora agito in Duelli Evocat., questo\\nstato non viene inflitto e l'azione termina\\nimmediatamente),\u3010Gloria condivisa+\u3011\\ne\u3010Gravit\u00e0\u3011ai nemici con la Vel pi\u00f9 alta\\nentro 3 spazi dal bersaglio nemico (bersaglio\\nescluso) durante le loro prossime azioni dopo\\nlo scontro.\\n\\n\u3010Maleficio\u3011\\nInfligge Vel/Dif/Res -4 ai nemici entro 3 spazi\\ndall'unit\u00e0 durante lo scontro.\\n\\n\u3010Battito iniziale\u3011\\nSe l'attacco dell'unit\u00e0 pu\u00f2 attivare la sua abilit\u00e0\\nspeciale, conferisce contatore -X prima del\\nprimo attacco dell'unit\u00e0 durante lo scontro\\n(il valore di X \u00e8 pari al numero di penalit\u00e0 attive\\nsul nemico, escluse le penalit\u00e0 ai parametri;\\nmassimo 2).\\n(Per 1 turno.)\\n\\n\u3010Gloria condivisa+\u3011\\nInfligge Att/Vel/Dif/Res -5 all'unit\u00e0 durante\\nlo scontro e annulla gli effetti \"riduce del X%\\ni danni\" delle abilit\u00e0 non speciali dell'unit\u00e0\\n(escluse quelle con area d'effetto).\\n\\nUna sola volta per turno in tutta la mappa, se\\nil nemico attacca per primo e l'unit\u00e0 viene\\nsconfitta durante lo scontro, conferisce\\nun'ulteriore azione a quel nemico dopo\\nlo scontro (questo effetto ha la priorit\u00e0 su\\naltri effetti simili a eccezione di Gloria condivisa;\\nse questo stato e Gloria condivisa sono attivi\\nallo stesso tempo, si considerano entrambi\\ncome attivati; altri effetti simili a eccezione di\\nGloria condivisa vengono considerati come non\\nattivati.)\\n\\n\u3010Gravit\u00e0\u3011\\nIl bersaglio pu\u00f2 muoversi solo di 1 spazio\\ndurante la sua prossima azione."
 	},
 	{
 		"key": "MSID_H_\u771f\u920d\u8272\u306e\u8ff7\u5922_NOSKW",
 		"value": "$aConferisce Att/Dif/Res +10. Gli effetti Aiuto dei\\nnemici non si attivano durante gli scontri\\ndell'unit\u00e0.\\n\\nConferisce\u3010Maleficio\u3011e\u3010Battito iniziale\u3011\\nall'unit\u00e0 e agli alleati entro 2 spazi dall'unit\u00e0\\nper 1 turno all'inizio della fase del giocatore\\no di quella nemica.\\n\\nL'Att dell'unit\u00e0 aumenta di un valore pari al limite\\nmassimo del contatore dell'unit\u00e0 moltiplicato per\\n3 e riduce di 7 il danno da attacchi del nemico\\ndurante lo scontro (escluse le abilit\u00e0 speciali con\\narea d'effetto).\\n\\nSe l'unit\u00e0 attacca per prima, infligge \"dopo\\nl'attivazione di abilit\u00e0 all'inizio del turno, l'azione\\ntermina immediatamente\" (per i nemici che non\\nhanno ancora agito in Duelli Evocat., questo\\nstato non viene inflitto e l'azione termina\\nimmediatamente),\u3010Gloria condivisa+\u3011\\ne\u3010Gravit\u00e0\u3011ai nemici con la Vel pi\u00f9 alta\\nentro 3 spazi dal bersaglio nemico (bersaglio\\nescluso) durante le loro prossime azioni dopo\\nlo scontro."
+	},
+	{
+		"key": "MSID_H_\u771f\u920d\u8272\u306e\u8ff7\u5922_SKWINFO",
+		"value": "\u3010Maleficio\u3011\\nMSKW_\u8d64\u306e\u546a\u3044_Data_v1004c_legend\\n\u3010Battito iniziale\u3011\\nMSKW_\u958b\u95e2\u306e\u9f13\u52d5_\u88dc\u8db3\u77ed_Data_v1004c_legend\\n\u3010Gloria condivisa+\u3011\\nMSKW_\u6226\u679c\u79fb\u8b72\u30fb\u5e83\u57df_Data_v1004c_legend\\n\u3010Gravit\u00e0\u3011\\nMSKW_\u30b0\u30e9\u30d3\u30c6\u30a3_Data_v1004c_legend"
+	},
+	{
+		"key": "MSKW_\u8d64\u306e\u546a\u3044_Data_v1004c_legend",
+		"value": "Infligge Vel/Dif/Res -4 ai nemici entro 3 spazi\\ndall'unit\u00e0 durante lo scontro."
+	},
+	{
+		"key": "MSKW_\u958b\u95e2\u306e\u9f13\u52d5_\u88dc\u8db3\u77ed_Data_v1004c_legend",
+		"value": "Se l'attacco dell'unit\u00e0 pu\u00f2 attivare la sua abilit\u00e0\\nspeciale, conferisce contatore -X prima del\\nprimo attacco dell'unit\u00e0 durante lo scontro\\n(il valore di X \u00e8 pari al numero di penalit\u00e0 attive\\nsul nemico, escluse le penalit\u00e0 ai parametri;\\nmassimo 2).\\n(Per 1 turno.)"
+	},
+	{
+		"key": "MSKW_\u6226\u679c\u79fb\u8b72\u30fb\u5e83\u57df_Data_v1004c_legend",
+		"value": "Infligge Att/Vel/Dif/Res -5 all'unit\u00e0 durante\\nlo scontro e annulla gli effetti \"riduce del X%\\ni danni\" delle abilit\u00e0 non speciali dell'unit\u00e0\\n(escluse quelle con area d'effetto).\\n\\nUna sola volta per turno in tutta la mappa, se\\nil nemico attacca per primo e l'unit\u00e0 viene\\nsconfitta durante lo scontro, conferisce\\nun'ulteriore azione a quel nemico dopo\\nlo scontro (questo effetto ha la priorit\u00e0 su\\naltri effetti simili a eccezione di Gloria condivisa;\\nse questo stato e Gloria condivisa sono attivi\\nallo stesso tempo, si considerano entrambi\\ncome attivati; altri effetti simili a eccezione di\\nGloria condivisa vengono considerati come non\\nattivati.)"
+	},
+	{
+		"key": "MSKW_\u30b0\u30e9\u30d3\u30c6\u30a3_Data_v1004c_legend",
+		"value": "Il bersaglio pu\u00f2 muoversi solo di 1 spazio\\ndurante la sua prossima azione."
 	},
 	{
 		"key": "MSID_H_\u653b\u5b88\u9b54\u306e\u7adc\u5c3e",
@@ -728,12 +780,48 @@
 		"value": "$aPermette l'uso di\u3010Mobilit\u00e0 (\uff11)\u3011.\\n\\nInfligge Att/Res -X (massimo 7) ai nemici sulla\\nmappa con Res inferiore rispetto all'unit\u00e0 all'inizio\\ndello scontro, durante lo scontro, e quei nemici\\nnon possono recuperare PS durante o dopo\\nlo scontro (quando effetti come\u3010Faida\u3011sono\\nattivati per gli alleati, unit\u00e0 esclusa, annullano\\nanche l'effetto \"non pu\u00f2 recuperare PS dopo\\nlo scontro\" di questa abilit\u00e0 sui loro nemici;\\nil valore di X \u00e8 pari al numero di tipi di\u3010Bonus\u3011,\\nesclusi i bonus ai parametri, e di\u3010Penalit\u00e0\u3011,\\nescluse le penalit\u00e0 ai parametri, attivi sulla\\nsquadra del giocatore e su quella del nemico).\\n\\nInfligge Att/Res -4 ai nemici, infligge danni\\naggiuntivi pari al 20% della Res dell'unit\u00e0\\n(escluse le abilit\u00e0 speciali con area d'effetto) e\\nriduce del 20% della Res dell'unit\u00e0 il danno da\\nattacchi del nemico durante lo scontro (escluse\\nle abilit\u00e0 speciali con area d'effetto)."
 	},
 	{
+		"key": "MSID_H_\u653b\u6483\u9b54\u9632\u306e\u7591\u60e7_SKWINFO",
+		"value": "\u3010Mobilit\u00e0 (\uff11)\u3011\\nMSKW_\u518d\u79fb\u52d5_\uff11_Data_v1004c_legend\\n\u3010Faida\u3011\\nMSKW_\u6697\u95d8_Data_v1004c_legend\\n\u3010Bonus\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1004c_legend\\n\u3010Penalit\u00e0\u3011\\nMSKW_\u4e0d\u5229\u306a\u72b6\u614b\u7570\u5e38_Data_v1004c_legend"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5_\uff11_Data_v1004c_legend",
+		"value": "Dopo un attacco, un'abilit\u00e0 di aiuto o\\nla distruzione di una struttura, l'unit\u00e0\\npu\u00f2 spostarsi di \uff11 spazio/i.\\n\\nL'unit\u00e0 si sposta in base al tipo di movimento.\\nUna volta per turno. Non pu\u00f2 attaccare n\u00e9\\naiutare. Non cumulabile; si applica solo il valore\\npi\u00f9 alto. Dopo lo spostamento, se un'abilit\u00e0 che\\nconferisce un'altra azione si dovesse attivare\\n(come Assalto impetuoso), Mobilit\u00e0 si attiver\u00e0\\ndopo l'azione conferita. Il movimento base\\ndell'unit\u00e0 non ha effetti su quello conferito.\\nNon pu\u00f2 trasferirsi (usando abilit\u00e0 come Ali di\\npiet\u00e0) a una distanza superiore al movimento\\nconcesso normalmente da Mobilit\u00e0."
+	},
+	{
+		"key": "MSKW_\u6697\u95d8_Data_v1004c_legend",
+		"value": "Disattiva le abilit\u00e0 di tutti gli alleati (escluse\\nquelle dell'unit\u00e0) durante lo scontro, per\\nla durata della prossima azione dell'unit\u00e0."
+	},
+	{
+		"key": "MSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1004c_legend",
+		"value": "Tutti gli effetti che durano \"per 1 turno\" o \"solo\\nper 1 turno\". Compresi i bonus conferiti da\\nabilit\u00e0 come Sprone o Incita ed effetti di\\nstato positivi (movimenti extra o effetti\\ntipo Dominio)."
+	},
+	{
+		"key": "MSKW_\u4e0d\u5229\u306a\u72b6\u614b\u7570\u5e38_Data_v1004c_legend",
+		"value": "Tutti gli effetti inflitti \"al nemico durante la sua\\nprossima azione\". Comprese le penalit\u00e0 causate\\nda abilit\u00e0 come Panico o Mina ed effetti di stato\\nnegativi (come incapacit\u00e0 di contrattaccare,\\nmovimenti limitati o gli effetti di abilit\u00e0 come\\nAdepto triangolo o Neutralizza)."
+	},
+	{
 		"key": "MSID_H_\u5e38\u95c7\u306e\u7d50\u754c",
 		"value": "$aGli effetti Aiuto dell'unit\u00e0 non si attivano.\\n\\nConferisce\u3010Emblema oscuro\u3011agli alleati sulla\\nmappa per 1 turno, conferisce\u3010Salus\u3011e \"riduce\\ndell'80% il danno da abilit\u00e0 speciali con area\\nd'effetto (escluse quelle dei r\u00f8kkr)\" all'unit\u00e0 e agli\\nalleati entro 2 spazi dall'unit\u00e0 per 1 turno,\\nall'inizio della fase del giocatore o di quella\\nnemica.\\n\\nAnnulla\u3010Emblema oscuro\u3011conferito all'unit\u00e0.\\n\\nAtt/Dif/Res dell'unit\u00e0 aumentano di un valore\\npari al numero di alleati sulla mappa con\\nattivo\u3010Emblema oscuro\u3011moltiplicato per 2,\\npi\u00f9 5 (massimo 11), l'unit\u00e0 infligge +7 di danno\\n(escluse le abilit\u00e0 speciali con area d'effetto),\\nriduce di 7 il danno da attacchi del nemico\\n(escluse le abilit\u00e0 speciali con area d'effetto) e\\nconferisce contatore -2 all'unit\u00e0 prima del primo\\nattacco del nemico durante lo scontro.\\n\\nSe sulla mappa c'\u00e8 un alleato con\\nattivo\u3010Emblema oscuro\u3011e se nessuna unit\u00e0\\nnella squadra del giocatore \u00e8 stata sconfitta\\nnel turno in corso (la fase del giocatore e quella\\nnemica sono considerate separatamente),\\nil danno da attacco del nemico \u00e8 calcolato al\\n50% (escluse le abilit\u00e0 speciali con area\\nd'effetto; cumulabile con altri effetti che\\ncalcolano il danno all'X%, come Doppio potente)\\ne qualsiasi effetto \"riduce di X% i danni\" che\\npu\u00f2 essere attivato un numero limitato di volte\\ndall'abilit\u00e0 speciale dell'unit\u00e0 pu\u00f2 essere\\nattivato diverse volte senza limiti durante\\nlo scontro (include gli effetti come \"una volta per\\nscontro\" di Gelo corazzato e \"2 volte per scontro\"\\ndi Ghiaccio corazzato; non include riduzioni dei\\ndanni per \"il primo attacco\", ecc.; esclusi\\ngli effetti delle abilit\u00e0 speciali amplificati\\ndalle unioni).\\n\\n\u3010Emblema oscuro\u3011\\nConferisce Att/Vel/Dif/Res +5 durante\\nlo scontro.\\n\\n\u3010Salus\u3011\\nRiduce l'effetto di\u3010Ferite profonde\u3011sull'unit\u00e0\\ndel 50% durante lo scontro e ripristina il 40%\\ndei PS massimi dell'unit\u00e0 dopo l'inizio dello\\nscontro dell'unit\u00e0 per 1 turno (si attiva dopo\\ngli effetti che infliggono danni dopo l'inizio\\ndello scontro; non cumulabile; si applica solo\\nil valore pi\u00f9 alto).\\n\\n\u3010Ferite profonde\u3011\\nI PS dell'unit\u00e0 non possono essere ripristinati\\ndurante la sua prossima azione."
 	},
 	{
 		"key": "MSID_H_\u5e38\u95c7\u306e\u7d50\u754c_NOSKW",
 		"value": "$aGli effetti Aiuto dell'unit\u00e0 non si attivano.\\n\\nConferisce\u3010Emblema oscuro\u3011agli alleati sulla\\nmappa per 1 turno, conferisce\u3010Salus\u3011e \"riduce\\ndell'80% il danno da abilit\u00e0 speciali con area\\nd'effetto (escluse quelle dei r\u00f8kkr)\" all'unit\u00e0 e agli\\nalleati entro 2 spazi dall'unit\u00e0 per 1 turno,\\nall'inizio della fase del giocatore o di quella\\nnemica.\\n\\nAnnulla\u3010Emblema oscuro\u3011conferito all'unit\u00e0.\\n\\nAtt/Dif/Res dell'unit\u00e0 aumentano di un valore\\npari al numero di alleati sulla mappa con\\nattivo\u3010Emblema oscuro\u3011moltiplicato per 2,\\npi\u00f9 5 (massimo 11), l'unit\u00e0 infligge +7 di danno\\n(escluse le abilit\u00e0 speciali con area d'effetto),\\nriduce di 7 il danno da attacchi del nemico\\n(escluse le abilit\u00e0 speciali con area d'effetto) e\\nconferisce contatore -2 all'unit\u00e0 prima del primo\\nattacco del nemico durante lo scontro.\\n\\nSe sulla mappa c'\u00e8 un alleato con\\nattivo\u3010Emblema oscuro\u3011e se nessuna unit\u00e0\\nnella squadra del giocatore \u00e8 stata sconfitta\\nnel turno in corso (la fase del giocatore e quella\\nnemica sono considerate separatamente),\\nil danno da attacco del nemico \u00e8 calcolato al\\n50% (escluse le abilit\u00e0 speciali con area\\nd'effetto; cumulabile con altri effetti che\\ncalcolano il danno all'X%, come Doppio potente)\\ne qualsiasi effetto \"riduce di X% i danni\" che\\npu\u00f2 essere attivato un numero limitato di volte\\ndall'abilit\u00e0 speciale dell'unit\u00e0 pu\u00f2 essere\\nattivato diverse volte senza limiti durante\\nlo scontro (include gli effetti come \"una volta per\\nscontro\" di Gelo corazzato e \"2 volte per scontro\"\\ndi Ghiaccio corazzato; non include riduzioni dei\\ndanni per \"il primo attacco\", ecc.; esclusi\\ngli effetti delle abilit\u00e0 speciali amplificati\\ndalle unioni)."
+	},
+	{
+		"key": "MSID_H_\u5e38\u95c7\u306e\u7d50\u754c_SKWINFO",
+		"value": "\u3010Emblema oscuro\u3011\\nMSKW_\u95c7\u306e\u7d0b\u7ae0\u58eb_Data_v1004c_legend\\n\u3010Salus\u3011\\nMSKW_\u6cbb\u7652_Data_v1004c_legend"
+	},
+	{
+		"key": "MSKW_\u6cbb\u7652_Data_v1004c_legend_SKWINFO",
+		"value": "\u3010Ferite profonde\u3011\\nMSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1004c_legend"
+	},
+	{
+		"key": "MSKW_\u95c7\u306e\u7d0b\u7ae0\u58eb_Data_v1004c_legend",
+		"value": "Conferisce Att/Vel/Dif/Res +5 durante\\nlo scontro."
+	},
+	{
+		"key": "MSKW_\u6cbb\u7652_Data_v1004c_legend",
+		"value": "Riduce l'effetto di\u3010Ferite profonde\u3011sull'unit\u00e0\\ndel 50% durante lo scontro e ripristina il 40%\\ndei PS massimi dell'unit\u00e0 dopo l'inizio dello\\nscontro dell'unit\u00e0 per 1 turno (si attiva dopo\\ngli effetti che infliggono danni dopo l'inizio\\ndello scontro; non cumulabile; si applica solo\\nil valore pi\u00f9 alto)."
 	},
 	{
 		"key": "MID_STAGE_HONOR_L0100",

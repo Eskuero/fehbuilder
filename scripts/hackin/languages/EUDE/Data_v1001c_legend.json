@@ -984,12 +984,44 @@
 		"value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\\n\\nVerwendet die Einheit eine Sammeln- oder\\nBeistehf\u00e4higkeit, erh\u00e4lt sie eine weitere Aktion\\n(1-mal pro Zug).\\n\\nVerwendet die Einheit eine Sammeln- oder Bei-\\nstehf\u00e4higkeit bzw. wirkt eine solche auf sie, erlei-\\nden nach der Bewegung der Einheit bzw. des\\nverb\u00fcndeten Anwenders Gegner mit der gerings-\\nten Entfernung zu Einheit und verb\u00fcndetem Ziel\\nbzw. Einheit und verb\u00fcndetem Anwender der\\nBeistehf\u00e4higkeit und Gegner im Umkreis von\\n2 Feldern dieser Gegner bis nach ihren n\u00e4chsten\\nAktionen\u3010Sabotage\u3011,\u3010Schutzlos\u3011und\\nGes./Res. -7.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +15, sie\\nf\u00fcgt +25 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung), der Schaden durch\\ngegnerische Angriffe wird um 15 verringert (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung)\\nund Effekte, die der Einheit \"Erholungszeit wird\\num X zur\u00fcckgesetzt\" zuf\u00fcgen, werden im Kampf\\naufgehoben. K\u00f6nnte zudem die Einheit durch die\\nVerringerung des f\u00fcr die Ausf\u00fchrung eines Folge-\\nangriffs n\u00f6tigen Ges.-Wertunterschieds um 10\\neinen Folgeangriff ausf\u00fchren (garantierte oder\\nverhinderte Folgeangriffe ausgenommen), wird im\\nKampf\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011ausgel\u00f6st."
 	},
 	{
+		"key": "MSID_H_\u5c0e\u304d\u624b\u306e\u66f8_SKWINFO",
+		"value": "\u3010Sabotage\u3011\\nMSKW_\u6df7\u4e71_\u77ed_Data_v1001c_legend\\n\u3010Schutzlos\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1001c_legend\\n\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u6df7\u4e71_\u77ed_Data_v1001c_legend",
+		"value": "Die Einheit erleidet im Kampf Angr./Ges./Ver./\\nRes. -X (X = h\u00f6chste Werteverringerung auf\\nden jeweiligen Wert der Einheit oder von Ver-\\nb\u00fcndeten im Umkreis von 2 Feldern der Einheit).\\nJeder Werteabzug wird einzeln berechnet."
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1001c_legend",
+		"value": "Gegnerische Angriffe f\u00fcgen +10 Schaden zu."
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1001c_legend",
+		"value": "L\u00f6st umgehend nach dem Standard-Folgeangriff\\nder Einheit einen zus\u00e4tzl. Folgeangriff aus und\\ndie Einheit f\u00fcgt zus\u00e4tzl. Schaden in H\u00f6he von\\n100 % ihres normalen Angriffsschadens zu.\\n(Kann die Einheit keinen Folgeangriff ausf\u00fchren,\\nwird dieser Effekt ausgel\u00f6st, wenn der Standard-\\nFolgeangr. ausgel\u00f6st werden w\u00fcrde. Dieser Effekt\\nwird als Folgeangr. gewertet, wodurch Effekte\\nwie \"der Schaden wird um X % verringert\" weiter-\\nhin gelten. Effekte, die Folgeangr. verhindern\\noder \"Einh. greift 2-mal an\" gew\u00e4hren, haben\\njedoch keine Wirkung. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)"
+	},
+	{
 		"key": "MSID_H_\u53ef\u6190\u306a\u308b\u591c\u306e\u6756",
 		"value": "$aSchaden von Stabangriffen wird wie bei anderen\\nWaffen berechnet. Beschleunigt Spezialangriffe\\n(Erholungszeit -1; die maximale Erholungszeit\\nkann nicht geringer als 1 sein).\\n\\nGegner innerhalb von 3 Reihen oder 3 Spalten\\num die Einheit erleiden Angr./Ges./Ver./Res. -5,\\ndie Reduzierung des Schadens bei Gegnern mit\\nder Nicht-Spezialf\u00e4higkeit \"der erlittene Schaden\\nwird um X % verringert\" ist um 50 % geringer\\n(ausgenommen Spezialangriffe mit Fl\u00e4chenwir-\\nkung) und die auf diese Gegner wirkenden Effek-\\nte der Nicht-Spezialf\u00e4higkeit \"die Einheit \u00fcberlebt\\neinen ansonsten t\u00f6dlichen Angriff mit 1 KP\" wer-\\nden im Kampf aufgehoben.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +10, sie\\nf\u00fcgt +25 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung) und der Schaden durch\\ngegnerische Angriffe wird im Kampf um 15 ver-\\nringert (ausgenommen Spezialangriffe mit Fl\u00e4-\\nchenwirkung).\\n\\nDie Einheit kann den folgenden\u3010Stil\u3011verwenden:\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015 Stil: Einfrieren \u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nDie Einheit kann unabh\u00e4ngig von ihrer Reichweite\\nGegner, die sich im Umkreis von 6 Feldern der\\nEinheit und innerhalb von 3 Reihen oder 3 Spal-\\nten um die Einheit befinden, angreifen.\\n(Der Schaden durch Angriffe der Einheit sowie\\nder Schaden durch gegnerische Angriffe in die-\\nsem Kampf wird auf 0 gesetzt und Schutz-Effekte\\nder Gegner werden nicht ausgel\u00f6st; R\u00f8kkr\\nerleiden mindestens 1 Schaden).\\n\\nNach dem Kampf erleidet der Gegner\\n\u3010Schwerkraft\u3011,\u3010Isolation\u3011, er kann nicht\\nkontern und die Einheit erh\u00e4lt eine weitere Aktion.\\n\\nDie Einheit kann sich weder bewegen noch Objekte\\nangreifen, Effekte, die sich auf die Bewegung\\nnach dem Kampf auswirken, erfolgen nicht und\\ndie von 2. Schritt gew\u00e4hrte verbleibende Bewe-\\ngung wird als 0 gewertet. Wird mindestens eine\\nder folgenden Bedingungen erf\u00fcllt, erleidet die\\nEinheit einen Gegenangriff: Der Gegner ist ge-\\npanzert mit Rw. = 2, er kann unabh\u00e4ngig vom\\nAbstand zur Einheit kontern oder die Rw. des\\nGegners = Distanz zwischen Einheit und Gegner.\\nDie Reichweite des Effekts dieser F\u00e4higkeit wird\\nals 2 gewertet. Dieser Stil kann nur 1-mal pro Zug\\nangewendet werden.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n\\n\u3010Stil\u3011\\nWechsle den Stil, indem du unten auf dem Bild-\\nschirm auf das Stil-Symbol tippst.\\n\\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\\nAktion ausf\u00fchrt. Es ist nicht m\u00f6glich, einen Stil\\nzu verwenden, wenn die Einheit \u00fcber \"Kombi\"\\nentsandt wird oder wenn die Einheit \u00fcber meh-\\nrere F\u00e4higkeiten verf\u00fcgt, die einen Stil haben.\\n\\n\u3010Schwerkraft\u3011\\nDie Bewegung des Ziels wird bis nach seiner\\nn\u00e4chsten Aktion auf 1 Feld beschr\u00e4nkt.\\n\\n\u3010Isolation\u3011\\nBeisteh-F\u00e4higkeiten k\u00f6nnen bis nach dessen\\nn\u00e4chster Aktion nicht von Ziel eingesetzt\\nwerden oder darauf wirken. (F\u00e4higkeiten wie\\nTanzen und Singen oder F\u00e4higkeiten wie\\nErneuerung, Harscher Befehl+ usw., die\\nnegative Effekte entfernen, sind nicht\\nbenutzbar und k\u00f6nnen nicht auf Ziel wirken.)"
 	},
 	{
 		"key": "MSID_H_\u53ef\u6190\u306a\u308b\u591c\u306e\u6756_NOSKW",
 		"value": "$aSchaden von Stabangriffen wird wie bei anderen\\nWaffen berechnet. Beschleunigt Spezialangriffe\\n(Erholungszeit -1; die maximale Erholungszeit\\nkann nicht geringer als 1 sein).\\n\\nGegner innerhalb von 3 Reihen oder 3 Spalten\\num die Einheit erleiden Angr./Ges./Ver./Res. -5,\\ndie Reduzierung des Schadens bei Gegnern mit\\nder Nicht-Spezialf\u00e4higkeit \"der erlittene Schaden\\nwird um X % verringert\" ist um 50 % geringer\\n(ausgenommen Spezialangriffe mit Fl\u00e4chenwir-\\nkung) und die auf diese Gegner wirkenden Effek-\\nte der Nicht-Spezialf\u00e4higkeit \"die Einheit \u00fcberlebt\\neinen ansonsten t\u00f6dlichen Angriff mit 1 KP\" wer-\\nden im Kampf aufgehoben.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +10, sie\\nf\u00fcgt +25 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung) und der Schaden durch\\ngegnerische Angriffe wird im Kampf um 15 ver-\\nringert (ausgenommen Spezialangriffe mit Fl\u00e4-\\nchenwirkung).\\n\\nDie Einheit kann den folgenden\u3010Stil\u3011verwenden:\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015 Stil: Einfrieren \u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nDie Einheit kann unabh\u00e4ngig von ihrer Reichweite\\nGegner, die sich im Umkreis von 6 Feldern der\\nEinheit und innerhalb von 3 Reihen oder 3 Spal-\\nten um die Einheit befinden, angreifen.\\n(Der Schaden durch Angriffe der Einheit sowie\\nder Schaden durch gegnerische Angriffe in die-\\nsem Kampf wird auf 0 gesetzt und Schutz-Effekte\\nder Gegner werden nicht ausgel\u00f6st; R\u00f8kkr\\nerleiden mindestens 1 Schaden).\\n\\nNach dem Kampf erleidet der Gegner\\n\u3010Schwerkraft\u3011,\u3010Isolation\u3011, er kann nicht\\nkontern und die Einheit erh\u00e4lt eine weitere Aktion.\\n\\nDie Einheit kann sich weder bewegen noch Objekte\\nangreifen, Effekte, die sich auf die Bewegung\\nnach dem Kampf auswirken, erfolgen nicht und\\ndie von 2. Schritt gew\u00e4hrte verbleibende Bewe-\\ngung wird als 0 gewertet. Wird mindestens eine\\nder folgenden Bedingungen erf\u00fcllt, erleidet die\\nEinheit einen Gegenangriff: Der Gegner ist ge-\\npanzert mit Rw. = 2, er kann unabh\u00e4ngig vom\\nAbstand zur Einheit kontern oder die Rw. des\\nGegners = Distanz zwischen Einheit und Gegner.\\nDie Reichweite des Effekts dieser F\u00e4higkeit wird\\nals 2 gewertet. Dieser Stil kann nur 1-mal pro Zug\\nangewendet werden.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
+	},
+	{
+		"key": "MSID_H_\u53ef\u6190\u306a\u308b\u591c\u306e\u6756_SKWINFO",
+		"value": "\u3010Stil\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1001c_legend\\n\u3010Schwerkraft\u3011\\nMSKW_\u30b0\u30e9\u30d3\u30c6\u30a3_Data_v1001c_legend\\n\u3010Isolation\u3011\\nMSKW_\u88dc\u52a9\u4e0d\u53ef_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1001c_legend",
+		"value": "Wechsle den Stil, indem du unten auf dem Bild-\\nschirm auf das Stil-Symbol tippst.\\n\\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\\nAktion ausf\u00fchrt. Es ist nicht m\u00f6glich, einen Stil\\nzu verwenden, wenn die Einheit \u00fcber \"Kombi\"\\nentsandt wird oder wenn die Einheit \u00fcber meh-\\nrere F\u00e4higkeiten verf\u00fcgt, die einen Stil haben."
+	},
+	{
+		"key": "MSKW_\u30b0\u30e9\u30d3\u30c6\u30a3_Data_v1001c_legend",
+		"value": "Die Bewegung des Ziels wird bis nach seiner\\nn\u00e4chsten Aktion auf 1 Feld beschr\u00e4nkt."
+	},
+	{
+		"key": "MSKW_\u88dc\u52a9\u4e0d\u53ef_Data_v1001c_legend",
+		"value": "Beisteh-F\u00e4higkeiten k\u00f6nnen bis nach dessen\\nn\u00e4chster Aktion nicht von Ziel eingesetzt\\nwerden oder darauf wirken. (F\u00e4higkeiten wie\\nTanzen und Singen oder F\u00e4higkeiten wie\\nErneuerung, Harscher Befehl+ usw., die\\nnegative Effekte entfernen, sind nicht\\nbenutzbar und k\u00f6nnen nicht auf Ziel wirken.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u5973\u795e\u306e\u821e",
@@ -1004,12 +1036,56 @@
 		"value": "$aWird eine Beistehf\u00e4higkeit verwendet, wird die\\nErholungszeit der Einheit nicht verringert.\\n\\nWird der Spezialangriff ausgel\u00f6st, wird der Scha-\\nden um 70 % des Angr.-Werts der Einheit oder\\ndes Gegners erh\u00f6ht (h\u00f6herer Wert gilt; Schaden\\nvon Stabangriffen wird berechnet, nachdem der\\nSchaden im Kampf verbucht wurde).\\n\\nDer Schaden durch den ersten Angriff des Geg-\\nners wird im Kampf um 40 % verringert (norma-\\nlerweise bezieht sich \"erster Angriff\" auf den\\nersten Schlag; bei Effekten, die \"Einheit greift\\n2-mal an\" gew\u00e4hren, sind der erste und zweite\\nSchlag gemeint).\\n\\nZu Beginn der Spieler- oder Gegnerphase erhal-\\nten die Einheit und Verb\u00fcndete im Umkreis von\\n2 Feldern der Einheit\u3010Angr.-Befreiung\u3011und\\n\u3010Ges.-Befreiung\u3011f\u00fcr 1 Zug."
 	},
 	{
+		"key": "MSID_H_\u696d\u706b\u75be\u98a8\u306e\u62db\u798f_SKWINFO",
+		"value": "\u3010Angr.-Befreiung\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1001c_legend\\n\u3010Ges.-Befreiung\u3011\\nMSKW_\u901f\u3055\u306e\u89e3\u653e_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1001c_legend_SKWINFO",
+		"value": "\u3010Auftrieb\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u89e3\u653e_Data_v1001c_legend_SKWINFO",
+		"value": "\u3010Auftrieb\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1001c_legend",
+		"value": "Gew\u00e4hrt im Kampf Bonus auf Angr. in H\u00f6he der\\nAnzahl an\u3010Auftrieb\u3011-Effekten, die auf die\\nEinheit wirken, ausgenommen Werteboni, +4\\n(max. 8)."
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u89e3\u653e_Data_v1001c_legend",
+		"value": "Gew\u00e4hrt im Kampf Bonus auf Ges. in H\u00f6he der\\nAnzahl an\u3010Auftrieb\u3011-Effekten, die auf die\\nEinheit wirken, ausgenommen Werteboni, +4\\n(max. 8)."
+	},
+	{
+		"key": "MSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1001c_legend",
+		"value": "Alle Effekte, die \"f\u00fcr 1 Zug\" oder \"nur in diesem\\nZug\" gelten. Beinhaltet Boni durch F\u00e4higkeiten\\nwie Sammeln/Verbessern und positive\\nStatuseffekte (zus\u00e4tzliche Bewegung oder\\nEffekte wie \"Dominanz\")."
+	},
+	{
 		"key": "MSID_H_\u53ef\u6190\u306a\u82b1",
 		"value": "$aGew\u00e4hrt\u30102. Schritt (Entf.; Max. \uff13, min. \uff11)\u3011.\\n\\nInitiiert die Einheit den Kampf, erleiden das Ziel\\nund Gegner im Umkreis von 2 Feldern des Ziels\\nnach dem Kampf\u3010Ausgeliefert\u3011und\\n\u3010Zwietracht\u3011bis nach ihren n\u00e4chsten Aktionen\\nund auf das Feld des Ziels und auf jedes Feld im\\nUmkreis von 2 Feldern des Ziels wirkt f\u00fcr 1 Zug\\n\u3010G\u00f6ttliche Ader (Nebel)\u3011.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +5, sie\\nf\u00fcgt +7 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung), der Schaden durch\\ngegnerische Angriffe wird um 7 verringert (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung)\\nund Effekte, die der Einheit \"Erholungszeit wird\\num X zur\u00fcckgesetzt\" zuf\u00fcgen, werden im Kampf\\naufgehoben. K\u00f6nnte zudem die Einheit durch die\\nVerringerung des f\u00fcr die Ausf\u00fchrung eines Folge-\\nangriffs n\u00f6tigen Ges.-Wertunterschieds um 10\\neinen Folgeangriff ausf\u00fchren (garantierte oder\\nverhinderte Folgeangriffe ausgenommen), wird\\nim Kampf\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nausgel\u00f6st.\\n\\n\u30102. Schritt (Entf.; Max. \uff13, min. \uff11)\u3011\\nNach einem Angriff, einer Beistehf\u00e4higkeit oder\\nnach der Zerst\u00f6rung eines Objektes kann sich\\ndie Einheit X Felder weit bewegen (X = Anzahl\\nan Feldern zwischen Anfangs- und Endposition\\nder Einheit vor ihrer Aktion; max. \uff13,\\nmin. \uff11; hat sich die Einheit mit\\neiner Bewegungsf\u00e4higkeit teleportiert, kann\\nsie sich \uff11 Feld(er) weit bewegen).\\n\\n\u3010Ausgeliefert\u3011\\nDie Einheit kann bis nach ihrer n\u00e4chsten Aktion\\nnicht mithilfe von Schutz verteidigt werden.\\n\\n\u3010Zwietracht\u3011\\nDie Einheit erleidet im Kampf Angr./Ges./Ver./\\nRes. -X (X = 2 + Anzahl an Verb\u00fcndeten im\\nUmkreis von 2 Feldern der Einheit; max. 5).\\n\\n\u3010G\u00f6ttliche Ader (Nebel)\u3011\\nAuf diesem Feld gelten die folgenden Effekte:\\nDer Gegner erleidet Angr./Ges./Ver./Res. -5 und\\nseine Boni werden im Kampf aufgehoben.\\n\\n\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nL\u00f6st umgehend nach dem Standard-Folgeangriff\\nder Einheit einen zus\u00e4tzl. Folgeangriff aus und\\ndie Einheit f\u00fcgt zus\u00e4tzl. Schaden in H\u00f6he von\\n100 % ihres normalen Angriffsschadens zu.\\n(Kann die Einheit keinen Folgeangriff ausf\u00fchren,\\nwird dieser Effekt ausgel\u00f6st, wenn der Standard-\\nFolgeangr. ausgel\u00f6st werden w\u00fcrde. Dieser Effekt\\nwird als Folgeangr. gewertet, wodurch Effekte\\nwie \"der Schaden wird um X % verringert\" weiter-\\nhin gelten. Effekte, die Folgeangr. verhindern\\noder \"Einh. greift 2-mal an\" gew\u00e4hren, haben\\njedoch keine Wirkung. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)"
 	},
 	{
 		"key": "MSID_H_\u53ef\u6190\u306a\u82b1_NOSKW",
 		"value": "$aGew\u00e4hrt\u30102. Schritt (Entf.; Max. \uff13, min. \uff11)\u3011.\\n\\nInitiiert die Einheit den Kampf, erleiden das Ziel\\nund Gegner im Umkreis von 2 Feldern des Ziels\\nnach dem Kampf\u3010Ausgeliefert\u3011und\\n\u3010Zwietracht\u3011bis nach ihren n\u00e4chsten Aktionen\\nund auf das Feld des Ziels und auf jedes Feld im\\nUmkreis von 2 Feldern des Ziels wirkt f\u00fcr 1 Zug\\n\u3010G\u00f6ttliche Ader (Nebel)\u3011.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +5, sie\\nf\u00fcgt +7 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung), der Schaden durch\\ngegnerische Angriffe wird um 7 verringert (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung)\\nund Effekte, die der Einheit \"Erholungszeit wird\\num X zur\u00fcckgesetzt\" zuf\u00fcgen, werden im Kampf\\naufgehoben. K\u00f6nnte zudem die Einheit durch die\\nVerringerung des f\u00fcr die Ausf\u00fchrung eines Folge-\\nangriffs n\u00f6tigen Ges.-Wertunterschieds um 10\\neinen Folgeangriff ausf\u00fchren (garantierte oder\\nverhinderte Folgeangriffe ausgenommen), wird\\nim Kampf\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nausgel\u00f6st."
+	},
+	{
+		"key": "MSID_H_\u53ef\u6190\u306a\u82b1_SKWINFO",
+		"value": "\u30102. Schritt (Entf.; Max. \uff13, min. \uff11)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1001c_legend\\n\u3010Ausgeliefert\u3011\\nMSKW_\u8b77\u3089\u308c\u4e0d\u53ef_Data_v1001c_legend\\n\u3010Zwietracht\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1001c_legend\\n\u3010G\u00f6ttliche Ader (Nebel)\u3011\\nMSKW_\u5929\u8108\u30fb\u7634\u6c17_\u77ed_Data_v1001c_legend\\n\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1001c_legend",
+		"value": "Nach einem Angriff, einer Beistehf\u00e4higkeit oder\\nnach der Zerst\u00f6rung eines Objektes kann sich\\ndie Einheit X Felder weit bewegen (X = Anzahl\\nan Feldern zwischen Anfangs- und Endposition\\nder Einheit vor ihrer Aktion; max. \uff13,\\nmin. \uff11; hat sich die Einheit mit\\neiner Bewegungsf\u00e4higkeit teleportiert, kann\\nsie sich \uff11 Feld(er) weit bewegen)."
+	},
+	{
+		"key": "MSKW_\u8b77\u3089\u308c\u4e0d\u53ef_Data_v1001c_legend",
+		"value": "Die Einheit kann bis nach ihrer n\u00e4chsten Aktion\\nnicht mithilfe von Schutz verteidigt werden."
+	},
+	{
+		"key": "MSKW_\u4e0d\u548c_\u77ed_Data_v1001c_legend",
+		"value": "Die Einheit erleidet im Kampf Angr./Ges./Ver./\\nRes. -X (X = 2 + Anzahl an Verb\u00fcndeten im\\nUmkreis von 2 Feldern der Einheit; max. 5)."
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u7634\u6c17_\u77ed_Data_v1001c_legend",
+		"value": "Auf diesem Feld gelten die folgenden Effekte:\\nDer Gegner erleidet Angr./Ges./Ver./Res. -5 und\\nseine Boni werden im Kampf aufgehoben."
 	},
 	{
 		"key": "MSID_H_\u6307\u5c0e1",
@@ -1020,12 +1096,28 @@
 		"value": "$aIst zu Beginn des Zuges Angr., Ges., Ver. oder\\nRes. der Einheit \u2265 der entsprechende Wert von\\nVerb\u00fcndeten im Umkreis von 2 Feldern der Ein-\\nheit -4 (ausgenommen Effekte von\u3010Phantom\u3011),\\nerhalten diese Verb\u00fcndeten\u3010Gro\u00dfes Talent\u3011+1\\nauf den entsprechenden Wert.\\n\\nVerwendet die Einheit eine Sammeln- oder Bei-\\nstehf\u00e4higkeit und ist Angr., Ges., Ver. oder\\nRes. \u2265 der entsprechende Wert des verb\u00fcndeten\\nZiels -4 (ausgenommen Effekte von\u3010Phantom\u3011),\\nerh\u00e4lt das verb\u00fcndete Ziel\u3010Gro\u00dfes Talent\u3011+1\\nauf den entsprechenden Wert. (Bei Beistehf\u00e4hig-\\nkeiten mit Stab werden die Statuswerte nach\\nAnwendung der Beistehf\u00e4higkeit berechnet.)\\n\\n(Diese F\u00e4higkeit gew\u00e4hrt max.\\n\u3010Gro\u00dfes Talent\u3011+3.)"
 	},
 	{
+		"key": "MSID_H_\u6307\u5c0e1_SKWINFO",
+		"value": "\u3010Phantom\u3011\\nMSKW_\u865a\u52e2_Data_v1001c_legend\\n\u3010Gro\u00dfes Talent\u3011\\nMSKW_\u5927\u5668_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u865a\u52e2_Data_v1001c_legend",
+		"value": "Wenn der Effekt einer F\u00e4higkeit den Statuswert\\nder Einheit mit dem eines Gegners oder eines\\nVerb\u00fcndeten vergleicht, wird er als der tats\u00e4ch-\\nliche Wert +X gez\u00e4hlt."
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1001c_legend",
+		"value": "Wendet den Effekt von Gro\u00dfes Talent (+X) auf\\nbestimmte Statuswerte an (bis zum Ende des\\nKampfes; der max. Wert von X wird durch die\\nStatuswert-Obergrenze von 99 bestimmt; jeder\\nStatuswert wird einzeln berechnet und kann\\nden H\u00f6chstwert der jeweiligen F\u00e4higkeit nicht\\n\u00fcberschreiten; Werteerh\u00f6hungen werden nicht\\nals Bonuseffekte behandelt)."
+	},
+	{
 		"key": "MSID_H_\u6307\u5c0e2",
 		"value": "$aIst zu Beginn des Zuges Angr., Ges., Ver. oder\\nRes. der Einheit \u2265 der entsprechende Wert von\\nVerb\u00fcndeten im Umkreis von 2 Feldern der Ein-\\nheit -7 (ausgenommen Effekte von\u3010Phantom\u3011),\\nerhalten diese Verb\u00fcndeten\u3010Gro\u00dfes Talent\u3011+2\\nauf den entsprechenden Wert.\\n\\nVerwendet die Einheit eine Sammeln- oder Bei-\\nstehf\u00e4higkeit und ist Angr., Ges., Ver. oder\\nRes. \u2265 der entsprechende Wert des verb\u00fcndeten\\nZiels -7 (ausgenommen Effekte von\u3010Phantom\u3011),\\nerh\u00e4lt das verb\u00fcndete Ziel\u3010Gro\u00dfes Talent\u3011+2\\nauf den entsprechenden Wert. (Bei Beistehf\u00e4hig-\\nkeiten mit Stab werden die Statuswerte nach\\nAnwendung der Beistehf\u00e4higkeit berechnet.)\\n\\n(Diese F\u00e4higkeit gew\u00e4hrt max.\\n\u3010Gro\u00dfes Talent\u3011+6.)\\n\\n\u3010Phantom\u3011\\nWenn der Effekt einer F\u00e4higkeit den Statuswert\\nder Einheit mit dem eines Gegners oder eines\\nVerb\u00fcndeten vergleicht, wird er als der tats\u00e4ch-\\nliche Wert +X gez\u00e4hlt.\\n\\n\u3010Gro\u00dfes Talent\u3011\\nWendet den Effekt von Gro\u00dfes Talent (+X) auf\\nbestimmte Statuswerte an (bis zum Ende des\\nKampfes; der max. Wert von X wird durch die\\nStatuswert-Obergrenze von 99 bestimmt; jeder\\nStatuswert wird einzeln berechnet und kann\\nden H\u00f6chstwert der jeweiligen F\u00e4higkeit nicht\\n\u00fcberschreiten; Werteerh\u00f6hungen werden nicht\\nals Bonuseffekte behandelt)."
 	},
 	{
 		"key": "MSID_H_\u6307\u5c0e2_NOSKW",
 		"value": "$aIst zu Beginn des Zuges Angr., Ges., Ver. oder\\nRes. der Einheit \u2265 der entsprechende Wert von\\nVerb\u00fcndeten im Umkreis von 2 Feldern der Ein-\\nheit -7 (ausgenommen Effekte von\u3010Phantom\u3011),\\nerhalten diese Verb\u00fcndeten\u3010Gro\u00dfes Talent\u3011+2\\nauf den entsprechenden Wert.\\n\\nVerwendet die Einheit eine Sammeln- oder Bei-\\nstehf\u00e4higkeit und ist Angr., Ges., Ver. oder\\nRes. \u2265 der entsprechende Wert des verb\u00fcndeten\\nZiels -7 (ausgenommen Effekte von\u3010Phantom\u3011),\\nerh\u00e4lt das verb\u00fcndete Ziel\u3010Gro\u00dfes Talent\u3011+2\\nauf den entsprechenden Wert. (Bei Beistehf\u00e4hig-\\nkeiten mit Stab werden die Statuswerte nach\\nAnwendung der Beistehf\u00e4higkeit berechnet.)\\n\\n(Diese F\u00e4higkeit gew\u00e4hrt max.\\n\u3010Gro\u00dfes Talent\u3011+6.)"
+	},
+	{
+		"key": "MSID_H_\u6307\u5c0e2_SKWINFO",
+		"value": "\u3010Phantom\u3011\\nMSKW_\u865a\u52e2_Data_v1001c_legend\\n\u3010Gro\u00dfes Talent\u3011\\nMSKW_\u5927\u5668_Data_v1001c_legend"
 	},
 	{
 		"key": "MSID_H_\u6307\u5c0e3",
@@ -1036,12 +1128,20 @@
 		"value": "$aIst zu Beginn des Zuges Angr., Ges., Ver. oder\\nRes. der Einheit \u2265 der entsprechende Wert von\\nVerb\u00fcndeten im Umkreis von 2 Feldern der Ein-\\nheit -10 (ausgenommen Effekte von\u3010Phantom\u3011),\\nerhalten diese Verb\u00fcndeten\u3010Gro\u00dfes Talent\u3011+3\\nauf den entsprechenden Wert.\\n\\nVerwendet die Einheit eine Sammeln- oder Bei-\\nstehf\u00e4higkeit und ist Angr., Ges., Ver. oder\\nRes. \u2265 der entsprechende Wert des verb\u00fcndeten\\nZiels -10 (ausgenomm. Effekte von\u3010Phantom\u3011),\\nerh\u00e4lt das verb\u00fcndete Ziel\u3010Gro\u00dfes Talent\u3011+3\\nauf den entsprechenden Wert. (Bei Beistehf\u00e4hig-\\nkeiten mit Stab werden die Statuswerte nach\\nAnwendung der Beistehf\u00e4higkeit berechnet.)\\n\\n(Diese F\u00e4higkeit gew\u00e4hrt max.\\n\u3010Gro\u00dfes Talent\u3011+9.)"
 	},
 	{
+		"key": "MSID_H_\u6307\u5c0e3_SKWINFO",
+		"value": "\u3010Phantom\u3011\\nMSKW_\u865a\u52e2_Data_v1001c_legend\\n\u3010Gro\u00dfes Talent\u3011\\nMSKW_\u5927\u5668_Data_v1001c_legend"
+	},
+	{
 		"key": "MSID_H_\u6307\u5c0e4",
 		"value": "$aIst zu Beginn des Zuges Angr., Ges., Ver. oder\\nRes. der Einheit \u2265 der entsprechende Wert von\\nVerb\u00fcndeten im Umkreis von 2 Feldern der Ein-\\nheit -10 (ausgenommen Effekte von\u3010Phantom\u3011),\\nerhalten diese Verb\u00fcndeten\u3010Gro\u00dfes Talent\u3011+3\\nauf den entsprechenden Wert.\\n\\nVerwendet die Einheit eine Sammeln- oder Bei-\\nstehf\u00e4higkeit und ist Angr., Ges., Ver. oder\\nRes. \u2265 der entsprechende Wert des verb\u00fcndeten\\nZiels -10 (ausgenomm. Effekte von\u3010Phantom\u3011),\\nerh\u00e4lt das verb\u00fcndete Ziel\u3010Gro\u00dfes Talent\u3011+3\\nauf den entsprechenden Wert. (Bei Beistehf\u00e4hig-\\nkeiten mit Stab werden die Statuswerte nach\\nAnwendung der Beistehf\u00e4higkeit berechnet.)\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +X (X =\\nH\u00f6chstwert von\u3010Gro\u00dfes Talent\u3011unter den Ver-\\nb\u00fcndeten auf der Karte; max. 9; jeder Werte-\\nbonus wird einzeln berechnet), die Einheit f\u00fcgt\\n+5 Schaden zu (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung) und der Schaden durch den\\nersten Angriff des Gegners wird im Kampf um 5\\nverringert (normalerweise bezieht sich \"erster An-\\ngriff\" auf den ersten Schlag; bei Effekten, die \"Ein-\\nheit greift 2-mal an\" gew\u00e4hren, sind der erste und\\nzweite Schlag gemeint).\\n\\n(Diese F\u00e4higkeit gew\u00e4hrt max.\\n\u3010Gro\u00dfes Talent\u3011+9.)\\n\\n\u3010Phantom\u3011\\nWenn der Effekt einer F\u00e4higkeit den Statuswert\\nder Einheit mit dem eines Gegners oder eines\\nVerb\u00fcndeten vergleicht, wird er als der tats\u00e4ch-\\nliche Wert +X gez\u00e4hlt.\\n\\n\u3010Gro\u00dfes Talent\u3011\\nWendet den Effekt von Gro\u00dfes Talent (+X) auf\\nbestimmte Statuswerte an (bis zum Ende des\\nKampfes; der max. Wert von X wird durch die\\nStatuswert-Obergrenze von 99 bestimmt; jeder\\nStatuswert wird einzeln berechnet und kann\\nden H\u00f6chstwert der jeweiligen F\u00e4higkeit nicht\\n\u00fcberschreiten; Werteerh\u00f6hungen werden nicht\\nals Bonuseffekte behandelt)."
 	},
 	{
 		"key": "MSID_H_\u6307\u5c0e4_NOSKW",
 		"value": "$aIst zu Beginn des Zuges Angr., Ges., Ver. oder\\nRes. der Einheit \u2265 der entsprechende Wert von\\nVerb\u00fcndeten im Umkreis von 2 Feldern der Ein-\\nheit -10 (ausgenommen Effekte von\u3010Phantom\u3011),\\nerhalten diese Verb\u00fcndeten\u3010Gro\u00dfes Talent\u3011+3\\nauf den entsprechenden Wert.\\n\\nVerwendet die Einheit eine Sammeln- oder Bei-\\nstehf\u00e4higkeit und ist Angr., Ges., Ver. oder\\nRes. \u2265 der entsprechende Wert des verb\u00fcndeten\\nZiels -10 (ausgenomm. Effekte von\u3010Phantom\u3011),\\nerh\u00e4lt das verb\u00fcndete Ziel\u3010Gro\u00dfes Talent\u3011+3\\nauf den entsprechenden Wert. (Bei Beistehf\u00e4hig-\\nkeiten mit Stab werden die Statuswerte nach\\nAnwendung der Beistehf\u00e4higkeit berechnet.)\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +X (X =\\nH\u00f6chstwert von\u3010Gro\u00dfes Talent\u3011unter den Ver-\\nb\u00fcndeten auf der Karte; max. 9; jeder Werte-\\nbonus wird einzeln berechnet), die Einheit f\u00fcgt\\n+5 Schaden zu (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung) und der Schaden durch den\\nersten Angriff des Gegners wird im Kampf um 5\\nverringert (normalerweise bezieht sich \"erster An-\\ngriff\" auf den ersten Schlag; bei Effekten, die \"Ein-\\nheit greift 2-mal an\" gew\u00e4hren, sind der erste und\\nzweite Schlag gemeint).\\n\\n(Diese F\u00e4higkeit gew\u00e4hrt max.\\n\u3010Gro\u00dfes Talent\u3011+9.)"
+	},
+	{
+		"key": "MSID_H_\u6307\u5c0e4_SKWINFO",
+		"value": "\u3010Phantom\u3011\\nMSKW_\u865a\u52e2_Data_v1001c_legend\\n\u3010Gro\u00dfes Talent\u3011\\nMSKW_\u5927\u5668_Data_v1001c_legend"
 	},
 	{
 		"key": "MSID_H_\u7d0b\u7ae0\u30d9\u30ec\u30c8",

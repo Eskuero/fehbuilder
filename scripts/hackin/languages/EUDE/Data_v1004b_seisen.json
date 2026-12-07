@@ -656,12 +656,32 @@
 		"value": "$aGew\u00e4hrt\u30102. Schritt (Entf. +1; Max. \uff14)\u3011.\\nBeschleunigt Spezialangriffe (Erholungszeit -1).\\n\\nDie Erholungszeit der Einheit und von Verb\u00fcnde-\\nten im Umkreis von 2 Feldern der Einheit wird zu\\nBeginn des Zuges um 1 beschleunigt.\\n\\nDie Einheit und Verb\u00fcndete im Umkreis von 2\\nFeldern der Einheit erhalten zu Beginn der\\nSpieler- oder Gegnerphase\u3010Wahrlich befl\u00fcgelt\u3011\\nund \"Einheit f\u00fchrt im Kampf einen garantierten\\nFolgeangriff aus\" f\u00fcr 1 Zug.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +15, sie\\nf\u00fcgt +25 Schaden zu (einschlie\u00dflich Spezialan-\\ngriffe mit Fl\u00e4chenwirkung), der Schaden durch\\ngegnerische Angriffe wird um 15 verringert\\n(ausgenommen Spezialangriffe mit Fl\u00e4chenwir-\\nkung) und der Schaden durch gegnerische\\nSpezialangriffe wird im Kampf erneut um 15\\nverringert (ausgenommen Spezialangriffe mit\\nFl\u00e4chenwirkung). Sind die KP der Einheit > 1,\\n\u00fcberlebt sie einen ansonsten t\u00f6dlichen Angriff\\nmit 1 KP (einmal pro Kampf; nicht mit Effekten\\nkombinierbar, die nicht als Effekte eines Spezial-\\nangriffs z\u00e4hlen und der Einheit erm\u00f6glichen,\\neinen ansonsten t\u00f6dlichen Angriff mit 1 KP zu\\n\u00fcberleben).\\n\\nNach dem Kampf werden bei der Einheit 7 KP\\nwiederhergestellt."
 	},
 	{
+		"key": "MSID_H_\u8a93\u7d04\u30c6\u30a3\u30eb\u30d5\u30a3\u30f3\u30b0_SKWINFO",
+		"value": "\u30102. Schritt (Entf. +1; Max. \uff14)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\u88dc\u8db3\u77ed_\uff14_Data_v1004b_seisen\\n\u3010Wahrlich befl\u00fcgelt\u3011\\nMSKW_\u771f\u596e\u6fc0_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\u88dc\u8db3\u77ed_\uff14_Data_v1004b_seisen",
+		"value": "Nach einem Angriff, einer Beistehf\u00e4higkeit oder\\nnach der Zerst\u00f6rung eines Objektes kann sich\\ndie Einheit X Felder weit bewegen (X = Anzahl\\nan Feldern zwischen Anfangs- und Endposition\\nder Einheit vor ihrer Aktion +1; max. \uff14)."
+	},
+	{
+		"key": "MSKW_\u771f\u596e\u6fc0_Data_v1004b_seisen",
+		"value": "Verleiht im Kampf Angr./Ges./Ver./Res. +X\\n(X = Anzahl der Felder zwischen Anfangs- und\\nEndposition des Kampfinitiators x2; max. 8)."
+	},
+	{
 		"key": "MSID_H_\u7345\u5b50\u738b\u306e\u65a7",
 		"value": "$aGew\u00e4hrt\u30102. Schritt (Entf. +1; Max. \uff14)\u3011.\\nBeschleunigt Spezialangriffe (Erholungszeit -1).\\n\\nDie Einheit und Verb\u00fcndete innerhalb von 3 Rei-\\nhen oder 3 Spalten um die Einheit erhalten Angr./\\nGes./Ver./Res. +X (Einheit: X = 15; Verb\u00fcndete:\\nX = 5), sie erhalten Angr./ Ges./Ver./Res. +Y (Y =\\nh\u00f6chster Bonus auf den jeweiligen Wert des Ziels\\noder von Gegnern im Umkreis von 2 Feldern\\ndes Ziels; jeder Wertebonus wird einzeln be-\\nrechnet), der Schaden wird durch Ver. oder\\nRes. des Gegners berechnet (geringerer Wert\\ngilt; ausgenommen Spezialangriffe mit Fl\u00e4chen-\\nwirkung) und bei der Einheit oder dem Verb\u00fcn-\\ndeten werden 7 KP wiederhergestellt, wenn die\\nEinheit oder der Verb\u00fcndete dem Gegner im\\nKampf Schaden zuf\u00fcgen.\\n\\nDie Einheit f\u00fcgt +25 Schaden zu (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung), der Schaden\\ndurch gegnerische Angriffe wird um 15 verringert\\n(ausgenommen Spezialangriffe mit Fl\u00e4chenwir-\\nkung) und der Schaden durch gegnerische\\nSpezialangriffe wird im Kampf erneut um 15\\nverringert (ausgenommen Spezialangriffe mit\\nFl\u00e4chenwirkung).\\n\\nDie Einheit kann den folgenden\u3010Stil\u3011verwenden:\\n\u2015\u2015\u2015\u2015\u2015\u2015 Stil: Waffen-Dreieck - Rot \u2015\u2015\u2015\u2015\u2015\u2015\\nBei der Bestimmung der Waffen-Dreieck-Zuge-\\nh\u00f6rigkeit wird die Farbe der Einheit als rot ge-\\nwertet (hat keinen Einfluss auf Effekte, die basie-\\nrend auf Farben ausgel\u00f6st werden, wie etwa \"im\\nKampf gegen einen roten Gegner\"). Dieser Stil\\nkann nur 1-mal pro Zug angewendet werden.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n\\n\u30102. Schritt (Entf. +1; Max. \uff14)\u3011\\nNach einem Angriff, einer Beistehf\u00e4higkeit oder\\nnach der Zerst\u00f6rung eines Objektes kann sich\\ndie Einheit X Felder weit bewegen (X = Anzahl\\nan Feldern zwischen Anfangs- und Endposition\\nder Einheit vor ihrer Aktion +1; max. \uff14).\\n\\n\u3010Stil\u3011\\nWechsle den Stil, indem du unten auf dem Bild-\\nschirm auf das Stil-Symbol tippst.\\n\\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\\nAktion ausf\u00fchrt. Es ist nicht m\u00f6glich, einen Stil\\nzu verwenden, wenn die Einheit \u00fcber \"Kombi\"\\nentsandt wird oder wenn die Einheit \u00fcber meh-\\nrere F\u00e4higkeiten verf\u00fcgt, die einen Stil haben."
 	},
 	{
 		"key": "MSID_H_\u7345\u5b50\u738b\u306e\u65a7_NOSKW",
 		"value": "$aGew\u00e4hrt\u30102. Schritt (Entf. +1; Max. \uff14)\u3011.\\nBeschleunigt Spezialangriffe (Erholungszeit -1).\\n\\nDie Einheit und Verb\u00fcndete innerhalb von 3 Rei-\\nhen oder 3 Spalten um die Einheit erhalten Angr./\\nGes./Ver./Res. +X (Einheit: X = 15; Verb\u00fcndete:\\nX = 5), sie erhalten Angr./ Ges./Ver./Res. +Y (Y =\\nh\u00f6chster Bonus auf den jeweiligen Wert des Ziels\\noder von Gegnern im Umkreis von 2 Feldern\\ndes Ziels; jeder Wertebonus wird einzeln be-\\nrechnet), der Schaden wird durch Ver. oder\\nRes. des Gegners berechnet (geringerer Wert\\ngilt; ausgenommen Spezialangriffe mit Fl\u00e4chen-\\nwirkung) und bei der Einheit oder dem Verb\u00fcn-\\ndeten werden 7 KP wiederhergestellt, wenn die\\nEinheit oder der Verb\u00fcndete dem Gegner im\\nKampf Schaden zuf\u00fcgen.\\n\\nDie Einheit f\u00fcgt +25 Schaden zu (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung), der Schaden\\ndurch gegnerische Angriffe wird um 15 verringert\\n(ausgenommen Spezialangriffe mit Fl\u00e4chenwir-\\nkung) und der Schaden durch gegnerische\\nSpezialangriffe wird im Kampf erneut um 15\\nverringert (ausgenommen Spezialangriffe mit\\nFl\u00e4chenwirkung).\\n\\nDie Einheit kann den folgenden\u3010Stil\u3011verwenden:\\n\u2015\u2015\u2015\u2015\u2015\u2015 Stil: Waffen-Dreieck - Rot \u2015\u2015\u2015\u2015\u2015\u2015\\nBei der Bestimmung der Waffen-Dreieck-Zuge-\\nh\u00f6rigkeit wird die Farbe der Einheit als rot ge-\\nwertet (hat keinen Einfluss auf Effekte, die basie-\\nrend auf Farben ausgel\u00f6st werden, wie etwa \"im\\nKampf gegen einen roten Gegner\"). Dieser Stil\\nkann nur 1-mal pro Zug angewendet werden.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
+	},
+	{
+		"key": "MSID_H_\u7345\u5b50\u738b\u306e\u65a7_SKWINFO",
+		"value": "\u30102. Schritt (Entf. +1; Max. \uff14)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\u88dc\u8db3\u77ed_\uff14_Data_v1004b_seisen\\n\u3010Stil\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1004b_seisen",
+		"value": "Wechsle den Stil, indem du unten auf dem Bild-\\nschirm auf das Stil-Symbol tippst.\\n\\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\\nAktion ausf\u00fchrt. Es ist nicht m\u00f6glich, einen Stil\\nzu verwenden, wenn die Einheit \u00fcber \"Kombi\"\\nentsandt wird oder wenn die Einheit \u00fcber meh-\\nrere F\u00e4higkeiten verf\u00fcgt, die einen Stil haben."
 	},
 	{
 		"key": "MSID_H_\u30d0\u30eb\u30ad\u30ea\u30fc",
@@ -684,12 +704,28 @@
 		"value": "$aGegner mit der geringsten Entfernung sowie Geg-\\nner im Umkreis von 2 Feldern dieser Gegner erlei-\\nden zu Beginn des Zuges und nach der Aktion der\\nEinheit (wird 2. Schritt ausgel\u00f6st, nach 2. Schritt)\\nbis nach ihren n\u00e4chsten Aktionen\u3010Ges.-Ketten\u3011,\\n\u3010Ver.-Ketten\u3011und Ges./Ver. -7.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +5, sie\\nf\u00fcgt +20 Schaden zu (ausgenommen Spezial-\\nangriffe mit Fl\u00e4chenwirkung) und der Schaden\\ndurch gegnerische Angriffe wird im Kampf um\\n15 verringert (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung)."
 	},
 	{
+		"key": "MSID_H_\u67b7\u306e\u69cd_SKWINFO",
+		"value": "\u3010Ges.-Ketten\u3011\\nMSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1004b_seisen\\n\u3010Ver.-Ketten\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1004b_seisen",
+		"value": "Die Einheit erleidet im Kampf Ges. -X (X = An-\\nzahl an Strafe-Effekten, die auf die Einheit\\nwirken, +4, ausgenommen Werteverringe-\\nrungen; max. 8)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1004b_seisen",
+		"value": "Die Einheit erleidet im Kampf Ver. -X (X = An-\\nzahl an Strafe-Effekten, die auf die Einheit\\nwirken +4, ausgenommen Werteverringerungen;\\nmax. 8; bis nach ihrer n\u00e4chsten Aktion)."
+	},
+	{
 		"key": "MSID_H_\u67b7\u306e\u69cd\uff0b",
 		"value": "$aGegner mit der geringsten Entfernung sowie Geg-\\nner im Umkreis von 2 Feldern dieser Gegner erlei-\\nden zu Beginn des Zuges und nach der Aktion der\\nEinheit (wird 2. Schritt ausgel\u00f6st, nach 2. Schritt)\\nbis nach ihren n\u00e4chsten Aktionen\u3010Ges.-Ketten\u3011,\\n\u3010Ver.-Ketten\u3011und Ges./Ver. -7.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +5, sie\\nf\u00fcgt +20 Schaden zu (ausgenommen Spezial-\\nangriffe mit Fl\u00e4chenwirkung) und der Schaden\\ndurch gegnerische Angriffe wird im Kampf um\\n15 verringert (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung).\\n\\n\u3010Ges.-Ketten\u3011\\nDie Einheit erleidet im Kampf Ges. -X (X = An-\\nzahl an Strafe-Effekten, die auf die Einheit\\nwirken, +4, ausgenommen Werteverringe-\\nrungen; max. 8).\\n\\n\u3010Ver.-Ketten\u3011\\nDie Einheit erleidet im Kampf Ver. -X (X = An-\\nzahl an Strafe-Effekten, die auf die Einheit\\nwirken +4, ausgenommen Werteverringerungen;\\nmax. 8; bis nach ihrer n\u00e4chsten Aktion)."
 	},
 	{
 		"key": "MSID_H_\u67b7\u306e\u69cd\uff0b_NOSKW",
 		"value": "$aGegner mit der geringsten Entfernung sowie Geg-\\nner im Umkreis von 2 Feldern dieser Gegner erlei-\\nden zu Beginn des Zuges und nach der Aktion der\\nEinheit (wird 2. Schritt ausgel\u00f6st, nach 2. Schritt)\\nbis nach ihren n\u00e4chsten Aktionen\u3010Ges.-Ketten\u3011,\\n\u3010Ver.-Ketten\u3011und Ges./Ver. -7.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +5, sie\\nf\u00fcgt +20 Schaden zu (ausgenommen Spezial-\\nangriffe mit Fl\u00e4chenwirkung) und der Schaden\\ndurch gegnerische Angriffe wird im Kampf um\\n15 verringert (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung)."
+	},
+	{
+		"key": "MSID_H_\u67b7\u306e\u69cd\uff0b_SKWINFO",
+		"value": "\u3010Ges.-Ketten\u3011\\nMSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1004b_seisen\\n\u3010Ver.-Ketten\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1004b_seisen"
 	},
 	{
 		"key": "MSID_H_\u30b0\u30e9\u30f3\u30d9\u30eb\u306e\u8056\u5149",
@@ -700,12 +736,52 @@
 		"value": "$aIst der Spezialangriff der Einheit bereit, erleiden\\nGegner im Umkreis des Ziels vor dem Kampf,\\nden diese Einheit initiiert hat, Schaden in H\u00f6he\\nvon 1,5 x (Angr.-Wert der Einheit minus Ver.-\\noder Res.-Wert des Gegners).\\n\\nDie Einheit erh\u00e4lt zu Beginn des Zuges\\n\u3010Galopp\u3011.\\n\\nDer Schaden durch gegnerische Angriffe wird\\nim Kampf um 40 % verringert (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung).\\n\\nWurde der Spezialangriff der Einheit vor diesem\\nKampf ausgel\u00f6st oder ist er zu Beginn des Kamp-\\nfes bereit, wird der Ges.-Wertunterschied, der\\nn\u00f6tig ist, damit die Einheit einen Folgeangriff\\nausf\u00fchren kann, um X verringert und der Ges.-\\nWertunterschied, der n\u00f6tig ist, damit der Gegner\\neinen Folgeangriff ausf\u00fchren kann, wird um X er-\\nh\u00f6ht (ist Ver. der Einheit > Ver. des Gegners, gilt:\\nX = 10 + Ver.-Wertunterschied x2; ansonsten\\ngilt: X = 10) und der erste Folgeangriff der Ein-\\nheit f\u00fcgt im Kampf zus\u00e4tzlichen Schaden in\\nH\u00f6he von 80 % ihres Ver.-Werts zu.\\n\\nWurde der Spezialangriff der Einheit ausgel\u00f6st,\\nerhalten Verb\u00fcndete auf der Karte (Einheit aus-\\ngenommen; nur in diesem Zug; nicht kombinier-\\nbar) nach dem Kampf \"Einheit kann sich 1 zus\u00e4tz-\\nliches Feld bewegen\",\u3010Minderung\u3011wird aufge-\\nhoben und Gegner in Reichweite des ausgel\u00f6sten\\nSpezialangriffs der Einheit erleiden bis nach\\nihren n\u00e4chsten Aktionen\u3010Gefroren\u3011."
 	},
 	{
+		"key": "MSID_H_\u30b0\u30e9\u30f3\u30d9\u30eb\u306e\u8056\u5149_SKWINFO",
+		"value": "\u3010Galopp\u3011\\nMSKW_\u8fc5\u8d70_Data_v1004b_seisen\\n\u3010Minderung\u3011\\nMSKW_\u7a7a\u8ee2_\u77ed_Data_v1004b_seisen\\n\u3010Gefroren\u3011\\nMSKW_\u51cd\u7d50_\u77ed_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u8fc5\u8d70_Data_v1004b_seisen",
+		"value": "Einheit kann sich 2 Felder weiter bewegen.\\n(Nur in diesem Zug. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)"
+	},
+	{
+		"key": "MSKW_\u7a7a\u8ee2_\u77ed_Data_v1004b_seisen",
+		"value": "Hat die Einheit den Effekt \"Einheit kann sich\\n1 zus\u00e4tzliches Feld bewegen\", wird dieser\\nEffekt in \"beschr\u00e4nkt die Bewegung auf 1\\nFeld\" umgewandelt."
+	},
+	{
+		"key": "MSKW_\u51cd\u7d50_\u77ed_Data_v1004b_seisen",
+		"value": "Der Ges.-Unterschied, der n\u00f6tig ist, damit die\\nEinheit Folgeangriffe ausf\u00fchren kann, wird um\\nX erh\u00f6ht und der Ges.-Unterschied, der n\u00f6tig ist,\\ndamit der Gegner Folgeangriffe ausf\u00fchren kann,\\nwird im Kampf um X verringert (ist Ver. des\\nGegners > Ver. der Einheit, gilt: X = 10 + Wert-\\nunterschied zwischen Ver.-Werten x2; ansonsten\\ngilt: X = 10)."
+	},
+	{
 		"key": "MSID_H_\u696d\u706b\u9759\u6c34\u306e\u62db\u798f",
 		"value": "$aWird eine Beistehf\u00e4higkeit verwendet, wird die\\nErholungszeit der Einheit nicht verringert.\\n\\nWird der Spezialangriff ausgel\u00f6st, wird der Scha-\\nden um 70 % des Angr.-Werts der Einheit oder\\ndes Gegners erh\u00f6ht (h\u00f6herer Wert gilt; Schaden\\nvon Stabangriffen wird berechnet, nachdem der\\nSchaden im Kampf verbucht wurde).\\n\\nDer Schaden durch den ersten Angriff des Geg-\\nners wird im Kampf um 40 % verringert (normal-\\nerweise bezieht sich \"erster Angriff\" auf den\\nersten Schlag; bei Effekten, die \"Einheit greift\\n2-mal an\" gew\u00e4hren, sind der erste und zweite\\nSchlag gemeint).\\n\\nZu Beginn der Spieler- oder Gegnerphase erhal-\\nten die Einheit und Verb\u00fcndete im Umkreis von\\n2 Feldern der Einheit\u3010Angr.-Befreiung\u3011und\\n\u3010Res.-Befreiung\u3011f\u00fcr 1 Zug.\\n\\n\u3010Angr.-Befreiung\u3011\\nGew\u00e4hrt im Kampf Bonus auf Angr. in H\u00f6he der\\nAnzahl an\u3010Auftrieb\u3011-Effekten, die auf die\\nEinheit wirken, ausgenommen Werteboni, +4\\n(max. 8).\\n\\n\u3010Res.-Befreiung\u3011\\nGew\u00e4hrt im Kampf Bonus auf Res. in H\u00f6he der\\nAnzahl an\u3010Auftrieb\u3011-Effekten, die auf die\\nEinheit wirken, ausgenommen Werteboni, +4\\n(max. 8).\\n\\n\u3010Auftrieb\u3011\\nAlle Effekte, die \"f\u00fcr 1 Zug\" oder \"nur in diesem\\nZug\" gelten. Beinhaltet Boni durch F\u00e4higkeiten\\nwie Sammeln/Verbessern und positive\\nStatuseffekte (zus\u00e4tzliche Bewegung oder\\nEffekte wie \"Dominanz\")."
 	},
 	{
 		"key": "MSID_H_\u696d\u706b\u9759\u6c34\u306e\u62db\u798f_NOSKW",
 		"value": "$aWird eine Beistehf\u00e4higkeit verwendet, wird die\\nErholungszeit der Einheit nicht verringert.\\n\\nWird der Spezialangriff ausgel\u00f6st, wird der Scha-\\nden um 70 % des Angr.-Werts der Einheit oder\\ndes Gegners erh\u00f6ht (h\u00f6herer Wert gilt; Schaden\\nvon Stabangriffen wird berechnet, nachdem der\\nSchaden im Kampf verbucht wurde).\\n\\nDer Schaden durch den ersten Angriff des Geg-\\nners wird im Kampf um 40 % verringert (normal-\\nerweise bezieht sich \"erster Angriff\" auf den\\nersten Schlag; bei Effekten, die \"Einheit greift\\n2-mal an\" gew\u00e4hren, sind der erste und zweite\\nSchlag gemeint).\\n\\nZu Beginn der Spieler- oder Gegnerphase erhal-\\nten die Einheit und Verb\u00fcndete im Umkreis von\\n2 Feldern der Einheit\u3010Angr.-Befreiung\u3011und\\n\u3010Res.-Befreiung\u3011f\u00fcr 1 Zug."
+	},
+	{
+		"key": "MSID_H_\u696d\u706b\u9759\u6c34\u306e\u62db\u798f_SKWINFO",
+		"value": "\u3010Angr.-Befreiung\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1004b_seisen\\n\u3010Res.-Befreiung\u3011\\nMSKW_\u9b54\u9632\u306e\u89e3\u653e_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1004b_seisen_SKWINFO",
+		"value": "\u3010Auftrieb\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u9b54\u9632\u306e\u89e3\u653e_Data_v1004b_seisen_SKWINFO",
+		"value": "\u3010Auftrieb\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1004b_seisen",
+		"value": "Gew\u00e4hrt im Kampf Bonus auf Angr. in H\u00f6he der\\nAnzahl an\u3010Auftrieb\u3011-Effekten, die auf die\\nEinheit wirken, ausgenommen Werteboni, +4\\n(max. 8)."
+	},
+	{
+		"key": "MSKW_\u9b54\u9632\u306e\u89e3\u653e_Data_v1004b_seisen",
+		"value": "Gew\u00e4hrt im Kampf Bonus auf Res. in H\u00f6he der\\nAnzahl an\u3010Auftrieb\u3011-Effekten, die auf die\\nEinheit wirken, ausgenommen Werteboni, +4\\n(max. 8)."
+	},
+	{
+		"key": "MSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1004b_seisen",
+		"value": "Alle Effekte, die \"f\u00fcr 1 Zug\" oder \"nur in diesem\\nZug\" gelten. Beinhaltet Boni durch F\u00e4higkeiten\\nwie Sammeln/Verbessern und positive\\nStatuseffekte (zus\u00e4tzliche Bewegung oder\\nEffekte wie \"Dominanz\")."
 	},
 	{
 		"key": "MSID_H_\u653b\u901f\u7a81\u7834\u30fb\u5bfe\u6297",
@@ -724,12 +800,36 @@
 		"value": "$aGegner mit der geringsten Entfernung sowie Geg-\\nner im Umkreis von 2 Feldern dieser Gegner erlei-\\nden zu Beginn des Zuges und nach der Aktion der\\nEinheit (wird 2. Schritt ausgel\u00f6st, nach 2. Schritt)\\nbis nach ihren n\u00e4chsten Aktionen\u3010Schutzlos\u3011,\\n\u3010Zwietracht\u3011und Ges./Ver./Res. -7.\\n\\nDer Gegner erleidet Angr./Ges./Ver./Res. -5, die\\nEinheit f\u00fcgt zus\u00e4tzlichen Schaden in H\u00f6he von\\n20 % ihres Ges.-Werts zu (ausgenommen Spezial-\\nangriffe mit Fl\u00e4chenwirkung), der Schaden durch\\ngegnerische Angriffe wird um 20 % ihres Ges.-\\nWerts verringert (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung), Effekte, die dem Gegner\\nFolgeangriffe garantieren oder Folgeangriffe der\\nEinheit verhindern, werden aufgehoben und die\\nErholungszeit der Einheit wird vor ihrem ersten\\nAngriff im Kampf um X beschleunigt (X = Anzahl\\nder Felder zwischen Anfangs- und Endposition\\ndes Kampfinitiators; max. 2)."
 	},
 	{
+		"key": "MSID_H_\u30a8\u30eb\u30c8\u5144\u69d8\u306e\u3088\u3046\u306a_SKWINFO",
+		"value": "\u3010Schutzlos\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1004b_seisen\\n\u3010Zwietracht\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1004b_seisen",
+		"value": "Gegnerische Angriffe f\u00fcgen +10 Schaden zu."
+	},
+	{
+		"key": "MSKW_\u4e0d\u548c_\u77ed_Data_v1004b_seisen",
+		"value": "Die Einheit erleidet im Kampf Angr./Ges./Ver./\\nRes. -X (X = 2 + Anzahl an Verb\u00fcndeten im\\nUmkreis von 2 Feldern der Einheit; max. 5)."
+	},
+	{
 		"key": "MSID_H_\u653b\u5b88\u9f13\u8b5f\u30fb\u596a\u53d6\u7121\u52b9",
 		"value": "$aBefindet sich die Einheit zu Beginn der Spieler-\\noder Gegnerphase im Umkreis von 2 Feldern\\neines Verb\u00fcndeten, erhalten die Einheit und\\nVerb\u00fcndete im Umkreis von 2 Feldern der Einheit\\nf\u00fcr 1 Zug\u3010Raubl\u00f6sen\u3011und Angr./Ver. +6.\\n\\nDie Einheit erh\u00e4lt Angr./Ver. +X (X = Anzahl an\\nVerb\u00fcndeten auf der Karte, auf die\\n\u3010Raubl\u00f6sen\u3011wirkt +2; Einheit ausgenommen;\\nmax. 5) und sie f\u00fcgt im Kampf +Y Schaden zu\\n(Y = Anzahl der Felder zwischen Anfangs- und\\nEndposition des Kampfinitiators x2; max. 8; aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung).\\n\\n\u3010Raubl\u00f6sen\u3011\\nDie Einheit erh\u00e4lt im Kampf Angr./Ges./Ver./\\nRes. +4.\\n\\nL\u00f6st ein Gegner durch F\u00e4higkeiten wie Essenz-\\nraub die Effekte \"erh\u00e4lt die\u3010Auftrieb\u3011-Effekte,\\ndie auf den Gegner wirken\" und \"s\u00e4mtliche auf\\nden Gegner wirkenden\u3010Auftrieb\u3011-Effekte wer-\\nden aufgehoben\" im Kampf gegen eine Einheit\\naus, bei der dieser Status aktiv ist, werden diese\\nEffekte bei der Einheit und anderen Zielen verhin-\\ndert und jegliche\u3010Auftrieb\u3011-Effekte, die auf die-\\nsen Gegner wirken, werden aufgehoben (ausge-\\nnommen\u3010Auftrieb\u3011-Effekte, die zur gleichen Zeit\\ngew\u00e4hrt wurden).\\n\\n\u3010Auftrieb\u3011\\nAlle Effekte, die \"f\u00fcr 1 Zug\" oder \"nur in diesem\\nZug\" gelten. Beinhaltet Boni durch F\u00e4higkeiten\\nwie Sammeln/Verbessern und positive\\nStatuseffekte (zus\u00e4tzliche Bewegung oder\\nEffekte wie \"Dominanz\")."
 	},
 	{
 		"key": "MSID_H_\u653b\u5b88\u9f13\u8b5f\u30fb\u596a\u53d6\u7121\u52b9_NOSKW",
 		"value": "$aBefindet sich die Einheit zu Beginn der Spieler-\\noder Gegnerphase im Umkreis von 2 Feldern\\neines Verb\u00fcndeten, erhalten die Einheit und\\nVerb\u00fcndete im Umkreis von 2 Feldern der Einheit\\nf\u00fcr 1 Zug\u3010Raubl\u00f6sen\u3011und Angr./Ver. +6.\\n\\nDie Einheit erh\u00e4lt Angr./Ver. +X (X = Anzahl an\\nVerb\u00fcndeten auf der Karte, auf die\\n\u3010Raubl\u00f6sen\u3011wirkt +2; Einheit ausgenommen;\\nmax. 5) und sie f\u00fcgt im Kampf +Y Schaden zu\\n(Y = Anzahl der Felder zwischen Anfangs- und\\nEndposition des Kampfinitiators x2; max. 8; aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung)."
+	},
+	{
+		"key": "MSID_H_\u653b\u5b88\u9f13\u8b5f\u30fb\u596a\u53d6\u7121\u52b9_SKWINFO",
+		"value": "\u3010Raubl\u00f6sen\u3011\\nMSKW_\u72b6\u614b\u596a\u53d6\u7121\u52b9_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u72b6\u614b\u596a\u53d6\u7121\u52b9_Data_v1004b_seisen_SKWINFO",
+		"value": "\u3010Auftrieb\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u72b6\u614b\u596a\u53d6\u7121\u52b9_Data_v1004b_seisen",
+		"value": "Die Einheit erh\u00e4lt im Kampf Angr./Ges./Ver./\\nRes. +4.\\n\\nL\u00f6st ein Gegner durch F\u00e4higkeiten wie Essenz-\\nraub die Effekte \"erh\u00e4lt die\u3010Auftrieb\u3011-Effekte,\\ndie auf den Gegner wirken\" und \"s\u00e4mtliche auf\\nden Gegner wirkenden\u3010Auftrieb\u3011-Effekte wer-\\nden aufgehoben\" im Kampf gegen eine Einheit\\naus, bei der dieser Status aktiv ist, werden diese\\nEffekte bei der Einheit und anderen Zielen verhin-\\ndert und jegliche\u3010Auftrieb\u3011-Effekte, die auf die-\\nsen Gegner wirken, werden aufgehoben (ausge-\\nnommen\u3010Auftrieb\u3011-Effekte, die zur gleichen Zeit\\ngew\u00e4hrt wurden)."
 	},
 	{
 		"key": "MSID_H_\u97ff\u30fb\u8d85\u795e\u901f",
@@ -740,12 +840,24 @@
 		"value": "$aDer Schaden durch den ersten Angriff des Geg-\\nners wird im Kampf um 5 verringert (normaler-\\nweise bezieht sich \"erster Angriff\" auf den ersten\\nSchlag; bei Effekten, die \"Einheit greift 2-mal an\"\\ngew\u00e4hren, sind der erste und zweite Schlag ge-\\nmeint). L\u00f6st die Einheit zudem den \"Einheit greift\\n2-mal an\"-Effekt nicht aus und k\u00f6nnte die Einheit\\ndurch die Verringerung des f\u00fcr die Ausf\u00fchrung\\neines Folgeangriffs n\u00f6tigen Ges.-Wertunter-\\nschieds um 10 einen Folgeangriff ausf\u00fchren\\n(garantierte oder verhinderte Folgeangriffe\\nausgenommen), wird im Kampf\\n\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011ausgel\u00f6st."
 	},
 	{
+		"key": "MSID_H_\u97ff\u30fb\u8d85\u795e\u901f_SKWINFO",
+		"value": "\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1004b_seisen",
+		"value": "L\u00f6st umgehend nach dem Standard-Folgeangriff\\nder Einheit einen zus\u00e4tzl. Folgeangriff aus und\\ndie Einheit f\u00fcgt zus\u00e4tzl. Schaden in H\u00f6he von\\n100 % ihres normalen Angriffsschadens zu.\\n(Kann die Einheit keinen Folgeangriff ausf\u00fchren,\\nwird dieser Effekt ausgel\u00f6st, wenn der Standard-\\nFolgeangr. ausgel\u00f6st werden w\u00fcrde. Dieser Effekt\\nwird als Folgeangr. gewertet, wodurch Effekte\\nwie \"der Schaden wird um X % verringert\" weiter-\\nhin gelten. Effekte, die Folgeangr. verhindern\\noder \"Einh. greift 2-mal an\" gew\u00e4hren, haben\\njedoch keine Wirkung. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)"
+	},
+	{
 		"key": "MSID_H_\u6bd4\u7ffc\u30b7\u30b0\u30eb\u30c92",
 		"value": "$aDie Erholungszeit der Einheit und von Verb\u00fcnde-\\nten im Umkreis von 2 Feldern der Einheit wird\\num 2 beschleunigt und sie erhalten\u3010Galopp\u3011.\\n\\n\u3010Galopp\u3011\\nEinheit kann sich 2 Felder weiter bewegen.\\n(Nur in diesem Zug. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)"
 	},
 	{
 		"key": "MSID_H_\u6bd4\u7ffc\u30b7\u30b0\u30eb\u30c92_NOSKW",
 		"value": "$aDie Erholungszeit der Einheit und von Verb\u00fcnde-\\nten im Umkreis von 2 Feldern der Einheit wird\\num 2 beschleunigt und sie erhalten\u3010Galopp\u3011."
+	},
+	{
+		"key": "MSID_H_\u6bd4\u7ffc\u30b7\u30b0\u30eb\u30c92_SKWINFO",
+		"value": "\u3010Galopp\u3011\\nMSKW_\u8fc5\u8d70_Data_v1004b_seisen"
 	},
 	{
 		"key": "MID_CHAPTER_TITLE_C1006",

@@ -756,12 +756,28 @@
 		"value": "$aEnables the Re-Act feature in Arena or Aether\\nRaids (the same effect as the Feh Pass's\\nRe-Act feature; twice per map; does not\\nstack; does not trigger when deployed as\\nreinforcement).\\n\\nAccelerates Special trigger (cooldown count-1).\\nUnit can move through foes' spaces.\\n\\nUnit can move to a space within 2 spaces of\\nany ally that has entered combat during the\\ncurrent turn.\\n\\nIf a Rally or movement Assist skill is used by\\nunit and if target ally has already entered\\ncombat on the current turn and completed their\\naction, grants another action to that ally. If\\nCanto has already been triggered by target ally,\\nre-enables Canto (once per turn; if another\\neffect that grants action to target ally has been\\nactivated at the same time, this effect is also\\nconsidered to have been triggered).\\n\\nAfter Canto, if unit used an Assist skill on\\nthe current turn, grants another action to unit\\nand re-enables Canto (once per turn; does not\\ntrigger when affected by effects of traps in\\nAether Raids during Canto).\\n\\nAt start of player phase or enemy phase, grants\\nAtk/Spd+6,\u3010Union\u3011, and \"neutralizes foe's\\nbonuses during combat\" to unit and allies within\\n2 spaces of unit for 1 turn.\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\\n+25 damage (including area-of-effect Specials),\\nreduces damage from foe's attacks by 15\\n(excluding area-of-effect Specials), and\\nreduces damage from foe's Specials by an\\nadditional 15 during combat (excluding\\narea-of-effect Specials)."
 	},
 	{
+		"key": "MSID_H_\u7121\u9298\u306e\u69cd_SKWINFO",
+		"value": "\u3010Union\u3011\\nMSKW_\u56e3\u7d50_Data_v1009c_legend"
+	},
+	{
+		"key": "MSKW_\u56e3\u7d50_Data_v1009c_legend",
+		"value": "Grants Atk/Spd/Def/Res+X to unit during\\ncombat (X = number of allies on the map\\nwith Union active, including unit, \u00d7 2; max 8).\\n\\nIf a Rally or movement Assist skill is used by\\nunit or targets unit, grants Union to target ally\\nor targeting ally for 1 turn.\\n\\nIf unit initiates combat, grants Union to allies\\nwithin 3 spaces of unit after combat for 1 turn.\\n\\nIf ally within 3 spaces of unit initiates combat,\\ngrants Union to that ally after their combat for\\n1 turn."
+	},
+	{
 		"key": "MSID_H_\u4e5d\u5929\u795e\u6483",
 		"value": "$aIf unit's Special is ready, before combat this\\nunit initiates, foes in an area near target take\\ndamage equal to 1.5 \u00d7 (unit's Atk minus foe's\\nDef or Res).\\n\\nReduces damage from foe's attacks by 40%\\nduring combat (excluding area-of-effect\\nSpecials).\\n\\nIf unit's Special triggered before this combat or\\nis ready at start of combat, unit's Potent Follow\\ndeals damage = 80% of unit's Spd during\\ncombat.\\n\\nAfter Canto, if unit used Special skill on\\nthe current turn, grants another action to unit\\nand re-enables Canto (once per turn; does not\\ntrigger when affected by effects of traps\\nin Aether Raids during Canto).\\n\\nIf unit's Special is ready, unit can use the\\nfollowing\u3010Style\u3011:\\n\u2015\u2015\u2015 Nine-Sky Strike Scorching Sun Style \u2015\u2015\\nUnit can attack foes 3 spaces away (unit cannot\\nattack adjacent foes).\\n\\nReduces damage from foe's first attack to a\\nmaximum of 1 during combat (\"first attack\"\\nnormally means only the first strike; for effects\\nthat grant \"unit attacks twice,\" it means the first\\nand second strikes).\\n\\nCannot move through spaces within 3 spaces\\nof foe that has triggered the Bulwark effect\\n(does not apply if unit has a Pass skill). Unit\\nsuffers a counterattack if any of the following\\nconditions are met: foe is armored with\\nRange = 1 or foe can counterattack regardless\\nof unit's range.\\n\\nAfter-combat movement effects do not occur.\\nSkill effect's Range is treated as 1. This Style\\ncan be used only once per turn.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n\\n\u3010Style\u3011\\nChange Style using the Style button at the\\nbottom of the screen.\\n\\nA unit's Style is only active when that unit\\nis taking an action. Style use is disabled when\\nunit is deployed using Pair Up or when unit is\\nequipped with multiple skills that have a Style."
 	},
 	{
 		"key": "MSID_H_\u4e5d\u5929\u795e\u6483_NOSKW",
 		"value": "$aIf unit's Special is ready, before combat this\\nunit initiates, foes in an area near target take\\ndamage equal to 1.5 \u00d7 (unit's Atk minus foe's\\nDef or Res).\\n\\nReduces damage from foe's attacks by 40%\\nduring combat (excluding area-of-effect\\nSpecials).\\n\\nIf unit's Special triggered before this combat or\\nis ready at start of combat, unit's Potent Follow\\ndeals damage = 80% of unit's Spd during\\ncombat.\\n\\nAfter Canto, if unit used Special skill on\\nthe current turn, grants another action to unit\\nand re-enables Canto (once per turn; does not\\ntrigger when affected by effects of traps\\nin Aether Raids during Canto).\\n\\nIf unit's Special is ready, unit can use the\\nfollowing\u3010Style\u3011:\\n\u2015\u2015\u2015 Nine-Sky Strike Scorching Sun Style \u2015\u2015\\nUnit can attack foes 3 spaces away (unit cannot\\nattack adjacent foes).\\n\\nReduces damage from foe's first attack to a\\nmaximum of 1 during combat (\"first attack\"\\nnormally means only the first strike; for effects\\nthat grant \"unit attacks twice,\" it means the first\\nand second strikes).\\n\\nCannot move through spaces within 3 spaces\\nof foe that has triggered the Bulwark effect\\n(does not apply if unit has a Pass skill). Unit\\nsuffers a counterattack if any of the following\\nconditions are met: foe is armored with\\nRange = 1 or foe can counterattack regardless\\nof unit's range.\\n\\nAfter-combat movement effects do not occur.\\nSkill effect's Range is treated as 1. This Style\\ncan be used only once per turn.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
+	},
+	{
+		"key": "MSID_H_\u4e5d\u5929\u795e\u6483_SKWINFO",
+		"value": "\u3010Style\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1009c_legend"
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1009c_legend",
+		"value": "Change Style using the Style button at the\\nbottom of the screen.\\n\\nA unit's Style is only active when that unit\\nis taking an action. Style use is disabled when\\nunit is deployed using Pair Up or when unit is\\nequipped with multiple skills that have a Style."
 	},
 	{
 		"key": "MSID_H_\u5168\u5c01\u3058\u30fb\u67f5\u7834",
@@ -776,12 +792,44 @@
 		"value": "$aInflicts Spd/Def-4 on foe, unit deals damage =\\n20% of unit's Spd (including area-of-effect\\nSpecials; excluding R\u00f8kkr area-of-effect\\nSpecials), and reduces damage from foe's\\nattacks by 20% of unit's Spd during combat\\n(excluding area-of-effect Specials). If unit does\\nnot trigger the \"attacks twice\" effect and if\\ndecreasing the Spd difference necessary to\\nmake a follow-up attack by 10 would allow\\nunit to trigger a follow-up attack (excluding\\nguaranteed or prevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011during combat.\\n\\nAfter unit acts (if Canto triggers, after Canto),\\ngrants Special cooldown count-2 to unit."
 	},
 	{
+		"key": "MSID_H_\u8d85\u795e\u901f\u30fb\u5965\u7fa9\u306e\u65cb\u98a8_SKWINFO",
+		"value": "\u3010Potent Follow 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1009c_legend"
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1009c_legend",
+		"value": "Triggers an additional follow-up attack\\nimmediately after unit's standard follow-up\\nattack and deals damage = 100% of\\nunit's normal attack damage (if unit cannot\\nmake a follow-up attack, this effect triggers\\nwhen the standard follow-up attack would\\noccur; this effect is treated like a follow-up\\nattack, so effects like \"reduce damage by\\nX%\" still apply, but this effect is not affected\\nby effects that prevent follow-ups or\\n\"attacks twice\" effects; only highest\\nvalue applied; does not stack)."
+	},
+	{
 		"key": "MSID_H_\u5171\u306b\u672a\u6765\u3092\u91cd\u306d\u3066",
 		"value": "$aEnables\u3010Canto (Dist.; Max \uff13, Min \uff11)\u3011.\\n\\nDisables foe's effects that \"calculate damage\\nusing the lower of foe's Def or Res\" (including\\narea-of-effect Specials).\\n\\nAt start of player phase or enemy phase, if any\\nfoes within 3 rows or 3 columns centered\\non unit have Res < unit's Res+5, inflicts\\n\u3010Exposure\u3011and\u3010Discord\u3011on those foes\\nthrough their next actions.\\n\\nAfter foes' start-of-turn skills trigger, for the\\nclosest foes in cardinal directions of unit, if\\nunit's Res \u2265 foe's Res+X (X = distance from\\nunit to foe \u00d7 3, -5) and\u3010Time's Grip\u3011is not\\nactive on foe, or if it is turns 1 through 3 and\\nunit is defending in Aether Raids during Anima\\nseason, foe's action ends immediately and\\ninflicts\u3010Time's Grip\u3011and\u3010Gravity\u3011on foe.\\n\\nGrants Atk/Spd/Def/Res+5 to unit, unit deals\\ndamage = 20% of unit's Res (including\\narea-of-effect Specials), and reduces damage\\nfrom foe's attacks by 7 during combat\\n(excluding area-of-effect Specials).\\n\\n\u3010Canto (Dist.; Max \uff13, Min \uff11)\u3011\\nAfter an attack, Assist skill, or structure\\ndestruction, unit can move spaces = number\\nof spaces from start position to end position\\nunit moved prior to taking action (max \uff13;\\nmin \uff11; if unit used a movement skill\\nthat warped them, unit can move \uff11 space(s).)\\n\\n\u3010Exposure\u3011\\nFoe's attacks deal +10 damage.\\n\\n\u3010Discord\u3011\\nInflicts Atk/Spd/Def/Res-X on unit during\\ncombat (X = 2 + number of allies within\\n2 spaces of unit; max 5).\\n\\n\u3010Time's Grip\u3011\\nInflicts Atk/Spd/Def/Res-4 during combat.\\nNeutralizes unit's skills during allies' combat\\nthrough unit's next action.\\n\\n\u3010Gravity\u3011\\nRestricts target's movement to 1 space through\\nits next action."
 	},
 	{
 		"key": "MSID_H_\u5171\u306b\u672a\u6765\u3092\u91cd\u306d\u3066_NOSKW",
 		"value": "$aEnables\u3010Canto (Dist.; Max \uff13, Min \uff11)\u3011.\\n\\nDisables foe's effects that \"calculate damage\\nusing the lower of foe's Def or Res\" (including\\narea-of-effect Specials).\\n\\nAt start of player phase or enemy phase, if any\\nfoes within 3 rows or 3 columns centered\\non unit have Res < unit's Res+5, inflicts\\n\u3010Exposure\u3011and\u3010Discord\u3011on those foes\\nthrough their next actions.\\n\\nAfter foes' start-of-turn skills trigger, for the\\nclosest foes in cardinal directions of unit, if\\nunit's Res \u2265 foe's Res+X (X = distance from\\nunit to foe \u00d7 3, -5) and\u3010Time's Grip\u3011is not\\nactive on foe, or if it is turns 1 through 3 and\\nunit is defending in Aether Raids during Anima\\nseason, foe's action ends immediately and\\ninflicts\u3010Time's Grip\u3011and\u3010Gravity\u3011on foe.\\n\\nGrants Atk/Spd/Def/Res+5 to unit, unit deals\\ndamage = 20% of unit's Res (including\\narea-of-effect Specials), and reduces damage\\nfrom foe's attacks by 7 during combat\\n(excluding area-of-effect Specials)."
+	},
+	{
+		"key": "MSID_H_\u5171\u306b\u672a\u6765\u3092\u91cd\u306d\u3066_SKWINFO",
+		"value": "\u3010Canto (Dist.; Max \uff13, Min \uff11)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1009c_legend\\n\u3010Exposure\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1009c_legend\\n\u3010Discord\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1009c_legend\\n\u3010Time's Grip\u3011\\nMSKW_\u6642\u306e\u9665\u7a7d_Data_v1009c_legend\\n\u3010Gravity\u3011\\nMSKW_\u30b0\u30e9\u30d3\u30c6\u30a3_Data_v1009c_legend"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1009c_legend",
+		"value": "After an attack, Assist skill, or structure\\ndestruction, unit can move spaces = number\\nof spaces from start position to end position\\nunit moved prior to taking action (max \uff13;\\nmin \uff11; if unit used a movement skill\\nthat warped them, unit can move \uff11 space(s).)"
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1009c_legend",
+		"value": "Foe's attacks deal +10 damage."
+	},
+	{
+		"key": "MSKW_\u4e0d\u548c_\u77ed_Data_v1009c_legend",
+		"value": "Inflicts Atk/Spd/Def/Res-X on unit during\\ncombat (X = 2 + number of allies within\\n2 spaces of unit; max 5)."
+	},
+	{
+		"key": "MSKW_\u6642\u306e\u9665\u7a7d_Data_v1009c_legend",
+		"value": "Inflicts Atk/Spd/Def/Res-4 during combat.\\nNeutralizes unit's skills during allies' combat\\nthrough unit's next action."
+	},
+	{
+		"key": "MSKW_\u30b0\u30e9\u30d3\u30c6\u30a3_Data_v1009c_legend",
+		"value": "Restricts target's movement to 1 space through\\nits next action."
 	},
 	{
 		"key": "MID_STAGE_HONOR_L0105",

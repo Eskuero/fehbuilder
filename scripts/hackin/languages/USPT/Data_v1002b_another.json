@@ -472,6 +472,14 @@
 		"value": "$aAcelera a execu\u00e7\u00e3o de habilidades especiais\\n(contagem regressiva -1).\\n\\nPara a unidade e aliados em um raio de 3\\nlinhas ou 3 colunas centradas na unidade,\\nconcede Atq./Vel./Def./Res. +X (para a unidade,\\nX = 15; para aliados, X = 5), neutraliza efeitos\\nque concedem \"-X \u00e0 contagem regressiva\\nda habilidade especial\" ao inimigo ou infligem\\n\"+X \u00e0 contagem regressiva da habilidade\\nespecial\" \u00e0 unidade ou aliado e concede -1\\n\u00e0 contagem regressiva da habilidade especial\\nda unidade ou aliado por cada ataque durante\\no combate (s\u00f3 o valor mais alto se aplica;\\nn\u00e3o cumulativo).\\n\\nA unidade inflige +25 pontos de dano (exclui\\nhabilidades especiais com \u00e1rea de efeito),\\nreduz o dano de ataques do inimigo em\\n15 pontos (exclui habilidades especiais\\ncom \u00e1rea de efeito), reduz o dano em\\nmais 15 quando o ataque do inimigo ativa\\na habilidade especial dele (exclui habilidades\\nespeciais com \u00e1rea de efeito) durante\\no combate e restaura 7 PV \u00e0 unidade\\nap\u00f3s o combate.\\n\\nA unidade pode usar o seguinte\u3010Estilo\u3011:\\n\u2015\u2015\u2015\u2015 Estilo Feredrag\u00e3o \u2015\u2015\u2015\u2015\\nA unidade pode atacar inimigos a 3 espa\u00e7os\\nde dist\u00e2ncia (a unidade n\u00e3o pode atacar\\ninimigos adjacentes).\\n\\nA unidade inflige +10 pontos de dano durante\\no combate (exclui habilidades especiais\\ncom \u00e1rea de efeito).\\n\\nN\u00e3o pode se mover por espa\u00e7os em um raio\\nde 3 espa\u00e7os do inimigo que ativou o efeito\\nMuralha (n\u00e3o se aplica se a unidade tem\\nhabilidades de Passagem). A unidade sofre\\num contra-ataque se qualquer condi\u00e7\u00e3o\\nseguinte for cumprida: o inimigo est\u00e1 de\\narmadura com alcance = 1, o inimigo pode\\ncontra-atacar independentemente do alcance\\nda unidade.\\n\\nEfeitos de movimento p\u00f3s-combate n\u00e3o\\nacontecem. O alcance do efeito da habilidade\\n\u00e9 considerado 1. Uma vez utilizado, este Estilo\\nn\u00e3o pode ser usado por duas rodadas.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
 	},
 	{
+		"key": "MSID_H_\u53cc\u611b\u738b\u5bb6\u306e\u5263_SKWINFO",
+		"value": "\u3010Estilo\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1002b_another"
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1002b_another",
+		"value": "Mude de estilo ao tocar no bot\u00e3o\\ncorrespondente na parte inferior da tela.\\n\\nO estilo de uma unidade est\u00e1 ativo apenas\\nquando essa unidade est\u00e1 executando uma\\na\u00e7\u00e3o. O uso do estilo \u00e9 desativado quando\\na unidade \u00e9 enviada \u00e0 batalha em parceria\\nou quando a unidade \u00e9 equipada com\\nm\u00faltiplas habilidades que t\u00eam um estilo."
+	},
+	{
 		"key": "MSID_H_\u53cc\u52c7\u30de\u30eb\u30c6",
 		"value": "Acelera a execu\u00e7\u00e3o de habilidades especiais\\n(contagem regressiva -1).\\n\\nReduz em 80% o dano de habilidades especiais\\ncom \u00e1rea de efeito (exceto as executadas por\\nR\u00f8kkr).\\n\\nPara inimigos em um raio de 3 linhas\\nou 3 colunas centradas na unidade,\\ninflige Atq./Vel./Def./Res. -5 ao inimigo,\\ninflige +1 \u00e0 contagem regressiva da habilidade\\nespecial do inimigo por cada ataque (s\u00f3 o valor\\nmais alto se aplica; n\u00e3o cumulativo), neutraliza\\nefeitos que concedem \"-X \u00e0 contagem\\nregressiva da habilidade especial\" ao inimigo\\ne reduz em 50% a percentagem de habilidades\\nn\u00e3o especiais do inimigo que \"reduzem uma\\npercentagem do dano\" durante o combate\\n(exclui habilidades especiais com \u00e1rea\\nde efeito).\\n\\nConcede Atq./Vel./Def./Res. +10 \u00e0 unidade,\\na unidade inflige +25 pontos de dano (exclui\\nhabilidades especiais com \u00e1rea de efeito),\\nreduz o dano de ataques do inimigo em 15\\npontos (incluindo habilidades especiais com\\n\u00e1rea de efeito; exceto as executadas por R\u00f8kkr),\\nreduz o dano em mais 15 quando o ataque\\ndo inimigo ativa a habilidade especial dele\\n(incluindo habilidades especiais com \u00e1rea\\nde efeito; exceto as executadas por R\u00f8kkr) e\\nconcede -2 \u00e0 contagem regressiva da habilidade\\nespecial da unidade antes do primeiro ataque\\nduplo da unidade durante o combate."
 	},
@@ -484,6 +492,26 @@
 		"value": "$aPermite o uso de\\n\u3010Mobilidade (Dist. +1; M\u00e1ximo: \uff14)\u3011.\\nAcelera a execu\u00e7\u00e3o de habilidades especiais\\n(contagem regressiva -1). A unidade pode\\ncontra-atacar, independentemente do alcance\\ndo inimigo.\\n\\nNo in\u00edcio da fase do jogador ou da fase do\\ninimigo, concede\u3010Suscet\u00edvel\u3011,\u3010Esquivar\u3011\\ne\u3010Ataque duplo nulo\u3011\u00e0 unidade\\ne aos aliados em um raio de 2 espa\u00e7os\\nda unidade por uma rodada.\\n\\nConcede Atq./Vel./Def./Res. +15 \u00e0 unidade,\\na unidade inflige +25 pontos de dano (exclui\\nhabilidades especiais com \u00e1rea de efeito),\\nreduz o dano de ataques do inimigo em 15\\npontos (exclui habilidades especiais com \u00e1rea\\nde efeito) e reduz o dano em mais 15 quando\\no ataque do inimigo ativa a habilidade especial\\ndele (exclui habilidades especiais com \u00e1rea\\nde efeito) durante o combate.\\n\\nA unidade pode usar o seguinte\u3010Estilo\u3011:\\n\u2015\u2015\u2015\u2015\u2015 Estilo Lan\u00e7a escolhida \u2015\u2015\u2015\u2015\u2015\\nA unidade pode atacar inimigos a 2 espa\u00e7os\\nde dist\u00e2ncia (a unidade n\u00e3o pode atacar\\ninimigos adjacentes).\\n\\nReduz em 10 a diferen\u00e7a necess\u00e1ria de Vel.\\npara a unidade fazer um ataque duplo durante\\no combate.\\n\\nN\u00e3o pode se mover por espa\u00e7os em um raio\\nde 2 espa\u00e7os do inimigo que ativou o efeito\\nMuralha (n\u00e3o se aplica se a unidade tem\\nhabilidades de Passagem). A unidade sofre\\num contra-ataque se qualquer condi\u00e7\u00e3o\\nseguinte for cumprida: o inimigo est\u00e1 de\\narmadura com alcance = 1, o inimigo pode\\ncontra-atacar independentemente do alcance\\nda unidade, ou o alcance do inimigo \u00e9 igual\\n\u00e0 dist\u00e2ncia entre a unidade e o inimigo.\\n\\nEfeitos de movimento p\u00f3s-combate n\u00e3o\\nacontecem. O alcance do efeito da habilidade\\n\u00e9 considerado 1. Este estilo pode ser usado\\numa vez por rodada.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
 	},
 	{
+		"key": "MSID_H_\u6c37\u306e\u6551\u4e16\u306e\u69cd_SKWINFO",
+		"value": "\u3010Mobilidade (Dist. +1; M\u00e1ximo: \uff14)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\u88dc\u8db3\u77ed_\uff14_Data_v1002b_another\\n\u3010Suscet\u00edvel\u3011\\nMSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1002b_another\\n\u3010Esquivar\u3011\\nMSKW_\u56de\u907f_\u77ed_Data_v1002b_another\\n\u3010Ataque duplo nulo\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u8ffd\u6483\u52b9\u679c_\u77ed_Data_v1002b_another\\n\u3010Estilo\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1002b_another"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\u88dc\u8db3\u77ed_\uff14_Data_v1002b_another",
+		"value": "Ap\u00f3s um ataque, uma habilidade de apoio ou\\na destrui\u00e7\u00e3o de uma estrutura, a unidade pode\\nse mover por um n\u00famero de espa\u00e7os igual ao\\nn\u00famero de espa\u00e7os entre a posi\u00e7\u00e3o inicial e a\\nposi\u00e7\u00e3o final da unidade antes da a\u00e7\u00e3o em\\nquest\u00e3o + 1 (m\u00e1x.: \uff14)."
+	},
+	{
+		"key": "MSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1002b_another",
+		"value": "Concede b\u00f4nus ao Atq./Vel./Def./Res. (uni) =\\nn\u00famero de tipos de efeitos de b\u00f4nus, excluindo\\nb\u00f4nus de atributos e efeitos de penalidade,\\nexcluindo penalidades de atributos, ativos na\\nequipe de jogadores e de inimigos durante o\\ncombate (m\u00e1x.: 7)."
+	},
+	{
+		"key": "MSKW_\u56de\u907f_\u77ed_Data_v1002b_another",
+		"value": "Se Vel. (unidade) > Vel. (inimigo), reduz em\\nX% o dano de habilidades especiais com \u00e1rea\\nde efeito (exceto as executadas por R\u00f8kkr) e\\nde ataques durante o combate. (X = diferen\u00e7a\\nentre os atributos \u00d74; m\u00e1ximo: 40%)."
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u8ffd\u6483\u52b9\u679c_\u77ed_Data_v1002b_another",
+		"value": "Se Vel. (unidade) > Vel. (inimigo), neutraliza\\nefeitos que garantem ataques duplos\\ndo inimigo e que impedem ataques duplos\\nda unidade durante o combate."
+	},
+	{
 		"key": "MSID_H_\u771f\u6c37\u306e\u8056\u93e1",
 		"value": "$aAumenta o dano em 60% da Vel. (uni.) quando\\na habilidade especial \u00e9 ativada.\\n\\nReduz o dano de ataques do inimigo em 40%\\n(exclui habilidades especiais com \u00e1rea de\\nefeito) e o pr\u00f3ximo ataque da unidade inflige\\ndano = dano total reduzido do primeiro ataque\\ndo inimigo durante o combate (de qualquer\\norigem, inclusive outras habilidades; reinicia\\nao fim do combate).\\n\\nNo in\u00edcio da fase do inimigo (exceto em Pe\u00f5es\\nda Loki), se n\u00e3o h\u00e1 qualquer\u3010Veia divina (E)\u3011\\naplicada pela unidade ou pelos aliados, aplica\\n\u3010Veia divina (E)\u3011em espa\u00e7os a 2 espa\u00e7os\\nde dist\u00e2ncia da unidade por uma rodada (exclui\\nespa\u00e7os ocupados por um inimigo, terreno\\ndestrut\u00edvel diferente de Veia divina e espa\u00e7os\\nde teletransporte em Dom\u00ednios rivais) e\\n\u3010Veia divina (J)\u3011ao espa\u00e7o da unidade\\ne a espa\u00e7os em um raio de 3 espa\u00e7os da\\nunidade por uma rodada (exclui espa\u00e7os onde\\n\u3010Veia divina (E)\u3011est\u00e1 aplicada).\\n\\n\u3010Veia divina (E)\u3011\\nAplica os seguintes estados em um espa\u00e7o:\\nOs inimigos tratam o espa\u00e7o como terreno\\nintransit\u00e1vel enquanto o estado est\u00e1 ativo,\\nmas o estado pode ser destru\u00eddo (com 1 PV).\\nQuando destru\u00eddo, transforma-se em\\n\u3010Veia divina (J)\u3011. Os aliados podem\\nse mover para o espa\u00e7o e ocup\u00e1-lo. Se\\nqualquer aliado ocupar um espa\u00e7o com\\nVeia divina (E), os ataques direcionados\\na esse espa\u00e7o ir\u00e3o atingir o aliado em vez\\nde destruir a Veia divina (E).\\n\\n\u3010Veia divina (J)\u3011\\nAplica os seguintes efeitos em um espa\u00e7o\\npara inimigos: inimigos n\u00e3o podem se deslocar\\ndeste espa\u00e7o ou para este espa\u00e7o (n\u00e3o afeta\\nunidades com habilidades de passagem,\\nnem o deslocamento de estruturas, como\\nacampamentos e fortes em Dom\u00ednios rivais).\\nInflige\u3010Mobilidade controlada\u3011a inimigos que\\nativarem Mobilidade neste espa\u00e7o nas\\npr\u00f3ximas a\u00e7\u00f5es deles. Inflige Atq./Vel. -5 e\\n+1 \u00e0 contagem regressiva da habilidade\\nespecial do inimigo por cada ataque durante\\no combate (s\u00f3 o valor mais alto se aplica; n\u00e3o\\ncumulativo), e tamb\u00e9m, se o ataque do inimigo\\npode ativar a habilidade especial dele, inflige\\n+1 \u00e0 contagem regressiva da habilidade\\nespecial do inimigo antes do primeiro ataque\\ndo inimigo durante o combate (n\u00e3o pode\\nsuperar o valor m\u00e1ximo da contagem\\nregressiva da habilidade especial\\ndo inimigo).\\n\\n\u3010Mobilidade controlada\u3011\\nSe o alcance da unidade = 1, a unidade\\npode se mover 1 espa\u00e7o quando Mobilidade\\nfor ativada. Se o alcance da unidade = 2,\\na a\u00e7\u00e3o da unidade \u00e9 finalizada quando\\nMobilidade for ativada."
 	},
@@ -492,12 +520,44 @@
 		"value": "$aAumenta o dano em 60% da Vel. (uni.) quando\\na habilidade especial \u00e9 ativada.\\n\\nReduz o dano de ataques do inimigo em 40%\\n(exclui habilidades especiais com \u00e1rea de\\nefeito) e o pr\u00f3ximo ataque da unidade inflige\\ndano = dano total reduzido do primeiro ataque\\ndo inimigo durante o combate (de qualquer\\norigem, inclusive outras habilidades; reinicia\\nao fim do combate).\\n\\nNo in\u00edcio da fase do inimigo (exceto em Pe\u00f5es\\nda Loki), se n\u00e3o h\u00e1 qualquer\u3010Veia divina (E)\u3011\\naplicada pela unidade ou pelos aliados, aplica\\n\u3010Veia divina (E)\u3011em espa\u00e7os a 2 espa\u00e7os\\nde dist\u00e2ncia da unidade por uma rodada (exclui\\nespa\u00e7os ocupados por um inimigo, terreno\\ndestrut\u00edvel diferente de Veia divina e espa\u00e7os\\nde teletransporte em Dom\u00ednios rivais) e\\n\u3010Veia divina (J)\u3011ao espa\u00e7o da unidade\\ne a espa\u00e7os em um raio de 3 espa\u00e7os da\\nunidade por uma rodada (exclui espa\u00e7os onde\\n\u3010Veia divina (E)\u3011est\u00e1 aplicada)."
 	},
 	{
+		"key": "MSID_H_\u771f\u6c37\u306e\u8056\u93e1_SKWINFO",
+		"value": "\u3010Veia divina (E)\u3011\\nMSKW_\u5929\u8108\u30fb\u6df1\u7dd1\u6c37_\u88dc\u8db3\u77ed_Data_v1002b_another\\n\u3010Veia divina (J)\u3011\\nMSKW_\u5929\u8108\u30fb\u6df1\u7dd1_\u88dc\u8db3\u77ed_Data_v1002b_another"
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u6df1\u7dd1\u6c37_\u88dc\u8db3\u77ed_Data_v1002b_another_SKWINFO",
+		"value": "\u3010Veia divina (J)\u3011\\nMSKW_\u5929\u8108\u30fb\u6df1\u7dd1_\u88dc\u8db3\u77ed_Data_v1002b_another"
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u6df1\u7dd1_\u88dc\u8db3\u77ed_Data_v1002b_another_SKWINFO",
+		"value": "\u3010Mobilidade controlada\u3011\\nMSKW_\u518d\u79fb\u52d5\u5236\u9650_\u77ed_Data_v1002b_another"
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u6df1\u7dd1\u6c37_\u88dc\u8db3\u77ed_Data_v1002b_another",
+		"value": "Aplica os seguintes estados em um espa\u00e7o:\\nOs inimigos tratam o espa\u00e7o como terreno\\nintransit\u00e1vel enquanto o estado est\u00e1 ativo,\\nmas o estado pode ser destru\u00eddo (com 1 PV).\\nQuando destru\u00eddo, transforma-se em\\n\u3010Veia divina (J)\u3011. Os aliados podem\\nse mover para o espa\u00e7o e ocup\u00e1-lo. Se\\nqualquer aliado ocupar um espa\u00e7o com\\nVeia divina (E), os ataques direcionados\\na esse espa\u00e7o ir\u00e3o atingir o aliado em vez\\nde destruir a Veia divina (E)."
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u6df1\u7dd1_\u88dc\u8db3\u77ed_Data_v1002b_another",
+		"value": "Aplica os seguintes efeitos em um espa\u00e7o\\npara inimigos: inimigos n\u00e3o podem se deslocar\\ndeste espa\u00e7o ou para este espa\u00e7o (n\u00e3o afeta\\nunidades com habilidades de passagem,\\nnem o deslocamento de estruturas, como\\nacampamentos e fortes em Dom\u00ednios rivais).\\nInflige\u3010Mobilidade controlada\u3011a inimigos que\\nativarem Mobilidade neste espa\u00e7o nas\\npr\u00f3ximas a\u00e7\u00f5es deles. Inflige Atq./Vel. -5 e\\n+1 \u00e0 contagem regressiva da habilidade\\nespecial do inimigo por cada ataque durante\\no combate (s\u00f3 o valor mais alto se aplica; n\u00e3o\\ncumulativo), e tamb\u00e9m, se o ataque do inimigo\\npode ativar a habilidade especial dele, inflige\\n+1 \u00e0 contagem regressiva da habilidade\\nespecial do inimigo antes do primeiro ataque\\ndo inimigo durante o combate (n\u00e3o pode\\nsuperar o valor m\u00e1ximo da contagem\\nregressiva da habilidade especial\\ndo inimigo)."
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\u5236\u9650_\u77ed_Data_v1002b_another",
+		"value": "Se o alcance da unidade = 1, a unidade\\npode se mover 1 espa\u00e7o quando Mobilidade\\nfor ativada. Se o alcance da unidade = 2,\\na a\u00e7\u00e3o da unidade \u00e9 finalizada quando\\nMobilidade for ativada."
+	},
+	{
 		"key": "MSID_H_\u91cd\u88c5\u306e\u53cc\u708e",
 		"value": "$aQuando a habilidade especial \u00e9 ativada,\\naumenta o dano com base na Def. (uni.).\\n\\nReduz o dano de ataques do inimigo em 40%\\ndurante o combate (duas vezes por combate;\\nexclui habilidades especiais com \u00e1rea de efeito).\\n\\nNo in\u00edcio da rodada, concede Atq./Def.\\n\u3010Grande talento\u3011+2 \u00e0 unidade. Ap\u00f3s o combate,\\nse a habilidade especial da unidade tiver sido\\nativada, concede Atq./Def.\u3010Grande talento\u3011+4\\n\u00e0 unidade.\\n\\n(Esta habilidade concede um m\u00e1ximo\\nde\u3010Grande talento\u3011+10).\\n\\n\u3010Grande talento\u3011\\nAdiciona o valor de Grande Talento (+X) aos\\natributos especificados (at\u00e9 o final da batalha;\\no valor m\u00e1ximo de X \u00e9 determinado pelo\\natributo com um limite de 99, sendo cada\\natributo calculado separadamente sem poder\\nultrapassar o valor m\u00e1ximo de cada habilidade;\\nmelhorias aos atributos n\u00e3o s\u00e3o consideradas\\nefeitos de b\u00f4nus)."
 	},
 	{
 		"key": "MSID_H_\u91cd\u88c5\u306e\u53cc\u708e_NOSKW",
 		"value": "$aQuando a habilidade especial \u00e9 ativada,\\naumenta o dano com base na Def. (uni.).\\n\\nReduz o dano de ataques do inimigo em 40%\\ndurante o combate (duas vezes por combate;\\nexclui habilidades especiais com \u00e1rea de efeito).\\n\\nNo in\u00edcio da rodada, concede Atq./Def.\\n\u3010Grande talento\u3011+2 \u00e0 unidade. Ap\u00f3s o combate,\\nse a habilidade especial da unidade tiver sido\\nativada, concede Atq./Def.\u3010Grande talento\u3011+4\\n\u00e0 unidade.\\n\\n(Esta habilidade concede um m\u00e1ximo\\nde\u3010Grande talento\u3011+10)."
+	},
+	{
+		"key": "MSID_H_\u91cd\u88c5\u306e\u53cc\u708e_SKWINFO",
+		"value": "\u3010Grande talento\u3011\\nMSKW_\u5927\u5668_Data_v1002b_another"
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1002b_another",
+		"value": "Adiciona o valor de Grande Talento (+X) aos\\natributos especificados (at\u00e9 o final da batalha;\\no valor m\u00e1ximo de X \u00e9 determinado pelo\\natributo com um limite de 99, sendo cada\\natributo calculado separadamente sem poder\\nultrapassar o valor m\u00e1ximo de cada habilidade;\\nmelhorias aos atributos n\u00e3o s\u00e3o consideradas\\nefeitos de b\u00f4nus)."
 	},
 	{
 		"key": "MSID_H_\u771f\u30aa\u30b9\u30c6\u30a3\u30a2\u306e\u53cd\u6483",
@@ -512,6 +572,14 @@
 		"value": "$aPermite o uso de\\n\u3010Mobilidade (Dist. +1; M\u00e1ximo: \uff14)\u3011.\\n\\nNo in\u00edcio do combate, se PV (uni.) \u2265 25% ou\\nse a unidade est\u00e1 em um raio de 3 espa\u00e7os\\nde um aliado, concede Atq./Vel. +9 \u00e0 unidade\\ne inflige +7 pontos de dano durante o combate\\n(exclui habilidades especiais com \u00e1rea\\nde efeito), e tamb\u00e9m, se Vel. (uni.) > Vel. (ini.),\\nneutraliza efeitos que garantem ataques duplos\\ndo inimigo e efeitos que impedem ataques\\nduplos da unidade durante o combate.\\n\\nNo in\u00edcio do combate, se PV (uni.) \u2265 25% e\\na unidade est\u00e1 em um raio de 3 espa\u00e7os\\nde um aliado, concede mais Atq./Vel. +3\\n\u00e0 unidade durante o combate."
 	},
 	{
+		"key": "MSID_H_\u653b\u901f\u7121\u6b20\u30fb\u9b3c\u6ca1_SKWINFO",
+		"value": "\u3010Mobilidade (Dist. +1; M\u00e1ximo: \uff14)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\uff14_Data_v1002b_another"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\uff14_Data_v1002b_another",
+		"value": "Ap\u00f3s um ataque, uma habilidade de apoio ou\\na destrui\u00e7\u00e3o de uma estrutura, a unidade pode\\nse mover por um n\u00famero de espa\u00e7os igual ao\\nn\u00famero de espa\u00e7os entre a posi\u00e7\u00e3o inicial e a\\nposi\u00e7\u00e3o final da unidade antes da a\u00e7\u00e3o em\\nquest\u00e3o +1 (m\u00e1x.: \uff14).\\n\\n(A unidade se move de acordo com o tipo de\\nmovimento. Uma vez por rodada. N\u00e3o pode\\natacar ou dar apoio. S\u00f3 o valor mais alto se\\naplica. N\u00e3o cumulativo. Se, ap\u00f3s se mover, uma\\nhabilidade que concede outra a\u00e7\u00e3o, como\\nIntemp\u00e9rie, for ativada, Mobilidade ser\u00e1 ativada\\nap\u00f3s a a\u00e7\u00e3o concedida. O movimento base n\u00e3o\\nafeta o movimento concedido. N\u00e3o pode se\\ndeslocar usando habilidades como Asas\\npiedosas por mais espa\u00e7os do que a unidade\\npoderia percorrer normalmente com Mobilidade.)"
+	},
+	{
 		"key": "MSID_H_\u771f\u7345\u5b50\u9023\u65ac",
 		"value": "$aA unidade ataca duas vezes mesmo se\\no inimigo inicia o combate.\\n\\nNo in\u00edcio da rodada e ap\u00f3s a unidade agir (se\\nMobilidade for ativada, ap\u00f3s us\u00e1-la), inflige\\nVel./Def. -7,\u3010Exposi\u00e7\u00e3o\u3011e\u3010Sabotagem\u3011\\naos inimigos mais pr\u00f3ximos e a qualquer inimigo\\nem um raio de 2 espa\u00e7os desses inimigos nas\\npr\u00f3ximas a\u00e7\u00f5es deles.\\n\\nInflige Atq./Vel./Def. -5 ao inimigo, a unidade\\ninflige dano = 20% da Vel. (uni.) (exclui\\nhabilidades especiais com \u00e1rea de efeito)\\ne reduz em 20% da Vel. (uni.) o dano de\\nataques do inimigo (exclui habilidades\\nespeciais com \u00e1rea de efeito) durante\\no combate. Se PV (uni.) > 1 e o inimigo\\nreduziria os PV (uni.) a 0 durante o combate,\\na unidade sobrevive com 1 PV a um ataque\\nmortal (uma vez por combate; n\u00e3o cumulativo\\ncom efeitos n\u00e3o especiais que permitem\\n\u00e0 unidade sobreviver com 1 PV a um ataque\\nmortal do inimigo).\\n\\n\u3010Exposi\u00e7\u00e3o\u3011\\nAtaques do inimigo infligem 10 pontos de dano.\\n\\n\u3010Sabotagem\u3011\\nInflige uma penalidade de Atq./Vel./Def./Res.\\nna unidade durante o combate = o valor mais\\nalto de cada penalidade de atributo entre a\\nunidade e os aliados em um raio de 2 espa\u00e7os\\nda unidade. Calcula cada penalidade\\nde atributo separadamente."
 	},
@@ -520,12 +588,32 @@
 		"value": "$aA unidade ataca duas vezes mesmo se\\no inimigo inicia o combate.\\n\\nNo in\u00edcio da rodada e ap\u00f3s a unidade agir (se\\nMobilidade for ativada, ap\u00f3s us\u00e1-la), inflige\\nVel./Def. -7,\u3010Exposi\u00e7\u00e3o\u3011e\u3010Sabotagem\u3011\\naos inimigos mais pr\u00f3ximos e a qualquer inimigo\\nem um raio de 2 espa\u00e7os desses inimigos nas\\npr\u00f3ximas a\u00e7\u00f5es deles.\\n\\nInflige Atq./Vel./Def. -5 ao inimigo, a unidade\\ninflige dano = 20% da Vel. (uni.) (exclui\\nhabilidades especiais com \u00e1rea de efeito)\\ne reduz em 20% da Vel. (uni.) o dano de\\nataques do inimigo (exclui habilidades\\nespeciais com \u00e1rea de efeito) durante\\no combate. Se PV (uni.) > 1 e o inimigo\\nreduziria os PV (uni.) a 0 durante o combate,\\na unidade sobrevive com 1 PV a um ataque\\nmortal (uma vez por combate; n\u00e3o cumulativo\\ncom efeitos n\u00e3o especiais que permitem\\n\u00e0 unidade sobreviver com 1 PV a um ataque\\nmortal do inimigo)."
 	},
 	{
+		"key": "MSID_H_\u771f\u7345\u5b50\u9023\u65ac_SKWINFO",
+		"value": "\u3010Exposi\u00e7\u00e3o\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1002b_another\\n\u3010Sabotagem\u3011\\nMSKW_\u6df7\u4e71_\u77ed_Data_v1002b_another"
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1002b_another",
+		"value": "Ataques do inimigo infligem 10 pontos de dano."
+	},
+	{
+		"key": "MSKW_\u6df7\u4e71_\u77ed_Data_v1002b_another",
+		"value": "Inflige uma penalidade de Atq./Vel./Def./Res.\\nna unidade durante o combate = o valor mais\\nalto de cada penalidade de atributo entre a\\nunidade e os aliados em um raio de 2 espa\u00e7os\\nda unidade. Calcula cada penalidade\\nde atributo separadamente."
+	},
+	{
 		"key": "MSID_H_\u901f\u3055\u9b54\u9632\u306e\u4fe1\u5ff5",
 		"value": "$aNo in\u00edcio da fase do jogador ou da fase do\\ninimigo, se a unidade est\u00e1 em um raio de\\n2 espa\u00e7os de um aliado, concede Vel./Res. +6\\ne\u3010Muralha\u3011\u00e0 unidade por uma rodada.\\n\\nSe\u3010Muralha\u3011est\u00e1 ativo na unidade, concede\\nVel./Res. +4 \u00e0 unidade, reduz o dano\\ndo primeiro ataque do inimigo em 5 pontos\\n(\"primeiro ataque\" normalmente significa\\napenas o primeiro golpe; para efeitos\\nque concedem \"unidade ataca duas vezes\",\\nsignifica o primeiro e o segundo golpes) e\\nconcede -1 \u00e0 contagem regressiva\\nda habilidade especial da unidade antes\\ndo primeiro ataque do inimigo durante\\no combate.\\n\\n\u3010Muralha\u3011\\nInimigos com alcance = 1 n\u00e3o poder\u00e3o se\\nmover para espa\u00e7os adjacentes \u00e0 unidade (n\u00e3o\\nafeta inimigos com habilidades de passagem).\\n\\nInimigos com alcance = 2 n\u00e3o poder\u00e3o se\\nmover por espa\u00e7os em um raio de 2 espa\u00e7os\\nda unidade (n\u00e3o afeta inimigos com habilidades\\nde passagem)."
 	},
 	{
 		"key": "MSID_H_\u901f\u3055\u9b54\u9632\u306e\u4fe1\u5ff5_NOSKW",
 		"value": "$aNo in\u00edcio da fase do jogador ou da fase do\\ninimigo, se a unidade est\u00e1 em um raio de\\n2 espa\u00e7os de um aliado, concede Vel./Res. +6\\ne\u3010Muralha\u3011\u00e0 unidade por uma rodada.\\n\\nSe\u3010Muralha\u3011est\u00e1 ativo na unidade, concede\\nVel./Res. +4 \u00e0 unidade, reduz o dano\\ndo primeiro ataque do inimigo em 5 pontos\\n(\"primeiro ataque\" normalmente significa\\napenas o primeiro golpe; para efeitos\\nque concedem \"unidade ataca duas vezes\",\\nsignifica o primeiro e o segundo golpes) e\\nconcede -1 \u00e0 contagem regressiva\\nda habilidade especial da unidade antes\\ndo primeiro ataque do inimigo durante\\no combate."
+	},
+	{
+		"key": "MSID_H_\u901f\u3055\u9b54\u9632\u306e\u4fe1\u5ff5_SKWINFO",
+		"value": "\u3010Muralha\u3011\\nMSKW_\u9632\u58c1_Data_v1002b_another"
+	},
+	{
+		"key": "MSKW_\u9632\u58c1_Data_v1002b_another",
+		"value": "Inimigos com alcance = 1 n\u00e3o poder\u00e3o se\\nmover para espa\u00e7os adjacentes \u00e0 unidade (n\u00e3o\\nafeta inimigos com habilidades de passagem).\\n\\nInimigos com alcance = 2 n\u00e3o poder\u00e3o se\\nmover por espa\u00e7os em um raio de 2 espa\u00e7os\\nda unidade (n\u00e3o afeta inimigos com habilidades\\nde passagem)."
 	},
 	{
 		"key": "MID_CHAPTER_TITLE_C1004",

@@ -764,12 +764,56 @@
 		"value": "$aEnables Canto (Dist.+1; Max 4).\\nAccelerates Special trigger (cooldown count-1).\\n\\nAt start of turn, if unit's conditions for\\ntransforming are met, grants\u3010Gallop\u3011to unit.\\n\\nAt start of turn, and after unit acts (if Canto\\ntriggers, after Canto), inflicts\u3010Spd Shackle\u3011,\\n\u3010Def Shackle\u3011, and\u3010Frozen\u3011on closest foes\\nand foes within 2 spaces of those foes through\\ntheir next actions.\\n\\nIf unit initiates combat, inflicts\u3010Spd Shackle\u3011,\\n\u3010Def Shackle\u3011, and\u3010Frozen\u3011on target and\\nfoes within 2 spaces of target through their next\\nactions and neutralizes two Bonus effects\\nactive on those foes after combat (excluding\\nstat bonuses; does not apply to Bonus effects\\nbeing applied at the same time; neutralizes the\\nfirst applicable Bonus effects on foe's list of\\nactive effects).\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit\\ndeals +25 damage (excluding area-of-effect\\nSpecials), reduces damage from foe's attacks\\nby 15 (excluding area-of-effect Specials), and\\nreduces damage from foe's Specials by an\\nadditional 15 during combat (excluding\\narea-of-effect Specials), and also, if decreasing\\nthe Spd difference necessary to make a\\nfollow-up attack by 10 would allow unit to\\ntrigger a follow-up attack (excluding guaranteed\\nor prevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011during combat.\\n\\nAt start of turn, if unit is adjacent to only beast\\nor dragon allies or if unit is not adjacent to any\\nally, unit transforms (otherwise, unit reverts).\\nIf unit transforms, grants Atk+2, deals +7\\ndamage when Special triggers, and neutralizes\\neffects that grant \"Special cooldown charge +X\"\\nto foe or inflict \"Special cooldown charge -X\"\\non unit."
 	},
 	{
+		"key": "MSID_H_\u9752\u304d\u7345\u5b50\u306e\u722a\u7259_SKWINFO",
+		"value": "\u3010Gallop\u3011\\nMSKW_\u8fc5\u8d70_Data_v1011c_l\\n\u3010Spd Shackle\u3011\\nMSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1011c_l\\n\u3010Def Shackle\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1011c_l\\n\u3010Frozen\u3011\\nMSKW_\u51cd\u7d50_\u77ed_Data_v1011c_l\\n\u3010Potent Follow 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1011c_l"
+	},
+	{
+		"key": "MSKW_\u8fc5\u8d70_Data_v1011c_l",
+		"value": "Unit can move 2 extra spaces (that turn only;\\nonly highest value applied; does not stack)."
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1011c_l",
+		"value": "Inflicts penalty on unit's Spd during combat =\\nnumber of Penalty effects active on unit + 4,\\nexcluding stat penalties (max 8)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1011c_l",
+		"value": "Inflicts penalty on unit's Def during combat =\\nnumber of Penalty effects active on unit + 4,\\nexcluding stat penalties (max 8)."
+	},
+	{
+		"key": "MSKW_\u51cd\u7d50_\u77ed_Data_v1011c_l",
+		"value": "Increases Spd difference necessary for unit to\\nmake a follow-up attack by X and decreases\\nSpd difference necessary for foe to make a\\nfollow-up attack by X during combat (if foe's\\nDef > unit's Def, X = 10 + difference between\\nDef stats \u00d7 2; otherwise, X = 10)."
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1011c_l",
+		"value": "Triggers an additional follow-up attack\\nimmediately after unit's standard follow-up\\nattack and deals damage = 100% of\\nunit's normal attack damage (if unit cannot\\nmake a follow-up attack, this effect triggers\\nwhen the standard follow-up attack would\\noccur; this effect is treated like a follow-up\\nattack, so effects like \"reduce damage by\\nX%\" still apply, but this effect is not affected\\nby effects that prevent follow-ups or\\n\"attacks twice\" effects; only highest\\nvalue applied; does not stack)."
+	},
+	{
 		"key": "MSID_H_\u9ed2\u304d\u9df2\u306e\u9264\u722a",
 		"value": "$aEnables\u3010Leap\u3011.\\nEnables Canto (Dist.+1; Max 4).\\n\\nAccelerates Special trigger (cooldown count-1).\\n\\nGrants weapon-triangle advantage against\\ncolorless foes and inflicts weapon-triangle\\ndisadvantage on colorless foes during combat.\\n\\nAt start of turn, if unit's conditions for\\ntransforming are met, grants\u3010Gallop\u3011to unit.\\n\\nAt start of player phase or enemy phase,\\ngrants\u3010Atk Liberate\u3011, \u3010Def Liberate\u3011, and\\n\u3010Anathema\u3011to unit and allies within 2 spaces\\nof unit for 1 turn.\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\\n+25 damage (excluding area-of-effect\\nSpecials), reduces damage from foe's attacks\\nby 15 (excluding area-of-effect Specials),\\nreduces damage from foe's Specials by an\\nadditional 15 (excluding area-of-effect\\nSpecials), and neutralizes effects that inflict\\n\"Special cooldown charge -X\" on unit during\\ncombat. If unit's Def \u2265 foe's Def+5, disables\\nunit's and foe's skills that change attack\\npriority during combat.\\n\\nAt start of turn, if unit is adjacent to only beast\\nor dragon allies or if unit is not adjacent to any\\nally, unit transforms (otherwise, unit reverts).\\nIf unit transforms, grants Atk+2, and unit can\\ncounterattack regardless of foe's range.\\n\\n\u3010Leap\u3011\\nUnit can move through spaces that are\\nnormally impassable by unit and passable\\nby flying units, as long as those spaces are not\\ncontiguous.\\n\\n\u3010Gallop\u3011\\nUnit can move 2 extra spaces (that turn only;\\nonly highest value applied; does not stack).\\n\\n\u3010Atk Liberate\u3011\\nGrants bonus to Atk during combat = number\\nof Bonus effects active on unit, excluding\\nstat bonuses, + 4 (max 8).\\n\\n\u3010Def Liberate\u3011\\nGrants bonus to Def during combat = number\\nof Bonus effects active on unit, excluding\\nstat bonuses, + 4 (max 8).\\n\\n\u3010Anathema\u3011\\nInflicts Spd/Def/Res-4 on foes within 3 spaces\\nof unit during combat."
 	},
 	{
 		"key": "MSID_H_\u9ed2\u304d\u9df2\u306e\u9264\u722a_NOSKW",
 		"value": "$aEnables\u3010Leap\u3011.\\nEnables Canto (Dist.+1; Max 4).\\n\\nAccelerates Special trigger (cooldown count-1).\\n\\nGrants weapon-triangle advantage against\\ncolorless foes and inflicts weapon-triangle\\ndisadvantage on colorless foes during combat.\\n\\nAt start of turn, if unit's conditions for\\ntransforming are met, grants\u3010Gallop\u3011to unit.\\n\\nAt start of player phase or enemy phase,\\ngrants\u3010Atk Liberate\u3011, \u3010Def Liberate\u3011, and\\n\u3010Anathema\u3011to unit and allies within 2 spaces\\nof unit for 1 turn.\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\\n+25 damage (excluding area-of-effect\\nSpecials), reduces damage from foe's attacks\\nby 15 (excluding area-of-effect Specials),\\nreduces damage from foe's Specials by an\\nadditional 15 (excluding area-of-effect\\nSpecials), and neutralizes effects that inflict\\n\"Special cooldown charge -X\" on unit during\\ncombat. If unit's Def \u2265 foe's Def+5, disables\\nunit's and foe's skills that change attack\\npriority during combat.\\n\\nAt start of turn, if unit is adjacent to only beast\\nor dragon allies or if unit is not adjacent to any\\nally, unit transforms (otherwise, unit reverts).\\nIf unit transforms, grants Atk+2, and unit can\\ncounterattack regardless of foe's range."
+	},
+	{
+		"key": "MSID_H_\u9ed2\u304d\u9df2\u306e\u9264\u722a_SKWINFO",
+		"value": "\u3010Leap\u3011\\nMSKW_\u8df3\u8e8d\u98db\u7fd4_Data_v1011c_l\\n\u3010Gallop\u3011\\nMSKW_\u8fc5\u8d70_Data_v1011c_l\\n\u3010Atk Liberate\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1011c_l\\n\u3010Def Liberate\u3011\\nMSKW_\u5b88\u5099\u306e\u89e3\u653e_\u77ed_Data_v1011c_l\\n\u3010Anathema\u3011\\nMSKW_\u8d64\u306e\u546a\u3044_Data_v1011c_l"
+	},
+	{
+		"key": "MSKW_\u8df3\u8e8d\u98db\u7fd4_Data_v1011c_l",
+		"value": "Unit can move through spaces that are\\nnormally impassable by unit and passable\\nby flying units, as long as those spaces are not\\ncontiguous."
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1011c_l",
+		"value": "Grants bonus to Atk during combat = number\\nof Bonus effects active on unit, excluding\\nstat bonuses, + 4 (max 8)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u89e3\u653e_\u77ed_Data_v1011c_l",
+		"value": "Grants bonus to Def during combat = number\\nof Bonus effects active on unit, excluding\\nstat bonuses, + 4 (max 8)."
+	},
+	{
+		"key": "MSKW_\u8d64\u306e\u546a\u3044_Data_v1011c_l",
+		"value": "Inflicts Spd/Def/Res-4 on foes within 3 spaces\\nof unit during combat."
 	},
 	{
 		"key": "MSID_H_\u722a\u7259\u4e00\u9583\u30fb\u75be\u98a8",
@@ -788,12 +832,28 @@
 		"value": "$aIf unit can transform, transformation effects\\ngain \"if unit is within 2 spaces of a beast or\\ndragon ally, or if number of adjacent allies\\nother than beast or dragon allies \u2264 2\" as\\na trigger condition (in addition to existing\\nconditions).\\n\\nIf defending in Aether Raids, at the start of\\nenemy turn 1, if conditions for transforming\\nare met, unit transforms.\\n\\nAt start of player phase or enemy phase,\\ngrants\u3010Truly Incited\u3011and \"neutralizes foe's\\nbonuses during combat\" to unit and allies\\nwithin 2 spaces of unit for 1 turn.\\n\\nGrants Atk/Spd/Def/Res+10 to unit, unit\\ndeals +7 damage (excluding area-of-effect\\nSpecials), and reduces damage from foe's\\nattacks by 7 during combat (excluding\\narea-of-effect Specials).\\n\\nIf unit initiates combat, enables\u3010Cadenza\u3011\\nagainst any foe on target's space and any foe\\nwithin 2 spaces in cardinal directions of that\\ntarget's space after combat (excluding after\\n\u3010Cadenza\u3011; once per turn).\\n\\nUnit can use the following Style:\\n\u2015\u2015\u2015\u2015\u2015 Mega Crossthunder EX Style \u2015\u2015\u2015\u2015\u2015\\nUnit can attack foes 3 spaces away\\n(unit cannot attack adjacent foes).\\n\\nGrants Atk/Spd+7 to unit during combat.\\n\\nCannot move through spaces within 3 spaces\\nof foe that has triggered the Bulwark effect\\n(does not apply if unit has a Pass skill). Unit\\nsuffers a counterattack if any of the following\\nconditions are met: foe is armored with\\nRange = 1, or foe can counterattack regardless\\nof unit's range.\\n\\nAfter-combat movement effects do not occur.\\nSkill effect's Range is treated as 1. Once used,\\nthis Style cannot be used for two turns.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
 	},
 	{
+		"key": "MSID_H_\u6e26\u5dfb\u304f\u5fa9\u8b90\u5fc3_SKWINFO",
+		"value": "\u3010Truly Incited\u3011\\nMSKW_\u771f\u596e\u6fc0_Data_v1011c_l\\n\u3010Cadenza\u3011\\nMSKW_\u518d\u653b\u6483_Data_v1011c_l"
+	},
+	{
+		"key": "MSKW_\u771f\u596e\u6fc0_Data_v1011c_l",
+		"value": "Grants bonus to Atk/Spd/Def/Res during\\ncombat = number of spaces from start\\nposition to end position of whoever\\ninitiated combat \u00d7 2 (max 8)."
+	},
+	{
+		"key": "MSKW_\u518d\u653b\u6483_Data_v1011c_l",
+		"value": "After combat initiated by unit (after\\npost-combat skills are triggered; before\\npost-action skills and Canto are triggered;\\nPenalty effects that last through unit's action\\nare neutralized), unit can attack foe again\\nonce, within a specified distance, regardless\\nof unit's Range.\\n\\nUnit suffers a counterattack if any of the\\nfollowing conditions are met: foe can\\ncounterattack regardless of unit's Range,\\nunit's Range = foe's Range, or foe's Range is\\nthe same as the distance between unit and\\nfoe. Skill effect's Range is determined by\\nunit's weapon's Range. Unit's space before\\nmovement and unit's remaining movement\\nreferenced by the skill remain the same as\\nbefore Cadenza. Unit cannot move, use Style,\\nor attack structures; unit's area-of-effect\\nSpecials cannot be triggered, and after-combat\\nmovement effects do not occur. If unit uses\\nCadenza on foe that is within range of another\\nCadenza effect, Cadenza is treated as if having\\nbeen triggered, including the other effect.\\nOnly highest value applied; does not stack.\\nDoes not trigger when affected by effects of\\nForesight Snare or traps in Aether Raids.\\nCadenza can be used only once per turn for\\nplayer team in Summoner Duels. Does not\\ntrigger in Pawns of Loki."
+	},
+	{
 		"key": "MSID_H_\u4e16\u754c\u3092\u5909\u3048\u308b\u305f\u3081\u306b",
 		"value": "$aIf unit can transform, transformation effects\\ngain \"if unit is within 2 spaces of a beast or\\ndragon ally, or if number of adjacent allies\\nother than beast or dragon allies \u2264 2\" as\\na trigger condition (in addition to existing\\nconditions).\\n\\nIf defending in Aether Raids, at the start of\\nenemy turn 1, if conditions for transforming\\nare met, unit transforms.\\n\\nFor unit and allies within 3 rows or 3 columns\\ncentered on unit, grants Atk/Spd/Def/Res+X\\n(for unit, X = 10; for allies, X = 5) and grants\\nSpecial cooldown count-2 before unit's or\\nally's first follow-up during combat, and also,\\nif unit or ally initiates combat and has\\nweapon-triangle advantage, boosts unit's\\nor ally's Atk by 20% and reduces foe's Atk\\nby 20% during combat.\\n\\nUnit deals +7 damage (excluding area-of-effect\\nSpecials) and reduces damage from foe's\\nattacks by 7 during combat (excluding\\narea-of-effect Specials).\\n\\nIf unit initiates combat, enables\u3010Cadenza\u3011\\nagainst any foe within 3 rows and 3 columns\\ncentered on target after combat (excluding\\nafter\u3010Cadenza\u3011; once per turn).\\n\\nUnit can use the following Style:\\n\u2015\u2015\u2015\u2015\u2015 Tetrawind Trilemma EX Style \u2015\u2015\u2015\u2015\\nUnit can attack foes 2 spaces away\\n(unit cannot attack adjacent foes).\\n\\nGrants Atk/Def/Res+7 to unit during combat.\\n\\nCannot move through spaces within 2 spaces\\nof foe that has triggered the Bulwark effect\\n(does not apply if unit has a Pass skill). Unit\\nsuffers a counterattack if any of the following\\nconditions are met: foe is armored with\\nRange = 1, foe can counterattack regardless\\nof unit's range, or foe's Range is the same as\\nthe distance between unit and foe.\\n\\nAfter-combat movement effects do not occur.\\nSkill effect's Range is treated as 1.\\nThis Style can be used only once per turn.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n\\n\u3010Cadenza\u3011\\nAfter combat initiated by unit (after\\npost-combat skills are triggered; before\\npost-action skills and Canto are triggered;\\nPenalty effects that last through unit's action\\nare neutralized), unit can attack foe again\\nonce, within a specified distance, regardless\\nof unit's Range.\\n\\nUnit suffers a counterattack if any of the\\nfollowing conditions are met: foe can\\ncounterattack regardless of unit's Range,\\nunit's Range = foe's Range, or foe's Range is\\nthe same as the distance between unit and\\nfoe. Skill effect's Range is determined by\\nunit's weapon's Range. Unit's space before\\nmovement and unit's remaining movement\\nreferenced by the skill remain the same as\\nbefore Cadenza. Unit cannot move, use Style,\\nor attack structures; unit's area-of-effect\\nSpecials cannot be triggered, and after-combat\\nmovement effects do not occur. If unit uses\\nCadenza on foe that is within range of another\\nCadenza effect, Cadenza is treated as if having\\nbeen triggered, including the other effect.\\nOnly highest value applied; does not stack.\\nDoes not trigger when affected by effects of\\nForesight Snare or traps in Aether Raids.\\nCadenza can be used only once per turn for\\nplayer team in Summoner Duels. Does not\\ntrigger in Pawns of Loki."
 	},
 	{
 		"key": "MSID_H_\u4e16\u754c\u3092\u5909\u3048\u308b\u305f\u3081\u306b_NOSKW",
 		"value": "$aIf unit can transform, transformation effects\\ngain \"if unit is within 2 spaces of a beast or\\ndragon ally, or if number of adjacent allies\\nother than beast or dragon allies \u2264 2\" as\\na trigger condition (in addition to existing\\nconditions).\\n\\nIf defending in Aether Raids, at the start of\\nenemy turn 1, if conditions for transforming\\nare met, unit transforms.\\n\\nFor unit and allies within 3 rows or 3 columns\\ncentered on unit, grants Atk/Spd/Def/Res+X\\n(for unit, X = 10; for allies, X = 5) and grants\\nSpecial cooldown count-2 before unit's or\\nally's first follow-up during combat, and also,\\nif unit or ally initiates combat and has\\nweapon-triangle advantage, boosts unit's\\nor ally's Atk by 20% and reduces foe's Atk\\nby 20% during combat.\\n\\nUnit deals +7 damage (excluding area-of-effect\\nSpecials) and reduces damage from foe's\\nattacks by 7 during combat (excluding\\narea-of-effect Specials).\\n\\nIf unit initiates combat, enables\u3010Cadenza\u3011\\nagainst any foe within 3 rows and 3 columns\\ncentered on target after combat (excluding\\nafter\u3010Cadenza\u3011; once per turn).\\n\\nUnit can use the following Style:\\n\u2015\u2015\u2015\u2015\u2015 Tetrawind Trilemma EX Style \u2015\u2015\u2015\u2015\\nUnit can attack foes 2 spaces away\\n(unit cannot attack adjacent foes).\\n\\nGrants Atk/Def/Res+7 to unit during combat.\\n\\nCannot move through spaces within 2 spaces\\nof foe that has triggered the Bulwark effect\\n(does not apply if unit has a Pass skill). Unit\\nsuffers a counterattack if any of the following\\nconditions are met: foe is armored with\\nRange = 1, foe can counterattack regardless\\nof unit's range, or foe's Range is the same as\\nthe distance between unit and foe.\\n\\nAfter-combat movement effects do not occur.\\nSkill effect's Range is treated as 1.\\nThis Style can be used only once per turn.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
+	},
+	{
+		"key": "MSID_H_\u4e16\u754c\u3092\u5909\u3048\u308b\u305f\u3081\u306b_SKWINFO",
+		"value": "\u3010Cadenza\u3011\\nMSKW_\u518d\u653b\u6483_Data_v1011c_l"
 	},
 	{
 		"key": "MSID_H_\u672a\u6765\u306e\u5149\u306e\u59eb",
@@ -804,12 +864,32 @@
 		"value": "$aFor unit and allies within 3 rows or 3 columns\\ncentered on unit, grants Atk/Spd/Def/Res+X\\n(for unit, X = 10; for allies, X = 5), deals +10\\ndamage (excluding area-of-effect Specials),\\nand grants Special cooldown charge +1 per\\nattack during combat (only highest value\\napplied; does not stack).\\n\\nReduces damage from foe's attacks by 7\\n(excluding area-of-effect Specials),\\nneutralizes effects that guarantee foe's\\nfollow-up attacks and effects that prevent\\nunit's follow-up attacks, and foe cannot\\ncounterattack during combat.\\n\\nUnit can use the following Style:\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015 Future's Light Style \u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nUnit can attack foes within 6 spaces of unit\\nand 3 rows or 3 columns centered on unit\\nregardless of unit's range. (Damage dealt by\\nunit's attacks and damage from foe's attacks\\nduring that combat are reduced to 0, and foes'\\nSavior effects will not trigger (R\u00f8kkr take at\\nleast 1 damage).)\\n\\nInflicts\u3010Gravity\u3011,\u3010Time's Grip\u3011, and\\n\"after start-of-turn skills trigger, action ends\\nimmediately\" on foe through their next action\\n(for foes who have not yet taken an action in\\nSummoner Duels, instead of inflicting this\\neffect, ends their action immediately) and\\ngrants another action to unit after combat.\\n\\nUnit cannot move or attack structures,\\nafter-combat movement effects do not occur,\\nunit's area-of-effect Specials cannot be\\ntriggered, and remaining movement granted\\nfrom Canto is treated as 0. Unit suffers a\\ncounterattack if any of the following conditions\\nare met: foe is armored with Range = 2, foe\\ncan counterattack regardless of unit's range,\\nor foe's Range is the same as the distance\\nbetween unit and foe. Skill effect's Range is\\ntreated as 2. Once used, this Style cannot be\\nused for two turns.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
 	},
 	{
+		"key": "MSID_H_\u672a\u6765\u306e\u5149\u306e\u59eb_SKWINFO",
+		"value": "\u3010Gravity\u3011\\nMSKW_\u30b0\u30e9\u30d3\u30c6\u30a3_Data_v1011c_l\\n\u3010Time's Grip\u3011\\nMSKW_\u6642\u306e\u9665\u7a7d_Data_v1011c_l"
+	},
+	{
+		"key": "MSKW_\u30b0\u30e9\u30d3\u30c6\u30a3_Data_v1011c_l",
+		"value": "Restricts target's movement to 1 space through\\nits next action."
+	},
+	{
+		"key": "MSKW_\u6642\u306e\u9665\u7a7d_Data_v1011c_l",
+		"value": "Inflicts Atk/Spd/Def/Res-4 during combat.\\nNeutralizes unit's skills during allies' combat\\nthrough unit's next action."
+	},
+	{
 		"key": "MSID_H_\u901f\u3055\u9b54\u9632\u306e\u56e3\u7d50",
 		"value": "$aAt start of player phase or enemy phase,\\ngrants\u3010Union\u3011to unit for 1 turn.\\n\\nFor unit and allies on the map with the\\n\u3010Union\u3011effect active, deals +X damage\\n(excluding area-of-effect Specials; X = number\\nof allies on the map with the\u3010Union\u3011effect\\nactive, including unit, \u00d7 3; max 12), neutralizes\\neffects that inflict \"Special cooldown charge -X\"\\non unit or ally, and reduces the percentage\\nof foe's non-Special \"reduce damage by X%\"\\nskills by 50% during combat (excluding\\narea-of-effect Specials).\\n\\nInflicts Spd/Res-4 on foe, unit deals +10\\ndamage (excluding area-of-effect Specials),\\nand reduces damage from foe's attacks by 10\\nduring combat (excluding area-of-effect\\nSpecials).\\n\\n\u3010Union\u3011\\nGrants Atk/Spd/Def/Res+X to unit during\\ncombat (X = number of allies on the map\\nwith Union active, including unit, \u00d7 2; max 8).\\n\\nIf a Rally or movement Assist skill is used by\\nunit or targets unit, grants Union to target ally\\nor targeting ally for 1 turn.\\n\\nIf unit initiates combat, grants Union to allies\\nwithin 3 spaces of unit after combat for 1 turn.\\n\\nIf ally within 3 spaces of unit initiates combat,\\ngrants Union to that ally after their combat for\\n1 turn."
 	},
 	{
 		"key": "MSID_H_\u901f\u3055\u9b54\u9632\u306e\u56e3\u7d50_NOSKW",
 		"value": "$aAt start of player phase or enemy phase,\\ngrants\u3010Union\u3011to unit for 1 turn.\\n\\nFor unit and allies on the map with the\\n\u3010Union\u3011effect active, deals +X damage\\n(excluding area-of-effect Specials; X = number\\nof allies on the map with the\u3010Union\u3011effect\\nactive, including unit, \u00d7 3; max 12), neutralizes\\neffects that inflict \"Special cooldown charge -X\"\\non unit or ally, and reduces the percentage\\nof foe's non-Special \"reduce damage by X%\"\\nskills by 50% during combat (excluding\\narea-of-effect Specials).\\n\\nInflicts Spd/Res-4 on foe, unit deals +10\\ndamage (excluding area-of-effect Specials),\\nand reduces damage from foe's attacks by 10\\nduring combat (excluding area-of-effect\\nSpecials)."
+	},
+	{
+		"key": "MSID_H_\u901f\u3055\u9b54\u9632\u306e\u56e3\u7d50_SKWINFO",
+		"value": "\u3010Union\u3011\\nMSKW_\u56e3\u7d50_Data_v1011c_l"
+	},
+	{
+		"key": "MSKW_\u56e3\u7d50_Data_v1011c_l",
+		"value": "Grants Atk/Spd/Def/Res+X to unit during\\ncombat (X = number of allies on the map\\nwith Union active, including unit, \u00d7 2; max 8).\\n\\nIf a Rally or movement Assist skill is used by\\nunit or targets unit, grants Union to target ally\\nor targeting ally for 1 turn.\\n\\nIf unit initiates combat, grants Union to allies\\nwithin 3 spaces of unit after combat for 1 turn.\\n\\nIf ally within 3 spaces of unit initiates combat,\\ngrants Union to that ally after their combat for\\n1 turn."
 	},
 	{
 		"key": "MSID_H_\u6697\u7363\u30fb\u653b\u5b88\u5bfe\u6297",
@@ -822,6 +902,26 @@
 	{
 		"key": "MSID_H_\u97ff\u30fb\u5171\u611f_NOSKW",
 		"value": "$aIf a Rally or movement Assist skill is used by\\nunit or targets unit, grants\u3010Empathy\u3011and\\n\"reduces the percentage of foe's non-Special\\n'reduce damage by X%' skills by 50% during\\ncombat (excluding area-of-effect Specials)\"\\nto unit and target ally or unit and targeting ally\\nfor 1 turn, and grants Special cooldown-1 to\\nunit and target ally or unit and targeting ally\\nonce per turn.\\n\\nAllies on the map with\u3010Empathy\u3011active deal\\n+5 damage during combat (excluding area-of-\\neffect Specials).\\n\\nIf\u3010Empathy\u3011is active on unit or ally on the\\nmap, unit deals +10 damage during combat\\n(excluding area-of-effect Specials)."
+	},
+	{
+		"key": "MSID_H_\u97ff\u30fb\u5171\u611f_SKWINFO",
+		"value": "\u3010Empathy\u3011\\nMSKW_\u591a\u611f_Data_v1011c_l"
+	},
+	{
+		"key": "MSKW_\u591a\u611f_Data_v1011c_l_SKWINFO",
+		"value": "\u3010Bonus\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1011c_l\\n\u3010Penalty\u3011\\nMSKW_\u4e0d\u5229\u306a\u72b6\u614b\u7570\u5e38_Data_v1011c_l"
+	},
+	{
+		"key": "MSKW_\u591a\u611f_Data_v1011c_l",
+		"value": "Grants bonus to unit's Atk/Spd/Def/Res =\\nnumber of types of\u3010Bonus\u3011effects, excluding\\nstat bonuses, and\u3010Penalty\u3011effects, excluding\\nstat penalties, active on player team and\\nenemy team during combat (max 7)."
+	},
+	{
+		"key": "MSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1011c_l",
+		"value": "All effects that last \"for 1 turn\" or \"that turn\\nonly.\" Includes bonuses granted by a skill\\nlike Rally or Hone and positive status effects\\n(extra movement or effects like Dominance)."
+	},
+	{
+		"key": "MSKW_\u4e0d\u5229\u306a\u72b6\u614b\u7570\u5e38_Data_v1011c_l",
+		"value": "All effects that last \"on foe through its next\\naction.\" Includes penalties inflicted by a skill\\nlike Panic or Threaten and negative status\\neffects (preventing counterattacks, restricting\\nmovement, or the effects of a skill like\\nTriangle Adept or Guard)."
 	},
 	{
 		"key": "MID_STAGE_HONOR_T0230",

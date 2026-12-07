@@ -608,12 +608,32 @@
 		"value": "$aFacilita la ejecuci\u00f3n de habilidades especiales:\\n- 1 a la cuenta atr\u00e1s. Eficaz contra dragones.\\n\\nContra enemigos con alcance de 2, el da\u00f1o\\nse calcula a partir de su Def o Res (la que tenga\\nel valor m\u00e1s bajo).\\n\\nAl inicio del turno del jugador o del turno del rival,\\nla unidad y los aliados situados en un radio\\nde 3 casillas de esta obtienen, durante 1 turno,\\nAta y Res + 6, y los efectos\u3010Sello de Llamas\u3011\\ny \"- 1 a la cuenta atr\u00e1s por cada ataque\\nen combate (solo se aplica el valor m\u00e1s alto;\\nno acumulable)\".\\n\\nEvita que se anulen las bonificaciones\\na los atributos y los efectos de\u3010Bonificaci\u00f3n\u3011\\nde la unidad y de los aliados situados en un radio\\nde 3 casillas de esta tras activarse las habilidades\\nde inicio del turno del jugador o del rival, o si\\nel rival usa habilidades dobles o armonizadas\\n(no se evitan los efectos que anulan un estado\\nen concreto).\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 15,\\ninflige 25 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto),\\nse reduce en 15 puntos el da\u00f1o de los ataques\\nenemigos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y en 15 puntos adicionales\\nel da\u00f1o de las habilidades especiales del rival\\ndurante el enfrentamiento (sin contar las\\nhabilidades especiales con \u00e1rea de efecto) y,\\nadem\u00e1s, si la habilidad especial del rival puede\\nactivarse al atacar este, y si la Res de la unidad\\nes \u2265 a la Res del rival + 5, se activan los efectos\\nsiguientes en combate: inflige + 1 a la cuenta\\natr\u00e1s del rival antes de su primer ataque y, si\\n\"ataca dos veces\", tambi\u00e9n antes de su segundo\\ngolpe (no puede superar el valor m\u00e1ximo\\nde la cuenta atr\u00e1s del enemigo)."
 	},
 	{
+		"key": "MSID_H_\u899a\u9192\u306e\u30d6\u30ec\u30b9_SKWINFO",
+		"value": "\u3010Sello de Llamas\u3011\\nMSKW_\u708e\u306e\u7d0b\u7ae0_Data_v1002c_legend\\n\u3010Bonificaci\u00f3n\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1002c_legend"
+	},
+	{
+		"key": "MSKW_\u708e\u306e\u7d0b\u7ae0_Data_v1002c_legend",
+		"value": "Se anulan las bonificaciones de eficacia contra\\ntodos los tipos de movimiento.\\n\\nLa unidad obtiene una bonificaci\u00f3n a su Ata,\\nVel, Def y Res equivalente a la m\u00e1s alta\\nde cada atributo entre los de la unidad y\\nlos aliados situados en un radio de dos casillas\\nde esta (cada mejora se aplica por separado)\\ny se reduce en 10 puntos el da\u00f1o que inflige\\nel primer ataque del enemigo en combate\\n(\"primer ataque\" suele referirse solo al primer\\ngolpe; en cambio, con efectos que otorgan\\n\"la unidad ataca dos veces\", se refiere\\nal primero y al segundo)."
+	},
+	{
+		"key": "MSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1002c_legend",
+		"value": "Comprende todos los efectos que se activan\\n\"hasta el final del turno\" o \"solo ese turno\".\\nIncluye las bonificaciones de habilidades\\ncomo Potenciar o Impulso y los efectos\\npositivos, como movimiento extra\\no los efectos de habilidades como Predominio."
+	},
+	{
 		"key": "MSID_H_\u91cd\u88c5\u306e\u53cc\u6c37",
 		"value": "$aCuando se ejecuta la habilidad especial,\\nla unidad aumenta el da\u00f1o en una cuant\u00eda\\nequivalente a su Res.\\n\\nSe reduce en un 40 % el da\u00f1o de los ataques\\nenemigos en combate (2 veces por\\nenfrentamiento; sin contar las habilidades\\nespeciales con \u00e1rea de efecto).\\n\\nAl inicio del turno, la unidad obtiene una\\nbonificaci\u00f3n de\u3010Gran talento\u3011: + 2 a su Ata\\ny Res. Tras el combate, si se ha activado\\nla habilidad especial de la unidad, esta obtiene\\nuna bonificaci\u00f3n de\u3010Gran talento\u3011: + 4 a su Ata\\ny Res.\\n\\n(Esta habilidad otorga una bonificaci\u00f3n m\u00e1xima\\nde\u3010Gran talento\u3011: + 10.)\\n\\n\u3010Gran talento\u3011\\nA\u00f1ade el valor de Gran talento (+ X) a los\\natributos especificados (hasta el final de la\\nbatalla; el valor m\u00e1ximo de X est\u00e1 determinado\\npor el valor de cada uno de los atributos,\\ncon un l\u00edmite de 99, calculando cada atributo\\npor separado, y no puede superar el valor\\nm\u00e1ximo definido en cada habilidad; las mejoras\\nde los atributos no cuentan como efectos\\nde bonificaci\u00f3n)."
 	},
 	{
 		"key": "MSID_H_\u91cd\u88c5\u306e\u53cc\u6c37_NOSKW",
 		"value": "$aCuando se ejecuta la habilidad especial,\\nla unidad aumenta el da\u00f1o en una cuant\u00eda\\nequivalente a su Res.\\n\\nSe reduce en un 40 % el da\u00f1o de los ataques\\nenemigos en combate (2 veces por\\nenfrentamiento; sin contar las habilidades\\nespeciales con \u00e1rea de efecto).\\n\\nAl inicio del turno, la unidad obtiene una\\nbonificaci\u00f3n de\u3010Gran talento\u3011: + 2 a su Ata\\ny Res. Tras el combate, si se ha activado\\nla habilidad especial de la unidad, esta obtiene\\nuna bonificaci\u00f3n de\u3010Gran talento\u3011: + 4 a su Ata\\ny Res.\\n\\n(Esta habilidad otorga una bonificaci\u00f3n m\u00e1xima\\nde\u3010Gran talento\u3011: + 10.)"
+	},
+	{
+		"key": "MSID_H_\u91cd\u88c5\u306e\u53cc\u6c37_SKWINFO",
+		"value": "\u3010Gran talento\u3011\\nMSKW_\u5927\u5668_Data_v1002c_legend"
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1002c_legend",
+		"value": "A\u00f1ade el valor de Gran talento (+ X) a los\\natributos especificados (hasta el final de la\\nbatalla; el valor m\u00e1ximo de X est\u00e1 determinado\\npor el valor de cada uno de los atributos,\\ncon un l\u00edmite de 99, calculando cada atributo\\npor separado, y no puede superar el valor\\nm\u00e1ximo definido en cada habilidad; las mejoras\\nde los atributos no cuentan como efectos\\nde bonificaci\u00f3n)."
 	},
 	{
 		"key": "MSID_H_\u771f\u65b0\u305f\u306a\u308b\u795e\u7adc\u738b",

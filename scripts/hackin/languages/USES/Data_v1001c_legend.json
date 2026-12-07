@@ -984,12 +984,44 @@
 		"value": "$aFacilita la ejecuci\u00f3n de habilidades especiales:\\n-1 a la cuenta regresiva.\\n\\nAl usar habilidades de potenciar atributos o de\\napoyo de desplazamiento, la unidad recibe 1\\nacci\u00f3n adicional (solo una vez por turno).\\n\\nAl usar o recibir habilidades de potenciar\\natributos o de apoyo de desplazamiento,\\ninflige Vel. y Res. -7,\u3010Sabotaje\u3011y\u3010Exposici\u00f3n\u3011\\na los enemigos m\u00e1s cercanos a la unidad y al\\naliado despu\u00e9s de moverse, y a los rivales en\\nun radio de 2 casillas de dichos enemigos\\nen su pr\u00f3xima acci\u00f3n.\\n\\nOtorga Atq., Vel., Def. y Res. +15 a la unidad,\\ninflige 25 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto),\\nse reduce el da\u00f1o de los ataques enemigos en\\n15 puntos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y anula los efectos que\\ninfligen +X a la cuenta regresiva de la unidad\\nen combate. Adem\u00e1s, si la unidad puede realizar\\nun ataque doble al reducirse en 10 puntos la\\ndiferencia de Vel. necesaria para ejecutarlo (sin\\ncontar los ataques dobles que se han garantizado\\no impedido), activa\u3010Ataque incesante 100 %\u3011\\nen combate."
 	},
 	{
+		"key": "MSID_H_\u5c0e\u304d\u624b\u306e\u66f8_SKWINFO",
+		"value": "\u3010Sabotaje\u3011\\nMSKW_\u6df7\u4e71_\u77ed_Data_v1001c_legend\\n\u3010Exposici\u00f3n\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1001c_legend\\n\u3010Ataque incesante 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u6df7\u4e71_\u77ed_Data_v1001c_legend",
+		"value": "Inflige una penalizaci\u00f3n en combate a Atq., Vel.,\\nDef. y Res. de la unidad igual a la penalizaci\u00f3n\\nm\u00e1s alta de cada atributo entre los aliados que\\nhaya en un radio de 2 casillas y la propia\\nunidad. Cada penalizaci\u00f3n se calcula por\\nseparado."
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1001c_legend",
+		"value": "Los ataques del enemigo infligen 10 puntos\\nde da\u00f1o adicional."
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1001c_legend",
+		"value": "Inmediatamente despu\u00e9s de ejecutar un ataque\\ndoble, la unidad realiza otro ataque adicional\\ne inflige un 100 % de su da\u00f1o normal\\n(si la unidad no puede ejecutar un ataque doble,\\neste efecto se activa en el momento en el que\\nel segundo ataque hubiera tenido lugar; este\\nefecto se considera un ataque doble, as\u00ed que\\nlos efectos que reducen el da\u00f1o en combate\\nse siguen aplicando, pero se ignoran los que\\nimpiden los ataques dobles o que se ataque\\ndos veces; solo se aplica el valor m\u00e1s alto;\\nno acumulable)."
+	},
+	{
 		"key": "MSID_H_\u53ef\u6190\u306a\u308b\u591c\u306e\u6756",
 		"value": "$aLos ataques con bast\u00f3n infligir\u00e1n el mismo\\nda\u00f1o que otras armas. Facilita la ejecuci\u00f3n\\nde habilidades especiales: -1 a la cuenta\\nregresiva (el valor m\u00e1ximo de la cuenta\\nregresiva no puede reducirse a menos de 1).\\n\\nInflige Atq., Vel., Def. y Res. -5 a cualquier\\nenemigo situado en una cruz de 3 columnas y\\n3 filas respecto a la unidad y, si el rival cuenta\\ncon habilidades que no sean especiales y que\\nreduzcan el da\u00f1o porcentualmente, el efecto\\nde dichas habilidades disminuye a la mitad en\\ncombate (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y se anulan los efectos\\nde habilidades no especiales que le permitir\u00edan\\nsobrevivir con 1 PV a un ataque mortal durante\\nel combate.\\n\\nOtorga Atq., Vel., Def. y Res. +10 a la unidad,\\ninflige 25 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto) y\\nse reduce el da\u00f1o de los ataques enemigos en\\n15 puntos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto).\\n\\nLa unidad puede usar el\u3010Estilo\u3011siguiente:\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015 Estilo Congelar \u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nLa unidad puede atacar a enemigos situados en\\nun radio de 6 casillas a su alrededor y en una\\ncruz de 3 columnas y 3 filas respecto a ella\\nindependientemente de su alcance (el da\u00f1o\\ninfligido por los ataques de la unidad y el da\u00f1o\\nde los ataques del rival se reducen a 0 y el\\nrival no puede activar el efecto Protecci\u00f3n;\\nSombras sufren al menos 1 de da\u00f1o).\\n\\nTras el combate, inflige\u3010Gravedad\u3011,\\n\u3010Aislamiento\u3011y un estado alterado que\\nimpide contratacar a los enemigos en su\\npr\u00f3xima acci\u00f3n y la unidad recibe 1 acci\u00f3n\\nadicional.\\n\\nLa unidad no se puede mover o atacar\\nestructuras, se anulan los efectos que alteran\\nel movimiento tras el combate y el movimiento\\nrestante otorgado por Movilidad se considera 0.\\nLa unidad sufre un contrataque si se cumple\\nuna de las condiciones siguientes: si el rival es\\nuna unidad acorazada con un alcance de 2; si\\nel rival puede contratacar independientemente\\ndel alcance de la unidad; o si el alcance del rival\\nes igual a la distancia entre la unidad y dicho\\nenemigo. El alcance del efecto de esta habilidad\\nse considera 2.\\nEste estilo solo se puede usar una vez por turno.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n\\n\u3010Estilo\u3011\\nCambia de Estilo tocando el bot\u00f3n \"Estilo\"\\nen la parte inferior de la pantalla.\\n\\nEl Estilo de una unidad solo se activa cuando\\nesta realiza una acci\u00f3n. El uso de Estilo se\\ndesactiva cuando la unidad se despliega\\ncon Agrupar o cuando esta est\u00e9 equipada\\ncon varias habilidades que tengan un Estilo.\\n\\n\u3010Gravedad\u3011\\nRestringe el movimiento del objetivo\\na 1 casilla en su pr\u00f3xima acci\u00f3n.\\n\\n\u3010Aislamiento\u3011\\nEl objetivo no puede usar ni recibir habilidades\\nde apoyo en su pr\u00f3xima acci\u00f3n. (Estas engloban\\nlas habilidades como Bailar o Cantar y las que\\nanulan las penalizaciones de los aliados, como\\nRestaurar u Orden Imperiosa +)."
 	},
 	{
 		"key": "MSID_H_\u53ef\u6190\u306a\u308b\u591c\u306e\u6756_NOSKW",
 		"value": "$aLos ataques con bast\u00f3n infligir\u00e1n el mismo\\nda\u00f1o que otras armas. Facilita la ejecuci\u00f3n\\nde habilidades especiales: -1 a la cuenta\\nregresiva (el valor m\u00e1ximo de la cuenta\\nregresiva no puede reducirse a menos de 1).\\n\\nInflige Atq., Vel., Def. y Res. -5 a cualquier\\nenemigo situado en una cruz de 3 columnas y\\n3 filas respecto a la unidad y, si el rival cuenta\\ncon habilidades que no sean especiales y que\\nreduzcan el da\u00f1o porcentualmente, el efecto\\nde dichas habilidades disminuye a la mitad en\\ncombate (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y se anulan los efectos\\nde habilidades no especiales que le permitir\u00edan\\nsobrevivir con 1 PV a un ataque mortal durante\\nel combate.\\n\\nOtorga Atq., Vel., Def. y Res. +10 a la unidad,\\ninflige 25 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto) y\\nse reduce el da\u00f1o de los ataques enemigos en\\n15 puntos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto).\\n\\nLa unidad puede usar el\u3010Estilo\u3011siguiente:\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015 Estilo Congelar \u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nLa unidad puede atacar a enemigos situados en\\nun radio de 6 casillas a su alrededor y en una\\ncruz de 3 columnas y 3 filas respecto a ella\\nindependientemente de su alcance (el da\u00f1o\\ninfligido por los ataques de la unidad y el da\u00f1o\\nde los ataques del rival se reducen a 0 y el\\nrival no puede activar el efecto Protecci\u00f3n;\\nSombras sufren al menos 1 de da\u00f1o).\\n\\nTras el combate, inflige\u3010Gravedad\u3011,\\n\u3010Aislamiento\u3011y un estado alterado que\\nimpide contratacar a los enemigos en su\\npr\u00f3xima acci\u00f3n y la unidad recibe 1 acci\u00f3n\\nadicional.\\n\\nLa unidad no se puede mover o atacar\\nestructuras, se anulan los efectos que alteran\\nel movimiento tras el combate y el movimiento\\nrestante otorgado por Movilidad se considera 0.\\nLa unidad sufre un contrataque si se cumple\\nuna de las condiciones siguientes: si el rival es\\nuna unidad acorazada con un alcance de 2; si\\nel rival puede contratacar independientemente\\ndel alcance de la unidad; o si el alcance del rival\\nes igual a la distancia entre la unidad y dicho\\nenemigo. El alcance del efecto de esta habilidad\\nse considera 2.\\nEste estilo solo se puede usar una vez por turno.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
+	},
+	{
+		"key": "MSID_H_\u53ef\u6190\u306a\u308b\u591c\u306e\u6756_SKWINFO",
+		"value": "\u3010Estilo\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1001c_legend\\n\u3010Gravedad\u3011\\nMSKW_\u30b0\u30e9\u30d3\u30c6\u30a3_Data_v1001c_legend\\n\u3010Aislamiento\u3011\\nMSKW_\u88dc\u52a9\u4e0d\u53ef_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1001c_legend",
+		"value": "Cambia de Estilo tocando el bot\u00f3n \"Estilo\"\\nen la parte inferior de la pantalla.\\n\\nEl Estilo de una unidad solo se activa cuando\\nesta realiza una acci\u00f3n. El uso de Estilo se\\ndesactiva cuando la unidad se despliega\\ncon Agrupar o cuando esta est\u00e9 equipada\\ncon varias habilidades que tengan un Estilo."
+	},
+	{
+		"key": "MSKW_\u30b0\u30e9\u30d3\u30c6\u30a3_Data_v1001c_legend",
+		"value": "Restringe el movimiento del objetivo\\na 1 casilla en su pr\u00f3xima acci\u00f3n."
+	},
+	{
+		"key": "MSKW_\u88dc\u52a9\u4e0d\u53ef_Data_v1001c_legend",
+		"value": "El objetivo no puede usar ni recibir habilidades\\nde apoyo en su pr\u00f3xima acci\u00f3n. (Estas engloban\\nlas habilidades como Bailar o Cantar y las que\\nanulan las penalizaciones de los aliados, como\\nRestaurar u Orden Imperiosa +)."
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u5973\u795e\u306e\u821e",
@@ -1004,12 +1036,56 @@
 		"value": "$aSi se usa una habilidad de apoyo, la cuenta\\nregresiva de la unidad no cambia.\\n\\nCuando se ejecutan habilidades especiales,\\naumenta el da\u00f1o en una cuant\u00eda equivalente\\nal 70 % del Atq. de la unidad o del rival (la\\nque tenga el valor m\u00e1s alto; calcula el da\u00f1o\\ndel bast\u00f3n tras a\u00f1adir el da\u00f1o de combate).\\n\\nSe reduce en un 40 % el da\u00f1o que inflige\\nel primer ataque del rival (\"primer ataque\"\\nsuele referirse solo al primer golpe; en cambio,\\ncon efectos que otorgan \"la unidad ataca dos\\nveces\", se refiere al primero y al segundo).\\n\\nAl inicio del turno del jugador o del turno del\\nrival, otorga los efectos\u3010Liberaci\u00f3n Atq.\u3011y\\n\u3010Liberaci\u00f3n Vel.\u3011a la unidad y a los aliados\\nsituados en un radio de 2 casillas de la unidad\\nhasta el final del turno."
 	},
 	{
+		"key": "MSID_H_\u696d\u706b\u75be\u98a8\u306e\u62db\u798f_SKWINFO",
+		"value": "\u3010Liberaci\u00f3n Atq.\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1001c_legend\\n\u3010Liberaci\u00f3n Vel.\u3011\\nMSKW_\u901f\u3055\u306e\u89e3\u653e_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1001c_legend_SKWINFO",
+		"value": "\u3010Bonificaci\u00f3n\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u89e3\u653e_Data_v1001c_legend_SKWINFO",
+		"value": "\u3010Bonificaci\u00f3n\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1001c_legend",
+		"value": "El Atq. de la unidad aumenta en una cuant\u00eda\\nequivalente al n\u00famero de efectos de\\n\u3010Bonificaci\u00f3n\u3011activos en la unidad durante\\nel combate +4 (m\u00e1x.: 8; sin contar las\\nbonificaciones a los atributos)."
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u89e3\u653e_Data_v1001c_legend",
+		"value": "La Vel. aumenta durante el combate en una\\ncuant\u00eda equivalente al n\u00famero de efectos de\\n\u3010Bonificaci\u00f3n\u3011activos en la unidad +4\\n(m\u00e1x.: 8; sin contar las bonificaciones a los\\natributos)."
+	},
+	{
+		"key": "MSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1001c_legend",
+		"value": "Comprende todos los efectos que se activan\\n\"hasta el final del turno\" o \"solo ese turno\".\\nIncluye las bonificaciones de habilidades\\ncomo Potenciar o Impulso y los efectos\\npositivos, como movimiento extra o los\\nefectos de habilidades como Predominio."
+	},
+	{
 		"key": "MSID_H_\u53ef\u6190\u306a\u82b1",
 		"value": "$aPermite usar\\n\u3010Movilidad (Dist.; m\u00e1ximo: \uff13, m\u00ednimo: \uff11)\u3011.\\n\\nSi la unidad inicia el ataque, tras el mismo,\\ninflige\u3010Desprotecci\u00f3n\u3011y\u3010Discordia\u3011al rival\\ny a todos los enemigos en un radio de 2\\ncasillas del rival en su pr\u00f3xima acci\u00f3n y aplica\\n\u3010Vena divina: niebla\u3011en la casilla del rival y en\\ntodas las casillas que se encuentren en un radio\\nde 2 de la del rival hasta el final del turno.\\n\\nOtorga Atq., Vel., Def. y Res. +5 a la unidad,\\ninflige 7 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto),\\nse reduce el da\u00f1o de los ataques enemigos en\\n7 puntos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y anula los efectos que\\ninfligen +X a la cuenta regresiva de la unidad\\nen combate. Adem\u00e1s, si la unidad puede realizar\\nun ataque doble al reducirse en 10 puntos la\\ndiferencia de Vel. necesaria para ejecutarlo (sin\\ncontar los ataques dobles que se han garantizado\\no impedido), activa\u3010Ataque incesante 100 %\u3011\\nen combate.\\n\\n\u3010Movilidad (Dist.; m\u00e1ximo: \uff13, m\u00ednimo: \uff11)\u3011\\nDespu\u00e9s de atacar, usar una habilidad de apoyo\\no destruir una estructura, la unidad puede\\nmoverse un n\u00famero de casillas igual a las que\\nhaya entre su posici\u00f3n inicial y final antes\\nde haber actuado (m\u00e1ximo: \uff13;\\nm\u00ednimo: \uff11; si la unidad utiliz\u00f3 una\\nhabilidad de desplazamiento que la haya\\nteletransportado, el n.\u00ba de movimientos\\nrestantes es \uff11 casilla(s)).\\n\\n\u3010Desprotecci\u00f3n\u3011\\nImpide que la unidad sea el objetivo de\\nla habilidad Protecci\u00f3n en su pr\u00f3xima acci\u00f3n.\\n\\n\u3010Discordia\u3011\\nInflige Atq., Vel., Def. y Res. -X a la unidad\\nen combate, donde X equivale a 2 + el n\u00famero\\nde aliados en un radio de dos casillas\\nde la unidad (m\u00e1x.: 5).\\n\\n\u3010Vena divina: niebla\u3011\\nAplica los siguientes efectos a la casilla: inflige\\nAtq., Vel., Def. y Res. -5 al rival y anula las\\nbonificaciones de sus habilidades durante el\\ncombate.\\n\\n\u3010Ataque incesante 100 %\u3011\\nInmediatamente despu\u00e9s de ejecutar un ataque\\ndoble, la unidad realiza otro ataque adicional\\ne inflige un 100 % de su da\u00f1o normal\\n(si la unidad no puede ejecutar un ataque doble,\\neste efecto se activa en el momento en el que\\nel segundo ataque hubiera tenido lugar; este\\nefecto se considera un ataque doble, as\u00ed que\\nlos efectos que reducen el da\u00f1o en combate\\nse siguen aplicando, pero se ignoran los que\\nimpiden los ataques dobles o que se ataque\\ndos veces; solo se aplica el valor m\u00e1s alto;\\nno acumulable)."
 	},
 	{
 		"key": "MSID_H_\u53ef\u6190\u306a\u82b1_NOSKW",
 		"value": "$aPermite usar\\n\u3010Movilidad (Dist.; m\u00e1ximo: \uff13, m\u00ednimo: \uff11)\u3011.\\n\\nSi la unidad inicia el ataque, tras el mismo,\\ninflige\u3010Desprotecci\u00f3n\u3011y\u3010Discordia\u3011al rival\\ny a todos los enemigos en un radio de 2\\ncasillas del rival en su pr\u00f3xima acci\u00f3n y aplica\\n\u3010Vena divina: niebla\u3011en la casilla del rival y en\\ntodas las casillas que se encuentren en un radio\\nde 2 de la del rival hasta el final del turno.\\n\\nOtorga Atq., Vel., Def. y Res. +5 a la unidad,\\ninflige 7 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto),\\nse reduce el da\u00f1o de los ataques enemigos en\\n7 puntos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y anula los efectos que\\ninfligen +X a la cuenta regresiva de la unidad\\nen combate. Adem\u00e1s, si la unidad puede realizar\\nun ataque doble al reducirse en 10 puntos la\\ndiferencia de Vel. necesaria para ejecutarlo (sin\\ncontar los ataques dobles que se han garantizado\\no impedido), activa\u3010Ataque incesante 100 %\u3011\\nen combate."
+	},
+	{
+		"key": "MSID_H_\u53ef\u6190\u306a\u82b1_SKWINFO",
+		"value": "\u3010Movilidad (Dist.; m\u00e1ximo: \uff13, m\u00ednimo: \uff11)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1001c_legend\\n\u3010Desprotecci\u00f3n\u3011\\nMSKW_\u8b77\u3089\u308c\u4e0d\u53ef_Data_v1001c_legend\\n\u3010Discordia\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1001c_legend\\n\u3010Vena divina: niebla\u3011\\nMSKW_\u5929\u8108\u30fb\u7634\u6c17_\u77ed_Data_v1001c_legend\\n\u3010Ataque incesante 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1001c_legend",
+		"value": "Despu\u00e9s de atacar, usar una habilidad de apoyo\\no destruir una estructura, la unidad puede\\nmoverse un n\u00famero de casillas igual a las que\\nhaya entre su posici\u00f3n inicial y final antes\\nde haber actuado (m\u00e1ximo: \uff13;\\nm\u00ednimo: \uff11; si la unidad utiliz\u00f3 una\\nhabilidad de desplazamiento que la haya\\nteletransportado, el n.\u00ba de movimientos\\nrestantes es \uff11 casilla(s))."
+	},
+	{
+		"key": "MSKW_\u8b77\u3089\u308c\u4e0d\u53ef_Data_v1001c_legend",
+		"value": "Impide que la unidad sea el objetivo de\\nla habilidad Protecci\u00f3n en su pr\u00f3xima acci\u00f3n."
+	},
+	{
+		"key": "MSKW_\u4e0d\u548c_\u77ed_Data_v1001c_legend",
+		"value": "Inflige Atq., Vel., Def. y Res. -X a la unidad\\nen combate, donde X equivale a 2 + el n\u00famero\\nde aliados en un radio de dos casillas\\nde la unidad (m\u00e1x.: 5)."
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u7634\u6c17_\u77ed_Data_v1001c_legend",
+		"value": "Aplica los siguientes efectos a la casilla: inflige\\nAtq., Vel., Def. y Res. -5 al rival y anula las\\nbonificaciones de sus habilidades durante el\\ncombate."
 	},
 	{
 		"key": "MSID_H_\u6307\u5c0e1",
@@ -1020,12 +1096,28 @@
 		"value": "$aAl inicio del turno, si el Atq., Vel., Def. o Res.\\nde la unidad es \u2265 al valor de los atributos\\ncorrespondientes de uno o m\u00e1s aliados situados\\nen un radio de 2 casillas de esta -4 (sin contar\\nlos efectos de\u3010Fantasma\u3011), esos aliados obtienen\\nuna bonificaci\u00f3n de\u3010Gran talento\u3011+1 a dichos\\natributos.\\n\\nSi la unidad usa habilidades de potenciar\\natributos o de apoyo de desplazamiento sobre\\nun aliado, y el Atq., Vel., Def. o Res. de la unidad\\nes \u2265 al valor de los atributos correspondientes\\nde dicho aliado -4 (sin contar los efectos\\nde\u3010Fantasma\u3011), ese aliado obtiene una\\nbonificaci\u00f3n de\u3010Gran talento\u3011+1 a dichos\\natributos (si la unidad usa una habilidad\\nde apoyo con bast\u00f3n, el valor de los atributos\\nse determina tras utilizar dicha habilidad).\\n\\n(Esta habilidad otorga un m\u00e1ximo\\nde\u3010Gran talento\u3011+3)."
 	},
 	{
+		"key": "MSID_H_\u6307\u5c0e1_SKWINFO",
+		"value": "\u3010Fantasma\u3011\\nMSKW_\u865a\u52e2_Data_v1001c_legend\\n\u3010Gran talento\u3011\\nMSKW_\u5927\u5668_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u865a\u52e2_Data_v1001c_legend",
+		"value": "Si el efecto de una habilidad compara uno\\no m\u00e1s atributos de esta unidad con los de\\notra, esta unidad recibe +X en dichos\\natributos a efectos del c\u00e1lculo."
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1001c_legend",
+		"value": "A\u00f1ade el valor de Gran talento (+X) a los\\natributos especificados (hasta el final de la\\nbatalla; el valor m\u00e1ximo de X est\u00e1 determinado\\npor el valor de cada uno de los atributos,\\ncon un l\u00edmite de 99, calculando cada atributo\\npor separado, y no puede superar el valor\\nm\u00e1ximo definido en cada habilidad; las mejoras\\nde los atributos no cuentan como efectos\\nde bonificaci\u00f3n)."
+	},
+	{
 		"key": "MSID_H_\u6307\u5c0e2",
 		"value": "$aAl inicio del turno, si el Atq., Vel., Def. o Res.\\nde la unidad es \u2265 al valor de los atributos\\ncorrespondientes de uno o m\u00e1s aliados situados\\nen un radio de 2 casillas de esta -7 (sin contar\\nlos efectos de\u3010Fantasma\u3011, esos aliados obtienen\\nuna bonificaci\u00f3n de\u3010Gran talento\u3011+2 a dichos\\natributos.\\n\\nSi la unidad usa habilidades de potenciar\\natributos o de apoyo de desplazamiento sobre\\nun aliado, y el Atq., Vel., Def. o Res. de la unidad\\nes \u2265 al valor de los atributos correspondientes\\nde dicho aliado -7 (sin contar los efectos\\nde\u3010Fantasma\u3011), ese aliado obtiene una\\nbonificaci\u00f3n de\u3010Gran talento\u3011+2 a dichos\\natributos (si la unidad usa una habilidad\\nde apoyo con bast\u00f3n, el valor de los atributos\\nse determina tras utilizar dicha habilidad).\\n\\n(Esta habilidad otorga un m\u00e1ximo\\nde\u3010Gran talento\u3011+6).\\n\\n\u3010Fantasma\u3011\\nSi el efecto de una habilidad compara uno\\no m\u00e1s atributos de esta unidad con los de\\notra, esta unidad recibe +X en dichos\\natributos a efectos del c\u00e1lculo.\\n\\n\u3010Gran talento\u3011\\nA\u00f1ade el valor de Gran talento (+X) a los\\natributos especificados (hasta el final de la\\nbatalla; el valor m\u00e1ximo de X est\u00e1 determinado\\npor el valor de cada uno de los atributos,\\ncon un l\u00edmite de 99, calculando cada atributo\\npor separado, y no puede superar el valor\\nm\u00e1ximo definido en cada habilidad; las mejoras\\nde los atributos no cuentan como efectos\\nde bonificaci\u00f3n)."
 	},
 	{
 		"key": "MSID_H_\u6307\u5c0e2_NOSKW",
 		"value": "$aAl inicio del turno, si el Atq., Vel., Def. o Res.\\nde la unidad es \u2265 al valor de los atributos\\ncorrespondientes de uno o m\u00e1s aliados situados\\nen un radio de 2 casillas de esta -7 (sin contar\\nlos efectos de\u3010Fantasma\u3011, esos aliados obtienen\\nuna bonificaci\u00f3n de\u3010Gran talento\u3011+2 a dichos\\natributos.\\n\\nSi la unidad usa habilidades de potenciar\\natributos o de apoyo de desplazamiento sobre\\nun aliado, y el Atq., Vel., Def. o Res. de la unidad\\nes \u2265 al valor de los atributos correspondientes\\nde dicho aliado -7 (sin contar los efectos\\nde\u3010Fantasma\u3011), ese aliado obtiene una\\nbonificaci\u00f3n de\u3010Gran talento\u3011+2 a dichos\\natributos (si la unidad usa una habilidad\\nde apoyo con bast\u00f3n, el valor de los atributos\\nse determina tras utilizar dicha habilidad).\\n\\n(Esta habilidad otorga un m\u00e1ximo\\nde\u3010Gran talento\u3011+6)."
+	},
+	{
+		"key": "MSID_H_\u6307\u5c0e2_SKWINFO",
+		"value": "\u3010Fantasma\u3011\\nMSKW_\u865a\u52e2_Data_v1001c_legend\\n\u3010Gran talento\u3011\\nMSKW_\u5927\u5668_Data_v1001c_legend"
 	},
 	{
 		"key": "MSID_H_\u6307\u5c0e3",
@@ -1036,12 +1128,20 @@
 		"value": "$aAl inicio del turno, si el Atq., Vel., Def. o Res.\\nde la unidad es \u2265 al valor de los atributos\\ncorrespondientes de uno o m\u00e1s aliados situados\\nen un radio de 2 casillas de esta -10 (sin contar\\nlos efectos de\u3010Fantasma\u3011, esos aliados obtienen\\nuna bonificaci\u00f3n de\u3010Gran talento\u3011+3 a dichos\\natributos.\\n\\nSi la unidad usa habilidades de potenciar\\natributos o de apoyo de desplazamiento sobre\\nun aliado, y el Atq., Vel., Def. o Res. de la unidad\\nes \u2265 al valor de los atributos correspondientes\\nde dicho aliado -10 (sin contar los efectos\\nde\u3010Fantasma\u3011), ese aliado obtiene una\\nbonificaci\u00f3n de\u3010Gran talento\u3011+3 a dichos\\natributos (si la unidad usa una habilidad\\nde apoyo con bast\u00f3n, el valor de los atributos\\nse determina tras utilizar dicha habilidad).\\n\\n(Esta habilidad otorga un m\u00e1ximo\\nde\u3010Gran talento\u3011+9)."
 	},
 	{
+		"key": "MSID_H_\u6307\u5c0e3_SKWINFO",
+		"value": "\u3010Fantasma\u3011\\nMSKW_\u865a\u52e2_Data_v1001c_legend\\n\u3010Gran talento\u3011\\nMSKW_\u5927\u5668_Data_v1001c_legend"
+	},
+	{
 		"key": "MSID_H_\u6307\u5c0e4",
 		"value": "$aAl inicio del turno, si el Atq., Vel., Def. o Res.\\nde la unidad es \u2265 al valor de los atributos\\ncorrespondientes de uno o m\u00e1s aliados situados\\nen un radio de 2 casillas de esta -10 (sin contar\\nlos efectos de\u3010Fantasma\u3011), esos aliados obtienen\\nuna bonificaci\u00f3n de\u3010Gran talento\u3011+3 a dichos\\natributos.\\n\\nSi la unidad usa habilidades de potenciar\\natributos o de apoyo de desplazamiento sobre\\nun aliado, y el Atq., Vel., Def. o Res. de la unidad\\nes \u2265 al valor de los atributos correspondientes\\nde dicho aliado -10 (sin contar los efectos\\nde\u3010Fantasma\u3011), ese aliado obtiene una\\nbonificaci\u00f3n de\u3010Gran talento\u3011+3 a dichos\\natributos (si la unidad usa una habilidad\\nde apoyo con bast\u00f3n, el valor de los atributos\\nse determina tras utilizar dicha habilidad).\\n\\nLa unidad obtiene Atq., Vel., Def. y Res. +X\\n\u2014donde X equivale al valor m\u00e1ximo\\nde\u3010Gran talento\u3011de los aliados en el mapa\\n(m\u00e1x.: 9; cada mejora se aplica por separado)\u2014,\\ninflige 5 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto)\\ny se reduce en 5 puntos el da\u00f1o que inflige\\nel primer ataque del enemigo en combate\\n(\"primer ataque\" suele referirse solo al primer\\ngolpe; en cambio, con efectos que otorgan\\n\"la unidad ataca 2 veces\", se refiere al primero\\ny al segundo).\\n\\n(Esta habilidad otorga un m\u00e1ximo\\nde\u3010Gran talento\u3011+9).\\n\\n\u3010Fantasma\u3011\\nSi el efecto de una habilidad compara uno\\no m\u00e1s atributos de esta unidad con los de\\notra, esta unidad recibe +X en dichos\\natributos a efectos del c\u00e1lculo.\\n\\n\u3010Gran talento\u3011\\nA\u00f1ade el valor de Gran talento (+X) a los\\natributos especificados (hasta el final de la\\nbatalla; el valor m\u00e1ximo de X est\u00e1 determinado\\npor el valor de cada uno de los atributos,\\ncon un l\u00edmite de 99, calculando cada atributo\\npor separado, y no puede superar el valor\\nm\u00e1ximo definido en cada habilidad; las mejoras\\nde los atributos no cuentan como efectos\\nde bonificaci\u00f3n)."
 	},
 	{
 		"key": "MSID_H_\u6307\u5c0e4_NOSKW",
 		"value": "$aAl inicio del turno, si el Atq., Vel., Def. o Res.\\nde la unidad es \u2265 al valor de los atributos\\ncorrespondientes de uno o m\u00e1s aliados situados\\nen un radio de 2 casillas de esta -10 (sin contar\\nlos efectos de\u3010Fantasma\u3011), esos aliados obtienen\\nuna bonificaci\u00f3n de\u3010Gran talento\u3011+3 a dichos\\natributos.\\n\\nSi la unidad usa habilidades de potenciar\\natributos o de apoyo de desplazamiento sobre\\nun aliado, y el Atq., Vel., Def. o Res. de la unidad\\nes \u2265 al valor de los atributos correspondientes\\nde dicho aliado -10 (sin contar los efectos\\nde\u3010Fantasma\u3011), ese aliado obtiene una\\nbonificaci\u00f3n de\u3010Gran talento\u3011+3 a dichos\\natributos (si la unidad usa una habilidad\\nde apoyo con bast\u00f3n, el valor de los atributos\\nse determina tras utilizar dicha habilidad).\\n\\nLa unidad obtiene Atq., Vel., Def. y Res. +X\\n\u2014donde X equivale al valor m\u00e1ximo\\nde\u3010Gran talento\u3011de los aliados en el mapa\\n(m\u00e1x.: 9; cada mejora se aplica por separado)\u2014,\\ninflige 5 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto)\\ny se reduce en 5 puntos el da\u00f1o que inflige\\nel primer ataque del enemigo en combate\\n(\"primer ataque\" suele referirse solo al primer\\ngolpe; en cambio, con efectos que otorgan\\n\"la unidad ataca 2 veces\", se refiere al primero\\ny al segundo).\\n\\n(Esta habilidad otorga un m\u00e1ximo\\nde\u3010Gran talento\u3011+9)."
+	},
+	{
+		"key": "MSID_H_\u6307\u5c0e4_SKWINFO",
+		"value": "\u3010Fantasma\u3011\\nMSKW_\u865a\u52e2_Data_v1001c_legend\\n\u3010Gran talento\u3011\\nMSKW_\u5927\u5668_Data_v1001c_legend"
 	},
 	{
 		"key": "MSID_H_\u7d0b\u7ae0\u30d9\u30ec\u30c8",

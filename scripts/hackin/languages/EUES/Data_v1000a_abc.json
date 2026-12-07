@@ -848,6 +848,14 @@
 		"value": "$aAl inicio de los turnos del 2 al 5, otorga\\nlos efectos\u3010Estilo Alcance: 2\u3011y \"la unidad\\nno se ver\u00e1 ralentizada por los efectos del\\nterreno (no se aplica a casillas infranqueables)\"\\nal capit\u00e1n hasta el final del turno."
 	},
 	{
+		"key": "MID_REALTIME_PVP_SKILL_H_\u79fb\u98a8\u6613\u4fd7_SKWINFO",
+		"value": "\u3010Estilo Alcance: 2\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb\u30fb\u5c04\u7a0b2_\u77ed_Data_v1000a_abc"
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb\u30fb\u5c04\u7a0b2_\u77ed_Data_v1000a_abc",
+		"value": "La unidad puede usar el estilo siguiente:\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015 Estilo Alcance: 2 \u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nLa unidad puede atacar a enemigos situados\\na 2 casillas respecto a ella (no puede atacar\\na rivales adyacentes).\\n\\nNo podr\u00e1 desplazarse por un radio de 2 casillas\\ndel rival que ha activado el efecto Muro\\n(sin efecto frente a la habilidad Pasar).\\nLa unidad sufre un contrataque si se cumple\\nuna de las condiciones siguientes: el rival\\nes una unidad acorazada con un alcance de 1,\\nel rival puede contratacar independientemente\\ndel alcance de la unidad o su alcance es igual\\na la distancia entre la unidad y dicho enemigo.\\nSe anulan los efectos que alteran el movimiento\\ntras el combate. El alcance del efecto de esta\\nhabilidad se considera 1. Solo se puede usar\\neste estilo si la unidad tiene un alcance de 1.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nEste estilo se desactiva si la unidad tiene\\notro estilo.\\nTras el enfrentamiento en el que se haya usado\\neste estilo, se elimina el estado.\\n\\nCambia de estilo tocando el bot\u00f3n \"Estilo\" en\\nla parte inferior de la pantalla. El estilo de una\\nunidad solo se activa cuando esta act\u00faa."
+	},
+	{
 		"key": "MSID_\u7b2c101\u8ff7\u5bae\u306e\u8987\u80051",
 		"value": "As del asalto CW 1"
 	},
@@ -1004,12 +1012,32 @@
 		"value": "$aSi una habilidad compara el atributo de Res\\nde esta unidad con el de otra, esta unidad\\nrecibe Res + 5 a efectos del c\u00e1lculo.\\n\\nAl inicio del turno del jugador o del turno del rival,\\nla unidad y los aliados situados en un radio de\\n2 casillas de esta obtienen, hasta el final de dicho\\nturno, los efectos\u3010Empat\u00eda\u3011,\u3010Burbuja barrera\u3011\\ny \"anula las bonificaciones de eficacia contra\\nlas unidades a\u00e9reas\".\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 10 en\\ncombate. Si la habilidad especial del rival puede\\nactivarse al atacar este, y si la Res de la unidad\\nes \u2265 a la Res del rival + 5, inflige + 1 a la cuenta\\natr\u00e1s del rival antes de su primer ataque durante\\nel enfrentamiento (no puede superar el valor\\nm\u00e1ximo de la cuenta atr\u00e1s del enemigo)."
 	},
 	{
+		"key": "MSID_H_\u7d2b\u7fe0\u306e\u30d6\u30ec\u30b9R_SKWINFO",
+		"value": "\u3010Empat\u00eda\u3011\\nMSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1000a_abc\\n\u3010Burbuja barrera\u3011\\nMSKW_\u6575\u30ef\u30fc\u30d7\u6291\u5236_Data_v1000a_abc"
+	},
+	{
+		"key": "MSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1000a_abc",
+		"value": "El Ata, Vel, Def y Res de la unidad aumentan\\nen una cuant\u00eda equivalente al n\u00famero de tipos\\nde efectos de bonificaci\u00f3n y penalizaci\u00f3n\\nactivos en el batall\u00f3n del jugador y del rival en\\ncombate (m\u00e1x.: 7; sin contar las bonificaciones\\ny las penalizaciones a los atributos)."
+	},
+	{
+		"key": "MSKW_\u6575\u30ef\u30fc\u30d7\u6291\u5236_Data_v1000a_abc",
+		"value": "Los enemigos no podr\u00e1n entrar en casillas que\\nest\u00e9n en un radio de 4 casillas de la unidad.\\n(Sin efecto frente a la habilidad Pasar y no\\nafecta al teletransporte de estructuras como\\ncampos y fortalezas de dominios rivales.)"
+	},
+	{
 		"key": "MSID_H_\u5b89\u304f\u306a\u3044\u66f2\u5200R",
 		"value": "$aAl inicio del turno del jugador o del turno del rival,\\nla unidad y los aliados situados en un radio de\\n2 casillas de esta obtienen, hasta el final de dicho\\nturno, Ata y Vel + 6 y los efectos\u3010Esquivar\u3011\\ny \"se anulan las bonificaciones del enemigo\\nen combate\".\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 10\\ny - 2 a su cuenta atr\u00e1s antes del primer ataque\\ndel rival durante el enfrentamiento.\\n\\n\u3010Esquivar\u3011\\nSi supera la Vel del enemigo en 1 punto o m\u00e1s,\\nreduce en un X % el da\u00f1o de las habilidades\\nespeciales con \u00e1rea de efecto (sin contar\\nlas efectuadas por Sombras) y el da\u00f1o de los\\nataques en combate, donde X equivale a la\\ndiferencia de atributos \u00d7 4 (hasta un m\u00e1ximo\\ndel 40 %)."
 	},
 	{
 		"key": "MSID_H_\u5b89\u304f\u306a\u3044\u66f2\u5200R_NOSKW",
 		"value": "$aAl inicio del turno del jugador o del turno del rival,\\nla unidad y los aliados situados en un radio de\\n2 casillas de esta obtienen, hasta el final de dicho\\nturno, Ata y Vel + 6 y los efectos\u3010Esquivar\u3011\\ny \"se anulan las bonificaciones del enemigo\\nen combate\".\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 10\\ny - 2 a su cuenta atr\u00e1s antes del primer ataque\\ndel rival durante el enfrentamiento."
+	},
+	{
+		"key": "MSID_H_\u5b89\u304f\u306a\u3044\u66f2\u5200R_SKWINFO",
+		"value": "\u3010Esquivar\u3011\\nMSKW_\u56de\u907f_\u77ed_Data_v1000a_abc"
+	},
+	{
+		"key": "MSKW_\u56de\u907f_\u77ed_Data_v1000a_abc",
+		"value": "Si supera la Vel del enemigo en 1 punto o m\u00e1s,\\nreduce en un X % el da\u00f1o de las habilidades\\nespeciales con \u00e1rea de efecto (sin contar\\nlas efectuadas por Sombras) y el da\u00f1o de los\\nataques en combate, donde X equivale a la\\ndiferencia de atributos \u00d7 4 (hasta un m\u00e1ximo\\ndel 40 %)."
 	},
 	{
 		"key": "MSID_H_\u9b54\u7363\u306e\u66f8R",
@@ -1032,6 +1060,14 @@
 		"value": "$aFacilita la ejecuci\u00f3n de habilidades especiales:\\n- 1 a la cuenta atr\u00e1s.\\n\\nAl inicio del turno del jugador o del turno del rival,\\nla unidad y los aliados situados en un radio de\\n2 casillas de esta obtienen, hasta el final de dicho\\nturno, Ata y Def + 6 y los efectos\u3010Muro\u3011y\\n\"la unidad obtiene - 1 a la cuenta atr\u00e1s por cada\\nataque en combate (solo se aplica el valor m\u00e1s\\nalto; no acumulable)\".\\n\\nLa unidad obtiene Ata, Def y Res + 16, inflige\\n25 puntos de da\u00f1o adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto), se\\nreduce en 15 puntos el da\u00f1o de los ataques\\nenemigos (incluso al ocasionar da\u00f1o con una\\nhabilidad especial con \u00e1rea de efecto; sin contar\\nlas efectuadas por Sombras), se reduce en\\n15 puntos adicionales el da\u00f1o de las habilidades\\nespeciales del rival (incluso al ocasionar da\u00f1o\\ncon una habilidad especial con \u00e1rea de efecto;\\nsin contar las efectuadas por Sombras) y,\\nsi el rival cuenta con habilidades que no sean\\nespeciales y que reduzcan el da\u00f1o\\nporcentualmente, el efecto de dichas habilidades\\ndisminuye a la mitad durante el enfrentamiento\\n(sin contar las habilidades especiales con \u00e1rea\\nde efecto). Adem\u00e1s, si la Def de la unidad supera\\nla Def del rival, o si el n\u00famero de aliados\\nen un radio de 3 columnas y 3 filas respecto\\na la unidad es \u2265 2, la unidad ataca 2 veces\\nen combate."
 	},
 	{
+		"key": "MSID_H_\u958b\u304b\u308c\u3057\u6551\u4e16\u306e\u5263_SKWINFO",
+		"value": "\u3010Muro\u3011\\nMSKW_\u9632\u58c1_\u77ed_Data_v1000a_abc"
+	},
+	{
+		"key": "MSKW_\u9632\u58c1_\u77ed_Data_v1000a_abc",
+		"value": "Los enemigos con un alcance de 1 no se podr\u00e1n\\ndesplazar por las casillas adyacentes a la unidad\\n(sin efecto frente a la habilidad Pasar). Los\\nenemigos con un alcance de 2 no se podr\u00e1n\\ndesplazar por un radio de dos casillas de la\\nunidad (sin efecto frente a la habilidad Pasar)."
+	},
+	{
 		"key": "MSID_H_\u7cbe\u7dfb\u306a\u308b\u89b3\u5bdf\u773c\u306e\u5f13",
 		"value": "Facilita la ejecuci\u00f3n de habilidades especiales: - 1\\na la cuenta atr\u00e1s. Eficaz contra unidades a\u00e9reas.\\n\\nLos enemigos situados en una cruz de 3 columnas\\ny 3 filas respecto a la unidad sufren Ata, Vel, Def\\ny Res - 5, as\u00ed como 10 puntos de da\u00f1o adicionales\\nen combate (sin contar las habilidades especiales\\ncon \u00e1rea de efecto). Adem\u00e1s, si cuentan con\\nhabilidades que no sean especiales y que\\nreduzcan el da\u00f1o porcentualmente, el efecto\\nde dichas habilidades disminuye a la mitad\\n(sin contar las habilidades especiales con \u00e1rea\\nde efecto).\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 10, inflige\\n25 puntos de da\u00f1o adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto),\\nse reduce en 15 puntos el da\u00f1o de los ataques\\nenemigos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y la unidad obtiene - 1\\na la cuenta atr\u00e1s antes de su primer ataque\\ndurante el enfrentamiento."
 	},
@@ -1044,12 +1080,36 @@
 		"value": "$aFacilita la ejecuci\u00f3n de habilidades especiales:\\n- 1 a la cuenta atr\u00e1s.\\n\\nAl inicio del turno, y hasta que concluya su\\npr\u00f3xima acci\u00f3n, los enemigos m\u00e1s cercanos a la\\nunidad y los situados en un radio de 2 casillas\\nde estos sufren Vel y Res - 7, as\u00ed como los\\nefectos\u3010P\u00e1nico\u3011y\u3010Discordia\u3011, tras actuar\\nla unidad (si usa Movilidad, despu\u00e9s de haberla\\nusado ya).\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 15, inflige\\n25 puntos de da\u00f1o adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto), se\\nreduce en 15 puntos el da\u00f1o de los ataques\\nenemigos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y, si el rival cuenta con\\nhabilidades que no sean especiales y que\\nreduzcan el da\u00f1o porcentualmente, el efecto\\nde dichas habilidades disminuye a la mitad\\nen combate (sin contar las habilidades especiales\\ncon \u00e1rea de efecto)."
 	},
 	{
+		"key": "MSID_H_\u30b9\u30c8\u30a5\u30f3\u30b0\u306e\u795e\u79d8_SKWINFO",
+		"value": "\u3010P\u00e1nico\u3011\\nMSKW_\u30d1\u30cb\u30c3\u30af_\u77ed_Data_v1000a_abc\\n\u3010Discordia\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1000a_abc"
+	},
+	{
+		"key": "MSKW_\u30d1\u30cb\u30c3\u30af_\u77ed_Data_v1000a_abc",
+		"value": "Convierte las bonificaciones de la unidad\\nen penalizaciones."
+	},
+	{
+		"key": "MSKW_\u4e0d\u548c_\u77ed_Data_v1000a_abc",
+		"value": "Inflige Ata, Vel, Def y Res - X a la unidad\\nen combate, donde X equivale a 2 + el n\u00famero\\nde aliados situados en un radio de dos casillas\\nde la unidad (hasta un m\u00e1ximo de 5)."
+	},
+	{
 		"key": "MSID_H_\u6ec5\u3073\u306e\u51ac",
 		"value": "$aFacilita la ejecuci\u00f3n de habilidades especiales:\\n- 1 a la cuenta atr\u00e1s.\\n\\nAl inicio del turno del rival (excepto en Peones\\nde Loki), si no hay ninguna\u3010Vena divina: hielo\u3011\\naplicada por la unidad o los aliados, aplica,\\ndurante 1 turno,\u3010Vena divina: hielo\u3011a las casillas\\nsituadas a 2 casillas de distancia de los rivales\\nque tengan menos Def de entre los m\u00e1s cercanos\\na la unidad (sin contar las casillas ocupadas por\\nun rival, el terreno que se pueda destruir que\\nno sea Vena divina y las casillas de teletransporte\\nde dominios rivales).\\n\\nLos enemigos situados en una cruz de 5 columnas\\ny 5 filas respecto a la unidad sufren Ata, Vel, Def\\ny Res - 5, se anulan los efectos que garantizan\\nun ataque doble de dichos enemigos, aumenta\\nen X la diferencia de Vel necesaria para que estos\\nejecuten un ataque doble y se reduce en X la\\ndiferencia de Vel necesaria para que lo haga el\\nobjetivo de dichos enemigos en combate (si la\\nDef del objetivo supera la del rival, X = 10 + la\\ndiferencia de atributos de Def \u00d7 2; de lo\\ncontrario, X = 10).\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 10, inflige\\n25 puntos de da\u00f1o adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto), se\\nreduce en 15 puntos el da\u00f1o de los ataques\\nenemigos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y se anulan los efectos que\\nimpiden que la unidad ejecute un ataque doble\\ndurante el enfrentamiento. Si la unidad puede\\nrealizar un ataque doble al reducirse en\\n10 puntos la diferencia de Vel necesaria\\npara ejecutarlo (sin contar los ataques\\ndobles que se han garantizado o impedido),\\nactiva\u3010Ataque incesante 100 %\u3011en combate.\\n\\n\u3010Vena divina: hielo\u3011\\nAplica los siguientes estados a la casilla:\\nlos rivales tratan la casilla como infranqueable\\nmientras el estado permanezca activo, pero\\neste se puede destruir (tiene 1 PV). Los aliados\\npueden moverse a la casilla y ocuparla. Si un\\naliado ocupa una casilla con el estado Vena\\ndivina: hielo, los ataques cuyo objetivo sea dicha\\ncasilla da\u00f1ar\u00e1n al aliado en lugar de destruir\\nla Vena divina: hielo. (No se activa en Peones\\nde Loki.)\\n\\n\u3010Ataque incesante 100 %\u3011\\nInmediatamente despu\u00e9s de ejecutar un ataque\\ndoble, la unidad realiza otro ataque adicional\\ne inflige un 100 % de su da\u00f1o normal\\n(si la unidad no puede ejecutar un ataque doble,\\neste efecto se activa en el momento en el que\\nel segundo ataque hubiera tenido lugar; este\\nefecto se considera un ataque doble, as\u00ed que\\nlos efectos que reducen el da\u00f1o en combate\\nse siguen aplicando, pero se ignoran los que\\nimpiden los ataques dobles o que se ataque\\ndos veces; solo se aplica el valor m\u00e1s alto;\\nno acumulable)."
 	},
 	{
 		"key": "MSID_H_\u6ec5\u3073\u306e\u51ac_NOSKW",
 		"value": "$aFacilita la ejecuci\u00f3n de habilidades especiales:\\n- 1 a la cuenta atr\u00e1s.\\n\\nAl inicio del turno del rival (excepto en Peones\\nde Loki), si no hay ninguna\u3010Vena divina: hielo\u3011\\naplicada por la unidad o los aliados, aplica,\\ndurante 1 turno,\u3010Vena divina: hielo\u3011a las casillas\\nsituadas a 2 casillas de distancia de los rivales\\nque tengan menos Def de entre los m\u00e1s cercanos\\na la unidad (sin contar las casillas ocupadas por\\nun rival, el terreno que se pueda destruir que\\nno sea Vena divina y las casillas de teletransporte\\nde dominios rivales).\\n\\nLos enemigos situados en una cruz de 5 columnas\\ny 5 filas respecto a la unidad sufren Ata, Vel, Def\\ny Res - 5, se anulan los efectos que garantizan\\nun ataque doble de dichos enemigos, aumenta\\nen X la diferencia de Vel necesaria para que estos\\nejecuten un ataque doble y se reduce en X la\\ndiferencia de Vel necesaria para que lo haga el\\nobjetivo de dichos enemigos en combate (si la\\nDef del objetivo supera la del rival, X = 10 + la\\ndiferencia de atributos de Def \u00d7 2; de lo\\ncontrario, X = 10).\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 10, inflige\\n25 puntos de da\u00f1o adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto), se\\nreduce en 15 puntos el da\u00f1o de los ataques\\nenemigos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y se anulan los efectos que\\nimpiden que la unidad ejecute un ataque doble\\ndurante el enfrentamiento. Si la unidad puede\\nrealizar un ataque doble al reducirse en\\n10 puntos la diferencia de Vel necesaria\\npara ejecutarlo (sin contar los ataques\\ndobles que se han garantizado o impedido),\\nactiva\u3010Ataque incesante 100 %\u3011en combate."
+	},
+	{
+		"key": "MSID_H_\u6ec5\u3073\u306e\u51ac_SKWINFO",
+		"value": "\u3010Vena divina: hielo\u3011\\nMSKW_\u5929\u8108\u30fb\u6c37_\u77ed_Data_v1000a_abc\\n\u3010Ataque incesante 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1000a_abc"
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u6c37_\u77ed_Data_v1000a_abc",
+		"value": "Aplica los siguientes estados a la casilla:\\nlos rivales tratan la casilla como infranqueable\\nmientras el estado permanezca activo, pero\\neste se puede destruir (tiene 1 PV). Los aliados\\npueden moverse a la casilla y ocuparla. Si un\\naliado ocupa una casilla con el estado Vena\\ndivina: hielo, los ataques cuyo objetivo sea dicha\\ncasilla da\u00f1ar\u00e1n al aliado en lugar de destruir\\nla Vena divina: hielo. (No se activa en Peones\\nde Loki.)"
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1000a_abc",
+		"value": "Inmediatamente despu\u00e9s de ejecutar un ataque\\ndoble, la unidad realiza otro ataque adicional\\ne inflige un 100 % de su da\u00f1o normal\\n(si la unidad no puede ejecutar un ataque doble,\\neste efecto se activa en el momento en el que\\nel segundo ataque hubiera tenido lugar; este\\nefecto se considera un ataque doble, as\u00ed que\\nlos efectos que reducen el da\u00f1o en combate\\nse siguen aplicando, pero se ignoran los que\\nimpiden los ataques dobles o que se ataque\\ndos veces; solo se aplica el valor m\u00e1s alto;\\nno acumulable)."
 	},
 	{
 		"key": "MSID_H_\u6df7\u6226\u306e\u65a7",
@@ -1076,12 +1136,40 @@
 		"value": "$aCuando se ejecuta la habilidad especial,\\nla unidad aumenta el da\u00f1o en una cuant\u00eda\\nequivalente al 80 % de su Def + el valor\\nde la bonificaci\u00f3n de\u3010Gran talento\u3011a su Def.\\n\\nSe reduce en un 40 % el da\u00f1o de los ataques\\nenemigos en combate (sin contar las habilidades\\nespeciales con \u00e1rea de efecto).\\n\\nPermite usar\u3010Movilidad (Dist. +1; M\u00e1ximo: \uff14)\u3011.\\nPermite contratacar independientemente\\nde lo lejos que est\u00e9 el enemigo.\\n\\nAl inicio del turno, la unidad obtiene el\\nefecto\u3010Galope\u3011y, adem\u00e1s, la unidad y los aliados\\nsituados en una cruz de 3 columnas y 3 filas\\nrespecto a esta obtienen una bonificaci\u00f3n\\nde\u3010Gran talento\u3011: + 2 a su Ata, Def y Res.\\n\\nAplica, al inicio del turno del enemigo,\\n\u3010Vena divina: piedra\u3011en la casilla de la unidad\\ny en las situadas en un radio de 2 casillas\\nde esta durante 1 turno.\\n\\nTras el enfrentamiento, si se ha activado\\nla habilidad especial de la unidad, la unidad\\ny los aliados situados en una cruz de 3 columnas\\ny 3 filas respecto a esta obtienen una\\nbonificaci\u00f3n de\u3010Gran talento\u3011: + 4 a su Ata,\\nDef y Res.\\n\\n(Esta habilidad otorga una bonificaci\u00f3n m\u00e1xima\\nde\u3010Gran talento\u3011: + 20 a la unidad y + 10 a los\\naliados.)"
 	},
 	{
+		"key": "MSID_H_\u771f\u738b\u5668_SKWINFO",
+		"value": "\u3010Gran talento\u3011\\nMSKW_\u5927\u5668_Data_v1000a_abc\\n\u3010Movilidad (Dist. +1; M\u00e1ximo: \uff14)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\u88dc\u8db3\u77ed_\uff14_Data_v1000a_abc\\n\u3010Galope\u3011\\nMSKW_\u8fc5\u8d70_Data_v1000a_abc\\n\u3010Vena divina: piedra\u3011\\nMSKW_\u5929\u8108\u30fb\u8b77_\u77ed_Data_v1000a_abc"
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1000a_abc",
+		"value": "A\u00f1ade el valor de Gran talento (+ X) a los\\natributos especificados (hasta el final de la\\nbatalla; el valor m\u00e1ximo de X est\u00e1 determinado\\npor el valor de cada uno de los atributos,\\ncon un l\u00edmite de 99, calculando cada atributo\\npor separado, y no puede superar el valor\\nm\u00e1ximo definido en cada habilidad; las mejoras\\nde los atributos no cuentan como efectos\\nde bonificaci\u00f3n)."
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\u88dc\u8db3\u77ed_\uff14_Data_v1000a_abc",
+		"value": "Despu\u00e9s de atacar, usar una habilidad de apoyo\\no destruir una estructura, la unidad puede\\nmoverse un n\u00famero de casillas igual a las que\\nhubiera entre su posici\u00f3n inicial y final antes\\nde realizar dicha acci\u00f3n + 1 (m\u00e1x.: \uff14)."
+	},
+	{
+		"key": "MSKW_\u8fc5\u8d70_Data_v1000a_abc",
+		"value": "La unidad podr\u00e1 moverse dos casillas m\u00e1s\\n(solo ese turno; solo se aplica el valor m\u00e1s alto;\\nno acumulable)."
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u8b77_\u77ed_Data_v1000a_abc",
+		"value": "Aplica los siguientes efectos a las casillas de la\\nunidad y de los aliados: Def y Res + 6 durante el\\ncombate, reduce en 10 el da\u00f1o de las habilidades\\nespeciales de los rivales en combate (sin contar\\nlas habilidades especiales con \u00e1rea de efecto)\\ny en un 50 % el de las habilidades especiales\\ncon \u00e1rea de efecto (sin contar las efectuadas\\npor Sombras)."
+	},
+	{
 		"key": "MSID_H_\u7406\u8def",
 		"value": "$aCuando se ejecuta la habilidad especial,\\nla unidad aumenta el da\u00f1o en una cuant\u00eda\\nequivalente al X % de su Ata (si el rival tiene\\nalg\u00fan efecto de\u3010Penalizaci\u00f3n\u3011activo, X = 80;\\nde lo contario, X = 70).\\n\\nSi la unidad inicia el ataque, se reduce en\\nun 40 % el da\u00f1o de los ataques enemigos\\nen combate (sin contar las habilidades especiales\\ncon \u00e1rea de efecto). Adem\u00e1s, si el rival tiene\\nalg\u00fan efecto de\u3010Penalizaci\u00f3n\u3011activo, la unidad\\nobtiene - 1 a la cuenta atr\u00e1s antes de su primer\\nataque durante el enfrentamiento.\\n\\n\u3010Penalizaci\u00f3n\u3011\\nComprende todos los efectos que se infligen\\n\"al rival en su pr\u00f3xima acci\u00f3n\". Incluye las\\npenalizaciones de habilidades como P\u00e1nico\\no Reducir y los efectos negativos, como\\nlas restricciones de desplazamiento o de\\ncontrataque y los efectos de habilidades\\ncomo Triadepto o Cancelar."
 	},
 	{
 		"key": "MSID_H_\u7406\u8def_NOSKW",
 		"value": "$aCuando se ejecuta la habilidad especial,\\nla unidad aumenta el da\u00f1o en una cuant\u00eda\\nequivalente al X % de su Ata (si el rival tiene\\nalg\u00fan efecto de\u3010Penalizaci\u00f3n\u3011activo, X = 80;\\nde lo contario, X = 70).\\n\\nSi la unidad inicia el ataque, se reduce en\\nun 40 % el da\u00f1o de los ataques enemigos\\nen combate (sin contar las habilidades especiales\\ncon \u00e1rea de efecto). Adem\u00e1s, si el rival tiene\\nalg\u00fan efecto de\u3010Penalizaci\u00f3n\u3011activo, la unidad\\nobtiene - 1 a la cuenta atr\u00e1s antes de su primer\\nataque durante el enfrentamiento."
+	},
+	{
+		"key": "MSID_H_\u7406\u8def_SKWINFO",
+		"value": "\u3010Penalizaci\u00f3n\u3011\\nMSKW_\u4e0d\u5229\u306a\u72b6\u614b\u7570\u5e38_Data_v1000a_abc"
+	},
+	{
+		"key": "MSKW_\u4e0d\u5229\u306a\u72b6\u614b\u7570\u5e38_Data_v1000a_abc",
+		"value": "Comprende todos los efectos que se infligen\\n\"al rival en su pr\u00f3xima acci\u00f3n\". Incluye las\\npenalizaciones de habilidades como P\u00e1nico\\no Reducir y los efectos negativos, como\\nlas restricciones de desplazamiento o de\\ncontrataque y los efectos de habilidades\\ncomo Triadepto o Cancelar."
 	},
 	{
 		"key": "MSID_H_\u771f\u5929\u624d",
@@ -1092,12 +1180,36 @@
 		"value": "$aAl inicio del turno, inflige 1 punto de da\u00f1o\\na la unidad.\\n\\nAl inicio del turno del jugador o del turno del rival,\\nla unidad y los aliados situados en un radio de 2\\ncasillas de esta obtienen, durante 1 turno, Ata y\\nVel + 6, as\u00ed como los efectos\u3010Pulso preventivo\u3011\\ny \"si la unidad inicia el ataque, se reduce en\\nun 40 % el da\u00f1o que inflige el primer ataque\\ndel enemigo en combate\".\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 9, inflige\\nuna cantidad de da\u00f1o adicional equivalente\\nal 80 % de X (sin contar las habilidades\\nespeciales con \u00e1rea de efecto), se reduce\\nen una cantidad equivalente al 40 % de X\\nel da\u00f1o que inflige el primer ataque del enemigo\\n\u2014X es la suma de A + B (donde A equivale\\na la mayor bonificaci\u00f3n total de entre las que\\nposeen la unidad y los aliados situados\\nen un radio de 3 casillas de esta; y B equivale\\na la mayor penalizaci\u00f3n total de entre las que\\nposeen el rival y los enemigos situados en un\\nradio de 3 casillas de dicho rival; \"primer ataque\"\\nsuele referirse solo al primer golpe; en cambio,\\ncon efectos que otorgan \"la unidad ataca\\n2 veces\", se refiere al primero y al segundo)\u2014\\ny se anulan los efectos que garantizan un ataque\\ndoble de los enemigos y los que impiden que\\nsea la unidad quien ejecute uno durante el\\nenfrentamiento. Si la unidad puede realizar un\\nataque doble al reducirse en 10 puntos la\\ndiferencia de Vel necesaria para ejecutarlo (sin\\ncontar los ataques dobles que se han garantizado\\no impedido), activa\u3010Ataque incesante 100 %\u3011\\nen combate."
 	},
 	{
+		"key": "MSID_H_\u771f\u5929\u624d_SKWINFO",
+		"value": "\u3010Pulso preventivo\u3011\\nMSKW_\u521d\u6483\u306e\u9f13\u52d5_Data_v1000a_abc\\n\u3010Ataque incesante 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1000a_abc"
+	},
+	{
+		"key": "MSKW_\u521d\u6483\u306e\u9f13\u52d5_Data_v1000a_abc",
+		"value": "La unidad obtiene - 1 a la cuenta atr\u00e1s antes\\nde su primer ataque en combate."
+	},
+	{
 		"key": "MSID_H_\u901f\u3055\u5b88\u5099\u306e\u5927\u6df7\u4e71",
 		"value": "$aAl inicio del turno del jugador o del turno del rival,\\ninflige, en su pr\u00f3xima acci\u00f3n, Vel y Def - 7 y los\\nefectos\u3010Sabotaje\u3011y\u3010Cisma\u3011a los rivales que\\ntengan una Res inferior a la de la unidad y que\\nest\u00e9n situados en un radio de 2 casillas\\nde otros enemigos.\\n\\nTras activarse las habilidades de inicio del turno\\ndel jugador de esta unidad, si el n\u00famero de\\nenemigos con el efecto\u3010Sabotaje\u3011activo\\nen el mapa es \u2265 2, la unidad obtiene el\\nefecto\u3010Movilidad (\uff11)\u3011durante 1 turno.\\n\\nInflige Vel y Def - 4 al rival y un 20 % de la Res\\nde la unidad como da\u00f1o adicional en combate\\n(sin contar las habilidades especiales con \u00e1rea\\nde efecto).\\n\\n\u3010Sabotaje\u3011\\nInflige, durante su pr\u00f3xima acci\u00f3n, una\\npenalizaci\u00f3n en combate a Ata, Vel, Def y Res\\nde la unidad igual a la penalizaci\u00f3n m\u00e1s alta\\nde cada atributo entre los aliados que haya\\nen un radio de dos casillas y la propia unidad.\\nCada penalizaci\u00f3n se calcula por separado.\\n\\n\u3010Cisma\u3011\\nAnula los efectos de Ataque triangular,\\nGolpe doble y Explorador activos en la unidad\\nen su pr\u00f3xima acci\u00f3n. La unidad est\u00e1 excluida\\nde los efectos de Ataque triangular y Golpe\\ndoble que se calculan con el n\u00famero de aliados.\\nCuando este estado (Cisma) se anula,\\nse anulan tambi\u00e9n los efectos de Ataque\\ntriangular, Golpe doble y Explorador.\\n\\n\u3010Movilidad (\uff11)\u3011\\nLa unidad puede desplazarse \uff11 casilla(s)\\ndespu\u00e9s de atacar, usar una habilidad de apoyo\\no destruir una estructura.\\n\\n(Solo una vez por turno. Solo se aplica el valor\\nm\u00e1s alto. No acumulable.)"
 	},
 	{
 		"key": "MSID_H_\u901f\u3055\u5b88\u5099\u306e\u5927\u6df7\u4e71_NOSKW",
 		"value": "$aAl inicio del turno del jugador o del turno del rival,\\ninflige, en su pr\u00f3xima acci\u00f3n, Vel y Def - 7 y los\\nefectos\u3010Sabotaje\u3011y\u3010Cisma\u3011a los rivales que\\ntengan una Res inferior a la de la unidad y que\\nest\u00e9n situados en un radio de 2 casillas\\nde otros enemigos.\\n\\nTras activarse las habilidades de inicio del turno\\ndel jugador de esta unidad, si el n\u00famero de\\nenemigos con el efecto\u3010Sabotaje\u3011activo\\nen el mapa es \u2265 2, la unidad obtiene el\\nefecto\u3010Movilidad (\uff11)\u3011durante 1 turno.\\n\\nInflige Vel y Def - 4 al rival y un 20 % de la Res\\nde la unidad como da\u00f1o adicional en combate\\n(sin contar las habilidades especiales con \u00e1rea\\nde efecto)."
+	},
+	{
+		"key": "MSID_H_\u901f\u3055\u5b88\u5099\u306e\u5927\u6df7\u4e71_SKWINFO",
+		"value": "\u3010Sabotaje\u3011\\nMSKW_\u6df7\u4e71_Data_v1000a_abc\\n\u3010Cisma\u3011\\nMSKW_\u9023\u643a\u963b\u5bb3_Data_v1000a_abc\\n\u3010Movilidad (\uff11)\u3011\\nMSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff11_Data_v1000a_abc"
+	},
+	{
+		"key": "MSKW_\u6df7\u4e71_Data_v1000a_abc",
+		"value": "Inflige, durante su pr\u00f3xima acci\u00f3n, una\\npenalizaci\u00f3n en combate a Ata, Vel, Def y Res\\nde la unidad igual a la penalizaci\u00f3n m\u00e1s alta\\nde cada atributo entre los aliados que haya\\nen un radio de dos casillas y la propia unidad.\\nCada penalizaci\u00f3n se calcula por separado."
+	},
+	{
+		"key": "MSKW_\u9023\u643a\u963b\u5bb3_Data_v1000a_abc",
+		"value": "Anula los efectos de Ataque triangular,\\nGolpe doble y Explorador activos en la unidad\\nen su pr\u00f3xima acci\u00f3n. La unidad est\u00e1 excluida\\nde los efectos de Ataque triangular y Golpe\\ndoble que se calculan con el n\u00famero de aliados.\\nCuando este estado (Cisma) se anula,\\nse anulan tambi\u00e9n los efectos de Ataque\\ntriangular, Golpe doble y Explorador."
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff11_Data_v1000a_abc",
+		"value": "La unidad puede desplazarse \uff11 casilla(s)\\ndespu\u00e9s de atacar, usar una habilidad de apoyo\\no destruir una estructura.\\n\\n(Solo una vez por turno. Solo se aplica el valor\\nm\u00e1s alto. No acumulable.)"
 	},
 	{
 		"key": "MSID_H_\u5237\u65b0",
@@ -1120,6 +1232,14 @@
 		"value": "$aFacilita la ejecuci\u00f3n de habilidades especiales:\\n- 1 a la cuenta atr\u00e1s. Eficaz contra dragones\\ny bestias.\\n\\nPermite usar\u3010Movilidad (Rest.; M\u00ednimo: \uff11)\u3011.\\n\\nLos aliados situados en un radio de 2 casillas\\nde la unidad, as\u00ed como los aliados dragones\\no bestias situados en un radio de 6 casillas\\nde la unidad, pueden desplazarse a una casilla\\nen un radio de 2 de la unidad.\\n\\nSi un aliado drag\u00f3n o bestia situado en un radio\\nde 6 casillas de la unidad activa Movilidad, dicho\\naliado podr\u00e1 moverse a cualquier casilla situada\\nen un radio de 2 de la unidad, incluso superando\\nel l\u00edmite de distancia de Movilidad.\\n\\nAl inicio del turno, si la cuenta atr\u00e1s de la unidad\\nest\u00e1 al m\u00e1ximo, obtiene - 1 a su cuenta atr\u00e1s.\\n\\nLa unidad obtiene Ata y Res + 6 y Vel y Def + 5\\ny se reduce en 7 puntos el da\u00f1o de los ataques\\nenemigos en combate (sin contar las habilidades\\nespeciales con \u00e1rea de efecto)."
 	},
 	{
+		"key": "MSID_H_\u9b54\u7363\u306e\u66f8\u6539_SKWINFO",
+		"value": "\u3010Movilidad (Rest.; M\u00ednimo: \uff11)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u6b8b\u308a\u3001\u6700\u4f4e\uff09_\u88dc\u8db3\u77ed_\uff11_Data_v1000a_abc"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u6b8b\u308a\u3001\u6700\u4f4e\uff09_\u88dc\u8db3\u77ed_\uff11_Data_v1000a_abc",
+		"value": "Tras atacar, usar una habilidad de apoyo\\no destruir una estructura, la unidad puede\\ndesplazarse una cantidad de casillas igual\\nal n.\u00ba de movimientos que no haya usado\\nen ese turno (m\u00edn.: \uff11; si la unidad\\nha usado una habilidad de desplazamiento que\\nla ha teletransportado, podr\u00e1 desplazarse\\n\uff11 casilla(s)). (Solo una vez por turno.\\nSolo se aplica el valor m\u00e1s alto. No acumulable.)"
+	},
+	{
 		"key": "MSID_H_\u864e\u795e\u30fb\u5bc5\u6539",
 		"value": "$aOtorga Res + 3.\\n\\nLa unidad obtiene Ata y Res + 6 y Vel y Def + 5,\\ninflige 20 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto),\\nse reduce en 7 puntos el da\u00f1o de los ataques\\nenemigos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y el rival no podr\u00e1 ejecutar\\nun ataque doble en combate.\\n\\nTras el enfrentamiento, si la unidad act\u00faa,\\ninflige\u3010P\u00e1nico\u3011al rival y a los enemigos situados\\nen un radio de 2 casillas a su alrededor.\\n\\n\u3010P\u00e1nico\u3011\\nConvierte las bonificaciones de la unidad\\nen penalizaciones en su pr\u00f3xima acci\u00f3n."
 	},
@@ -1128,12 +1248,32 @@
 		"value": "$aOtorga Res + 3.\\n\\nLa unidad obtiene Ata y Res + 6 y Vel y Def + 5,\\ninflige 20 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto),\\nse reduce en 7 puntos el da\u00f1o de los ataques\\nenemigos (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y el rival no podr\u00e1 ejecutar\\nun ataque doble en combate.\\n\\nTras el enfrentamiento, si la unidad act\u00faa,\\ninflige\u3010P\u00e1nico\u3011al rival y a los enemigos situados\\nen un radio de 2 casillas a su alrededor."
 	},
 	{
+		"key": "MSID_H_\u864e\u795e\u30fb\u5bc5\u6539_SKWINFO",
+		"value": "\u3010P\u00e1nico\u3011\\nMSKW_\u30d1\u30cb\u30c3\u30af_Data_v1000a_abc"
+	},
+	{
+		"key": "MSKW_\u30d1\u30cb\u30c3\u30af_Data_v1000a_abc",
+		"value": "Convierte las bonificaciones de la unidad\\nen penalizaciones en su pr\u00f3xima acci\u00f3n."
+	},
+	{
 		"key": "MSID_H_\u30a2\u30eb\u30b8\u30ed\u30fc\u30ec\u6539",
 		"value": "$aFacilita la ejecuci\u00f3n de habilidades especiales:\\n- 1 a la cuenta atr\u00e1s.\\n\\nAl inicio del turno del jugador o del turno del rival,\\ninflige, en su pr\u00f3xima acci\u00f3n, Ata, Vel, Def y\\nRes - 6 y los efectos\u3010Demora\u3011,\u3010Sabotaje\u3011\\ny\u3010Discordia\u3011a los enemigos que tengan menos\\nVel y los situados en un radio de 2 casillas\\nde estos.\\n\\nLa unidad obtiene Ata y Res + 6 y Vel y Def + 5\\ny ejecuta un ataque doble garantizado\\nen combate.\\n\\n\u3010Demora\u3011\\nSi la unidad puede moverse una\\ncasilla m\u00e1s, convierte ese efecto en\\n\"restringe el movimiento de la unidad\\na un radio m\u00e1ximo de una casilla\".\\n\\n\u3010Sabotaje\u3011\\nInflige una penalizaci\u00f3n en combate al Ata, Vel\\nDef y Res de la unidad igual a la penalizaci\u00f3n m\u00e1s\\nalta de cada atributo entre los aliados situados\\nen un radio de dos casillas de la propia unidad.\\nCada penalizaci\u00f3n se calcula por separado.\\n\\n\u3010Discordia\u3011\\nInflige Ata, Vel, Def y Res - X a la unidad\\nen combate, donde X equivale a 2 + el n\u00famero\\nde aliados situados en un radio de dos casillas\\nde la unidad (hasta un m\u00e1ximo de 5)."
 	},
 	{
 		"key": "MSID_H_\u30a2\u30eb\u30b8\u30ed\u30fc\u30ec\u6539_NOSKW",
 		"value": "$aFacilita la ejecuci\u00f3n de habilidades especiales:\\n- 1 a la cuenta atr\u00e1s.\\n\\nAl inicio del turno del jugador o del turno del rival,\\ninflige, en su pr\u00f3xima acci\u00f3n, Ata, Vel, Def y\\nRes - 6 y los efectos\u3010Demora\u3011,\u3010Sabotaje\u3011\\ny\u3010Discordia\u3011a los enemigos que tengan menos\\nVel y los situados en un radio de 2 casillas\\nde estos.\\n\\nLa unidad obtiene Ata y Res + 6 y Vel y Def + 5\\ny ejecuta un ataque doble garantizado\\nen combate."
+	},
+	{
+		"key": "MSID_H_\u30a2\u30eb\u30b8\u30ed\u30fc\u30ec\u6539_SKWINFO",
+		"value": "\u3010Demora\u3011\\nMSKW_\u7a7a\u8ee2_\u77ed_Data_v1000a_abc\\n\u3010Sabotaje\u3011\\nMSKW_\u6df7\u4e71_\u77ed_Data_v1000a_abc\\n\u3010Discordia\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1000a_abc"
+	},
+	{
+		"key": "MSKW_\u7a7a\u8ee2_\u77ed_Data_v1000a_abc",
+		"value": "Si la unidad puede moverse una\\ncasilla m\u00e1s, convierte ese efecto en\\n\"restringe el movimiento de la unidad\\na un radio m\u00e1ximo de una casilla\"."
+	},
+	{
+		"key": "MSKW_\u6df7\u4e71_\u77ed_Data_v1000a_abc",
+		"value": "Inflige una penalizaci\u00f3n en combate al Ata, Vel\\nDef y Res de la unidad igual a la penalizaci\u00f3n m\u00e1s\\nalta de cada atributo entre los aliados situados\\nen un radio de dos casillas de la propia unidad.\\nCada penalizaci\u00f3n se calcula por separado."
 	},
 	{
 		"key": "MID_STAGE_SELECT_SCENARIO_MAIN_PART_10",

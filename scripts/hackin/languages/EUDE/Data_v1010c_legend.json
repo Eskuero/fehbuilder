@@ -740,12 +740,32 @@
 		"value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\\n\\nZu Beginn der Spieler- oder Gegnerphase erhal-\\nten die Einheit und Verb\u00fcndete im Umkreis von\\n2 Feldern der Einheit f\u00fcr 1 Zug Ver./Res. +6,\\n\u3010Hyperbonus\u3011, \"der Schaden durch Spezial-\\nangriffe mit Fl\u00e4chenwirkung wird um 80 %\\nverringert (au\u00dfer Spezialangriffe mit Fl\u00e4chen-\\nwirkung von R\u00f8kkr)\" und \"die Einheit f\u00fchrt einen\\ngarantierten Folgeangriff aus\".\\n\\nDie Einheit erh\u00e4lt zu Beginn des Zuges Angr./\\nVer./Res.\u3010Gro\u00dfes Talent\u3011+2.\\n\\nWurde die Einheit vom Gegner im Kampf ange-\\ngriffen, erh\u00e4lt sie nach dem Kampf Angr./Ver./\\nRes.\u3010Gro\u00dfes Talent\u3011+4.\\n\\nDie Einheit erh\u00e4lt Angr./Ver./Res. +16, sie f\u00fcgt\\n+25 Schaden zu (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung), der Schaden durch gegne-\\nrische Angriffe wird um 15 verringert (einschlie\u00df-\\nlich Spezialangriffe mit Fl\u00e4chenwirkung; au\u00dfer\\nSpezialangriffe mit Fl\u00e4chenwirkung von R\u00f8kkr),\\nder Schaden durch gegnerische Spezialangriffe\\nwird erneut um 15 verringert (einschlie\u00dflich Spe-\\nzialangriffe mit Fl\u00e4chenwirkung; au\u00dfer Spezial-\\nangriffe mit Fl\u00e4chenwirkung von R\u00f8kkr) und die\\nErholungszeit der Einheit wird vor ihrem ersten\\nAngriff und vor ihrem ersten Folgeangriff im\\nKampf um 1 beschleunigt.\\n\\n(Diese F\u00e4higkeit gew\u00e4hrt max.\\n\u3010Gro\u00dfes Talent\u3011+20.)"
 	},
 	{
+		"key": "MSID_H_\u71b1\u304d\u731b\u5c06\u306e\u65a7_SKWINFO",
+		"value": "\u3010Hyperbonus\u3011\\nMSKW_\u771f\u5f37\u5316\u5897\u5e45_Data_v1010c_legend\\n\u3010Gro\u00dfes Talent\u3011\\nMSKW_\u5927\u5668_Data_v1010c_legend"
+	},
+	{
+		"key": "MSKW_\u771f\u5f37\u5316\u5897\u5e45_Data_v1010c_legend",
+		"value": "Gew\u00e4hrt im Kampf f\u00fcr 1 Zug Bonus auf Angr./\\nGes./Ver./Res. = h\u00f6chster Bonus auf den jewei-\\nligen Wert der Einheit oder von Verb\u00fcndeten\\nim Umkreis von 2 Feldern der Einheit. Jeder\\nWertebonus wird einzeln berechnet."
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1010c_legend",
+		"value": "Wendet den Effekt von Gro\u00dfes Talent (+X) auf\\nbestimmte Statuswerte an (bis zum Ende des\\nKampfes; der max. Wert von X wird durch die\\nStatuswert-Obergrenze von 99 bestimmt; jeder\\nStatuswert wird einzeln berechnet und kann\\nden H\u00f6chstwert der jeweiligen F\u00e4higkeit nicht\\n\u00fcberschreiten; Werteerh\u00f6hungen werden nicht\\nals Bonuseffekte behandelt)."
+	},
+	{
 		"key": "MSID_H_\u6b62\u6c34\u96f7\u8f5f\u306e\u69cb\u3048",
 		"value": "$aWird der Spezialangriff ausgel\u00f6st, wird der\\nSchaden um den Ver.-Wert der Einheit erh\u00f6ht.\\n\\nInitiiert der Gegner den Kampf, kann die Einheit\\nunabh\u00e4ngig vom Abstand zum Gegner kontern\\nund\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011wird im\\nKampf ausgel\u00f6st.\\n\\nDie Einheit und Verb\u00fcndete innerhalb von 3 Rei-\\nhen oder 3 Spalten um die Einheit erhalten Angr./\\nGes./Ver./Res. +5, ihre Werteverringerungen\\nwerden aufgehoben und Effekte, die dem Gegner\\n\"Erholungszeit wird um X beschleunigt\" verleihen\\noder die der Einheit oder dem Verb\u00fcndeten\\n\"Erholungszeit wird um X zur\u00fcckgesetzt\" zuf\u00fcgen,\\nwerden im Kampf aufgehoben.\\n\\nDer Schaden durch gegnerische Angriffe wird\\nim Kampf um 40 % verringert (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung).\\n\\nInitiiert der Gegner den Kampf und ist die Anzahl\\nder Felder vom Feld der Einheit bis zum Feld des\\nGegners \u2265 4 oder handelt es sich in diesem Zug\\num den ersten oder zweiten Kampf der Einheit,\\nder durch den Gegner initiiert wurde, bei dem die\\nAnzahl der Felder vom Feld der Einheit bis zum\\nFeld des Gegners \u2264 3 ist, wird der Schaden durch\\nden Folgeangriff des Gegners im Kampf auf\\nmax. 1 reduziert.\\n\\n\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nL\u00f6st umgehend nach dem Standard-Folgeangriff\\nder Einheit einen zus\u00e4tzl. Folgeangriff aus und\\ndie Einheit f\u00fcgt zus\u00e4tzl. Schaden in H\u00f6he von\\n100 % ihres normalen Angriffsschadens zu.\\n(Kann die Einheit keinen Folgeangriff ausf\u00fchren,\\nwird dieser Effekt ausgel\u00f6st, wenn der Standard-\\nFolgeangr. ausgel\u00f6st werden w\u00fcrde. Dieser Effekt\\nwird als Folgeangr. gewertet, wodurch Effekte\\nwie \"der Schaden wird um X % verringert\" weiter-\\nhin gelten. Effekte, die Folgeangr. verhindern\\noder \"Einh. greift 2-mal an\" gew\u00e4hren, haben\\njedoch keine Wirkung. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)"
 	},
 	{
 		"key": "MSID_H_\u6b62\u6c34\u96f7\u8f5f\u306e\u69cb\u3048_NOSKW",
 		"value": "$aWird der Spezialangriff ausgel\u00f6st, wird der\\nSchaden um den Ver.-Wert der Einheit erh\u00f6ht.\\n\\nInitiiert der Gegner den Kampf, kann die Einheit\\nunabh\u00e4ngig vom Abstand zum Gegner kontern\\nund\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011wird im\\nKampf ausgel\u00f6st.\\n\\nDie Einheit und Verb\u00fcndete innerhalb von 3 Rei-\\nhen oder 3 Spalten um die Einheit erhalten Angr./\\nGes./Ver./Res. +5, ihre Werteverringerungen\\nwerden aufgehoben und Effekte, die dem Gegner\\n\"Erholungszeit wird um X beschleunigt\" verleihen\\noder die der Einheit oder dem Verb\u00fcndeten\\n\"Erholungszeit wird um X zur\u00fcckgesetzt\" zuf\u00fcgen,\\nwerden im Kampf aufgehoben.\\n\\nDer Schaden durch gegnerische Angriffe wird\\nim Kampf um 40 % verringert (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung).\\n\\nInitiiert der Gegner den Kampf und ist die Anzahl\\nder Felder vom Feld der Einheit bis zum Feld des\\nGegners \u2265 4 oder handelt es sich in diesem Zug\\num den ersten oder zweiten Kampf der Einheit,\\nder durch den Gegner initiiert wurde, bei dem die\\nAnzahl der Felder vom Feld der Einheit bis zum\\nFeld des Gegners \u2264 3 ist, wird der Schaden durch\\nden Folgeangriff des Gegners im Kampf auf\\nmax. 1 reduziert."
+	},
+	{
+		"key": "MSID_H_\u6b62\u6c34\u96f7\u8f5f\u306e\u69cb\u3048_SKWINFO",
+		"value": "\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1010c_legend"
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1010c_legend",
+		"value": "L\u00f6st umgehend nach dem Standard-Folgeangriff\\nder Einheit einen zus\u00e4tzl. Folgeangriff aus und\\ndie Einheit f\u00fcgt zus\u00e4tzl. Schaden in H\u00f6he von\\n100 % ihres normalen Angriffsschadens zu.\\n(Kann die Einheit keinen Folgeangriff ausf\u00fchren,\\nwird dieser Effekt ausgel\u00f6st, wenn der Standard-\\nFolgeangr. ausgel\u00f6st werden w\u00fcrde. Dieser Effekt\\nwird als Folgeangr. gewertet, wodurch Effekte\\nwie \"der Schaden wird um X % verringert\" weiter-\\nhin gelten. Effekte, die Folgeangr. verhindern\\noder \"Einh. greift 2-mal an\" gew\u00e4hren, haben\\njedoch keine Wirkung. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)"
 	},
 	{
 		"key": "MSID_H_\u89d2\u306e\u7768\u307f1",
@@ -760,6 +780,22 @@
 		"value": "$aDie Felder diagonal neben der Einheit z\u00e4hlen f\u00fcr\\nGegner als schwieriges Gel\u00e4nde (Passieren\\ndieses Feldes kostet +1 Bewegung; gilt nicht f\u00fcr\\n\"Einheit wird nicht durch die Gel\u00e4ndebeschaffen-\\nheit verlangsamt\"-Effekte; die Bewegungskosten\\nk\u00f6nnen die erlaubten Bewegungen der Einheit\\nnicht \u00fcberschreiten; bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt).\\n\\nZu Beginn der Gegnerphase erhalten die Einheit\\nund benachbarte Verb\u00fcndete\\n\u3010Auslieferung-Negation\u3011f\u00fcr 1 Zug.\\n\\nDie Einheit erh\u00e4lt im Kampf Angr./Ver./Res. +5."
 	},
 	{
+		"key": "MSID_H_\u89d2\u306e\u7768\u307f2_SKWINFO",
+		"value": "\u3010Auslieferung-Negation\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u8b77\u3089\u308c\u4e0d\u53ef_Data_v1010c_legend"
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u8b77\u3089\u308c\u4e0d\u53ef_Data_v1010c_legend_SKWINFO",
+		"value": "\u3010Ausgeliefert\u3011\\nMSKW_\u8b77\u3089\u308c\u4e0d\u53ef_Data_v1010c_legend"
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u8b77\u3089\u308c\u4e0d\u53ef_Data_v1010c_legend",
+		"value": "Effekte von\u3010Ausgeliefert\u3011werden aufgehoben.\\n(Nur \"Ausgeliefert\" wird aufgehoben; Effekte\\nwie \"befindet sich die Einheit im Kampf, werden\\ngegnerische Schutz-Effekte nicht ausgel\u00f6st\"\\nwerden nicht aufgehoben.)"
+	},
+	{
+		"key": "MSKW_\u8b77\u3089\u308c\u4e0d\u53ef_Data_v1010c_legend",
+		"value": "Die Einheit kann bis nach ihrer n\u00e4chsten Aktion\\nnicht mithilfe von Schutz verteidigt werden."
+	},
+	{
 		"key": "MSID_H_\u89d2\u306e\u7768\u307f3",
 		"value": "$aDie Felder diagonal neben der Einheit z\u00e4hlen f\u00fcr\\nGegner als schwieriges Gel\u00e4nde (Passieren\\ndieses Feldes kostet +1 Bewegung; gilt nicht f\u00fcr\\n\"Einheit wird nicht durch die Gel\u00e4ndebeschaffen-\\nheit verlangsamt\"-Effekte; die Bewegungskosten\\nk\u00f6nnen die erlaubten Bewegungen der Einheit\\nnicht \u00fcberschreiten; bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt).\\n\\nZu Beginn der Gegnerphase erhalten die Einheit\\nund Verb\u00fcndete im Umkreis von 2 Feldern der\\nEinheit\u3010Auslieferung-Negation\u3011f\u00fcr 1 Zug.\\n\\nDie Einheit erh\u00e4lt im Kampf Angr./Ver./Res. +8.\\n\\n\u3010Auslieferung-Negation\u3011\\nEffekte von\u3010Ausgeliefert\u3011werden aufgehoben.\\n(Nur \"Ausgeliefert\" wird aufgehoben; Effekte\\nwie \"befindet sich die Einheit im Kampf, werden\\ngegnerische Schutz-Effekte nicht ausgel\u00f6st\"\\nwerden nicht aufgehoben.)\\n\\n\u3010Ausgeliefert\u3011\\nDie Einheit kann bis nach ihrer n\u00e4chsten Aktion\\nnicht mithilfe von Schutz verteidigt werden."
 	},
@@ -768,12 +804,20 @@
 		"value": "$aDie Felder diagonal neben der Einheit z\u00e4hlen f\u00fcr\\nGegner als schwieriges Gel\u00e4nde (Passieren\\ndieses Feldes kostet +1 Bewegung; gilt nicht f\u00fcr\\n\"Einheit wird nicht durch die Gel\u00e4ndebeschaffen-\\nheit verlangsamt\"-Effekte; die Bewegungskosten\\nk\u00f6nnen die erlaubten Bewegungen der Einheit\\nnicht \u00fcberschreiten; bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt).\\n\\nZu Beginn der Gegnerphase erhalten die Einheit\\nund Verb\u00fcndete im Umkreis von 2 Feldern der\\nEinheit\u3010Auslieferung-Negation\u3011f\u00fcr 1 Zug.\\n\\nDie Einheit erh\u00e4lt im Kampf Angr./Ver./Res. +8."
 	},
 	{
+		"key": "MSID_H_\u89d2\u306e\u7768\u307f3_SKWINFO",
+		"value": "\u3010Auslieferung-Negation\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u8b77\u3089\u308c\u4e0d\u53ef_Data_v1010c_legend"
+	},
+	{
 		"key": "MSID_H_\u89d2\u306e\u7768\u307f4",
 		"value": "$aVerleiht KP +7.\\n\\nDie Felder diagonal neben der Einheit z\u00e4hlen f\u00fcr\\nGegner als schwieriges Gel\u00e4nde (Passieren\\ndieses Feldes kostet +1 Bewegung; gilt nicht f\u00fcr\\n\"Einheit wird nicht durch die Gel\u00e4ndebeschaffen-\\nheit verlangsamt\"-Effekte; die Bewegungskosten\\nk\u00f6nnen die erlaubten Bewegungen der Einheit\\nnicht \u00fcberschreiten; bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt).\\n\\nZu Beginn der Gegnerphase erhalten die Einheit\\nund Verb\u00fcndete im Umkreis von 2 Feldern der\\nEinheit\u3010Auslieferung-Negation\u3011f\u00fcr 1 Zug.\\n\\nDie Einheit erh\u00e4lt Angr./Ver./Res. +11, sie f\u00fcgt\\n+7 Schaden zu (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung), der Schaden durch gegne-\\nrische Angriffe wird im Kampf um 7 reduziert\\n(ausgenommen Spezialangriffe mit Fl\u00e4chenwir-\\nkung) und nach dem Kampf werden bei der\\nEinheit 7 KP wiederhergestellt.\\n\\n\u3010Auslieferung-Negation\u3011\\nEffekte von\u3010Ausgeliefert\u3011werden aufgehoben.\\n(Nur \"Ausgeliefert\" wird aufgehoben; Effekte\\nwie \"befindet sich die Einheit im Kampf, werden\\ngegnerische Schutz-Effekte nicht ausgel\u00f6st\"\\nwerden nicht aufgehoben.)\\n\\n\u3010Ausgeliefert\u3011\\nDie Einheit kann bis nach ihrer n\u00e4chsten Aktion\\nnicht mithilfe von Schutz verteidigt werden."
 	},
 	{
 		"key": "MSID_H_\u89d2\u306e\u7768\u307f4_NOSKW",
 		"value": "$aVerleiht KP +7.\\n\\nDie Felder diagonal neben der Einheit z\u00e4hlen f\u00fcr\\nGegner als schwieriges Gel\u00e4nde (Passieren\\ndieses Feldes kostet +1 Bewegung; gilt nicht f\u00fcr\\n\"Einheit wird nicht durch die Gel\u00e4ndebeschaffen-\\nheit verlangsamt\"-Effekte; die Bewegungskosten\\nk\u00f6nnen die erlaubten Bewegungen der Einheit\\nnicht \u00fcberschreiten; bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt).\\n\\nZu Beginn der Gegnerphase erhalten die Einheit\\nund Verb\u00fcndete im Umkreis von 2 Feldern der\\nEinheit\u3010Auslieferung-Negation\u3011f\u00fcr 1 Zug.\\n\\nDie Einheit erh\u00e4lt Angr./Ver./Res. +11, sie f\u00fcgt\\n+7 Schaden zu (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung), der Schaden durch gegne-\\nrische Angriffe wird im Kampf um 7 reduziert\\n(ausgenommen Spezialangriffe mit Fl\u00e4chenwir-\\nkung) und nach dem Kampf werden bei der\\nEinheit 7 KP wiederhergestellt."
+	},
+	{
+		"key": "MSID_H_\u89d2\u306e\u7768\u307f4_SKWINFO",
+		"value": "\u3010Auslieferung-Negation\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u8b77\u3089\u308c\u4e0d\u53ef_Data_v1010c_legend"
 	},
 	{
 		"key": "MSID_H_\u53cd\u653b\u968a\u5f62\u30fb\u898b\u5207\u53cd\u6483",
@@ -786,6 +830,14 @@
 	{
 		"key": "MSID_H_\u7d0b\u7ae0\u30d8\u30af\u30c8\u30eb_NOSKW",
 		"value": "$aWird der Spezialangriff ausgel\u00f6st, wird der\\nSchaden um die maximale Erholungszeit der\\nEinheit x4 erh\u00f6ht (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung).\\n\\nInitiiert der Gegner den Kampf, wird im Kampf\\n\u3010Kr\u00e4ftiger Folgeangriff X %\u3011ausgel\u00f6st (kann die\\nEinheit keinen Folgeangriff ausl\u00f6sen und nicht\\n2-mal angreifen, gilt: X = 100, ansonsten gilt:\\nX = 50).\\n\\nInitiiert der Gegner den Kampf und ist die Anzahl\\nder Felder vom Feld der Einheit bis zum Feld des\\nGegners \u2265 4 oder handelt es sich in diesem Zug\\num den ersten Kampf der Einheit, der durch den\\nGegner initiiert wurde, bei dem die Anzahl der\\nFelder vom Feld der Einheit bis zum Feld des\\nGegners \u2264 3 ist, wird der Schaden durch den\\nFolgeangriff des Gegners im Kampf auf max. 1\\nreduziert."
+	},
+	{
+		"key": "MSID_H_\u7d0b\u7ae0\u30d8\u30af\u30c8\u30eb_SKWINFO",
+		"value": "\u3010Kr\u00e4ftiger Folgeangriff X %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u25cb\uff05_Data_v1010c_legend"
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u25cb\uff05_Data_v1010c_legend",
+		"value": "L\u00f6st umgehend nach dem Standard-Folgeangriff\\nder Einheit einen zus\u00e4tzl. Folgeangriff aus und\\ndie Einheit f\u00fcgt zus\u00e4tzl. Schaden in H\u00f6he von X %\\nihres normalen Angriffsschadens zu. (Kann die\\nEinheit keinen Folgeangriff ausf\u00fchren, wird dieser\\nEffekt ausgel\u00f6st, wenn der Standard-Folgeangr.\\nausgel\u00f6st werden w\u00fcrde. Dieser Effekt wird als\\nFolgeangr. gewertet, wodurch Effekte wie \"der\\nSchaden wird um X % verringert\" weiterhin gelten.\\nEffekte, die Folgeangr. verhindern oder \"Einh.\\ngreift 2-mal an\" gew\u00e4hren, haben jedoch keine\\nWirkung. Bei mehreren \u00e4hnlichen Effekten wird\\nnur der h\u00f6chste angewandt.)"
 	},
 	{
 		"key": "MID_STAGE_HONOR_L0106",

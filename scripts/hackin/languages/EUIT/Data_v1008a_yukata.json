@@ -632,12 +632,36 @@
 		"value": "$aInfligge Vel/Dif -7,\u3010Fragilit\u00e0\u3011e\u3010Discordia\u3011ai\\nnemici pi\u00f9 vicini e ai nemici entro 2 spazi da\\nquei nemici durante le loro prossime azioni\\nall'inizio del turno e dopo l'azione dell'unit\u00e0\\n(se Mobilit\u00e0 si attiva, dopo Mobilit\u00e0).\\n\\nConferisce Att/Vel/Dif/Res +5 all'unit\u00e0, Vel/Dif\\ndel nemico diminuiscono di un valore pari alla\\npi\u00f9 alta tra le penalit\u00e0 attive su ognuno di quei\\nparametri del bersaglio e dei nemici entro 2\\nspazi dal bersaglio (ogni parametro \u00e8 calcolato\\nsingolarmente), riduce di 7 il danno da attacchi\\ndel nemico (escluse le abilit\u00e0 speciali con area\\nd'effetto) e annulla gli effetti che infliggono\\n\"contatore +X\" all'unit\u00e0 durante lo scontro.\\n\\nEffetto:\u3010Pugnale \uff17\u3011"
 	},
 	{
+		"key": "MSID_H_\u30e9\u30af\u306e\u6751\u306e\u6697\u5668_SKWINFO",
+		"value": "\u3010Fragilit\u00e0\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1008a_yukata\\n\u3010Discordia\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1008a_yukata\\n\u3010Pugnale \uff17\u3011\\nMSKW_\u6697\u5668_\uff17_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1008a_yukata",
+		"value": "Gli attacchi del nemico infliggono +10 danni."
+	},
+	{
+		"key": "MSKW_\u4e0d\u548c_\u77ed_Data_v1008a_yukata",
+		"value": "Infligge Att/Vel/Dif/Res -X all'unit\u00e0 durante\\nlo scontro (il valore di X \u00e8 pari a 2 pi\u00f9 il numero\\ndi alleati entro 2 spazi dall'unit\u00e0; massimo 5)."
+	},
+	{
+		"key": "MSKW_\u6697\u5668_\uff17_Data_v1008a_yukata",
+		"value": "Se l'unit\u00e0 ha attaccato, Dif/Res -\uff17\\nal bersaglio e ai nemici entro 2 spazi\\ndal bersaglio dopo lo scontro durante\\nle loro prossime azioni."
+	},
+	{
 		"key": "MSID_H_\u6f01\u795e\u306e\u6075\u69cdR",
 		"value": "$aPermette l'uso di\u3010Mobilit\u00e0 (resto +1; min. \uff12)\u3011.\\nAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1).\\n\\nConferisce Att/Vel/Dif/Res +10 all'unit\u00e0 durante\\nlo scontro e disattiva le abilit\u00e0 di tutti i nemici\\n(escluso il nemico che si affronta).\\n\\n\u3010Mobilit\u00e0 (resto +1; min. \uff12)\u3011\\nDopo un attacco, un'abilit\u00e0 di aiuto o\\nla distruzione di una struttura, l'unit\u00e0 pu\u00f2\\nspostarsi di un numero di spazi pari al\\nmovimento non ancora usato in quel turno\\npi\u00f9 1 (minimo \uff12; se l'unit\u00e0 ha usato un'abilit\u00e0\\ndi movimento che l'ha fatta trasferire, pu\u00f2\\nspostarsi di \uff12 spazio/i). (Una volta per\\nturno. Non cumulabile; si applica solo il valore\\npi\u00f9 alto.)"
 	},
 	{
 		"key": "MSID_H_\u6f01\u795e\u306e\u6075\u69cdR_NOSKW",
 		"value": "$aPermette l'uso di\u3010Mobilit\u00e0 (resto +1; min. \uff12)\u3011.\\nAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1).\\n\\nConferisce Att/Vel/Dif/Res +10 all'unit\u00e0 durante\\nlo scontro e disattiva le abilit\u00e0 di tutti i nemici\\n(escluso il nemico che si affronta)."
+	},
+	{
+		"key": "MSID_H_\u6f01\u795e\u306e\u6075\u69cdR_SKWINFO",
+		"value": "\u3010Mobilit\u00e0 (resto +1; min. \uff12)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u6b8b\u308a\uff0b\uff11\u3001\u6700\u4f4e\uff09_\u88dc\u8db3\u77ed_\uff12_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u6b8b\u308a\uff0b\uff11\u3001\u6700\u4f4e\uff09_\u88dc\u8db3\u77ed_\uff12_Data_v1008a_yukata",
+		"value": "Dopo un attacco, un'abilit\u00e0 di aiuto o\\nla distruzione di una struttura, l'unit\u00e0 pu\u00f2\\nspostarsi di un numero di spazi pari al\\nmovimento non ancora usato in quel turno\\npi\u00f9 1 (minimo \uff12; se l'unit\u00e0 ha usato un'abilit\u00e0\\ndi movimento che l'ha fatta trasferire, pu\u00f2\\nspostarsi di \uff12 spazio/i). (Una volta per\\nturno. Non cumulabile; si applica solo il valore\\npi\u00f9 alto.)"
 	},
 	{
 		"key": "MSID_H_\u82b1\u958b\u304f\u5fc3\u6280\u306e\u5263R",
@@ -648,6 +672,14 @@
 		"value": "$aConferisce Att/Vel/Dif/Res +10 all'unit\u00e0 e l'unit\u00e0\\ninfligge +20 di danno durante lo scontro (escluse\\nle abilit\u00e0 speciali con area d'effetto). Se l'unit\u00e0\\npu\u00f2 eseguire un attacco doppio riducendo di 10\\nla differenza di Vel necessaria all'unit\u00e0 per\\neseguirlo (esclusi quelli garantiti o annullati),\\nattiva\u3010Doppio potente 100%\u3011durante lo scontro."
 	},
 	{
+		"key": "MSID_H_\u82b1\u958b\u304f\u5fc3\u6280\u306e\u5263R_SKWINFO",
+		"value": "\u3010Doppio potente 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1008a_yukata",
+		"value": "Attiva un attacco doppio aggiuntivo subito\\ndopo l'attacco doppio dell'unit\u00e0 e infligge\\ndanni aggiuntivi pari al 100% del danno inflitto\\ndall'attacco dell'unit\u00e0 (se l'unit\u00e0 non pu\u00f2\\neseguire un attacco doppio, questo effetto\\nsi attiva quando l'attacco doppio avrebbe\\navuto luogo; questo effetto viene considerato\\nun attacco doppio, quindi si applicano gli effetti\\ncome \"riduce di X% i danni\", ma non gli effetti\\nche impediscono gli attacchi doppi o gli effetti\\n\"esegue due attacchi\"; non cumulabile;\\nsi applica solo il valore pi\u00f9 alto)."
+	},
+	{
 		"key": "MSID_H_\u6012\u96f7\u306e\u7d2b\u66f8R",
 		"value": "$aConferisce\u3010Disperazione\u3011,\u3010Liberazione Att\u3011\\ne\u3010Liberazione Vel\u3011all'unit\u00e0 e agli alleati entro\\n2 spazi dall'unit\u00e0 per 1 turno all'inizio della fase\\ndel giocatore o di quella nemica.\\n\\nConferisce Att/Vel/Dif/Res +10 all'unit\u00e0 e l'unit\u00e0\\ninfligge +20 di danno durante lo scontro\\n(escluse le abilit\u00e0 speciali con area d'effetto).\\n\\n\u3010Disperazione\u3011\\nConferisce il seguente effetto per 1 turno:\\n\"Se l'unit\u00e0 attacca per prima, l'eventuale\\nattacco doppio avr\u00e0 luogo prima del\\ncontrattacco avversario.\"\\n\\n\u3010Liberazione Att\u3011\\nL'Att aumenta durante lo scontro di un valore\\npari al numero di bonus attivi sull'unit\u00e0,\\nesclusi i bonus ai parametri, +4 (massimo 8).\\n\\n\u3010Liberazione Vel\u3011\\nLa Vel aumenta durante lo scontro di un valore\\npari al numero di bonus attivi sull'unit\u00e0,\\nesclusi i bonus ai parametri, +4 (massimo 8)."
 	},
@@ -656,12 +688,32 @@
 		"value": "$aConferisce\u3010Disperazione\u3011,\u3010Liberazione Att\u3011\\ne\u3010Liberazione Vel\u3011all'unit\u00e0 e agli alleati entro\\n2 spazi dall'unit\u00e0 per 1 turno all'inizio della fase\\ndel giocatore o di quella nemica.\\n\\nConferisce Att/Vel/Dif/Res +10 all'unit\u00e0 e l'unit\u00e0\\ninfligge +20 di danno durante lo scontro\\n(escluse le abilit\u00e0 speciali con area d'effetto)."
 	},
 	{
+		"key": "MSID_H_\u6012\u96f7\u306e\u7d2b\u66f8R_SKWINFO",
+		"value": "\u3010Disperazione\u3011\\nMSKW_\u653b\u3081\u7acb\u3066_Data_v1008a_yukata\\n\u3010Liberazione Att\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1008a_yukata\\n\u3010Liberazione Vel\u3011\\nMSKW_\u901f\u3055\u306e\u89e3\u653e_\u77ed_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u653b\u3081\u7acb\u3066_Data_v1008a_yukata",
+		"value": "Conferisce il seguente effetto per 1 turno:\\n\"Se l'unit\u00e0 attacca per prima, l'eventuale\\nattacco doppio avr\u00e0 luogo prima del\\ncontrattacco avversario.\""
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1008a_yukata",
+		"value": "L'Att aumenta durante lo scontro di un valore\\npari al numero di bonus attivi sull'unit\u00e0,\\nesclusi i bonus ai parametri, +4 (massimo 8)."
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u89e3\u653e_\u77ed_Data_v1008a_yukata",
+		"value": "La Vel aumenta durante lo scontro di un valore\\npari al numero di bonus attivi sull'unit\u00e0,\\nesclusi i bonus ai parametri, +4 (massimo 8)."
+	},
+	{
 		"key": "MSID_H_\u58ca\u5203\u306e\u6226\u69cdR",
 		"value": "$aPermette l'uso di\u3010Mobilit\u00e0 (resto +1; min. \uff12)\u3011.\\n\\nConferisce Att/Vel/Dif/Res +5 all'unit\u00e0, l'unit\u00e0\\ninfligge +20 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto) e infligge contatore +1 al\\nnemico a ogni attacco durante lo scontro\\n(non cumulabile; si applica solo il valore pi\u00f9 alto).\\nSe l'unit\u00e0 attacca per prima e l'attacco del\\nnemico pu\u00f2 attivare la sua abilit\u00e0 speciale,\\ninfligge contatore +1 al nemico prima del suo\\nprimo attacco durante lo scontro (non \u00e8 possibile\\noltrepassare il limite massimo del contatore\\nnemico).\\n\\n\u3010Mobilit\u00e0 (resto +1; min. \uff12)\u3011\\nDopo un attacco, un'abilit\u00e0 di aiuto o\\nla distruzione di una struttura, l'unit\u00e0 pu\u00f2\\nspostarsi di un numero di spazi pari al\\nmovimento non ancora usato in quel turno\\npi\u00f9 1 (minimo \uff12; se l'unit\u00e0 ha usato un'abilit\u00e0\\ndi movimento che l'ha fatta trasferire, pu\u00f2\\nspostarsi di \uff12 spazio/i). (Una volta per\\nturno. Non cumulabile; si applica solo il valore\\npi\u00f9 alto.)"
 	},
 	{
 		"key": "MSID_H_\u58ca\u5203\u306e\u6226\u69cdR_NOSKW",
 		"value": "$aPermette l'uso di\u3010Mobilit\u00e0 (resto +1; min. \uff12)\u3011.\\n\\nConferisce Att/Vel/Dif/Res +5 all'unit\u00e0, l'unit\u00e0\\ninfligge +20 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto) e infligge contatore +1 al\\nnemico a ogni attacco durante lo scontro\\n(non cumulabile; si applica solo il valore pi\u00f9 alto).\\nSe l'unit\u00e0 attacca per prima e l'attacco del\\nnemico pu\u00f2 attivare la sua abilit\u00e0 speciale,\\ninfligge contatore +1 al nemico prima del suo\\nprimo attacco durante lo scontro (non \u00e8 possibile\\noltrepassare il limite massimo del contatore\\nnemico)."
+	},
+	{
+		"key": "MSID_H_\u58ca\u5203\u306e\u6226\u69cdR_SKWINFO",
+		"value": "\u3010Mobilit\u00e0 (resto +1; min. \uff12)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u6b8b\u308a\uff0b\uff11\u3001\u6700\u4f4e\uff09_\u88dc\u8db3\u77ed_\uff12_Data_v1008a_yukata"
 	},
 	{
 		"key": "MSID_H_\u30e9\u30af\u306e\u6751\u306e\u6697\u5668R",
@@ -676,12 +728,40 @@
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1). Efficace contro i draghi.\\n\\nConferisce\u3010La preveggente\u3011e \"l'unit\u00e0 pu\u00f2\\nspostarsi in uno spazio adiacente a un alleato\\nche si trova entro 2 spazi\" all'unit\u00e0 e agli alleati\\nentro 3 spazi dall'unit\u00e0 per 1 turno all'inizio\\ndella fase del giocatore o di quella nemica.\\n\\nSe un alleato si trova entro 6 spazi dall'unit\u00e0,\\nquando si attiva Mobilit\u00e0, gli alleati con\\nEmblema Fuoco possono muoversi in uno spazio\\nentro 2 spazi dall'unit\u00e0, anche se il movimento\\nsupera i limiti di Mobilit\u00e0.\\n\\nConferisce Att/Vel/Dif/Res +15 all'unit\u00e0, l'unit\u00e0\\ninfligge +25 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto), riduce di 15 il danno da\\nattacchi del nemico (escluse le abilit\u00e0 speciali\\ncon area d'effetto), riduce ulteriormente di 15\\nil danno da abilit\u00e0 speciali del nemico (escluse\\nle abilit\u00e0 speciali con area d'effetto) e riduce\\ndel 50% la percentuale delle abilit\u00e0 non speciali\\ndel nemico con \"riduce di X% i danni\" durante\\nlo scontro (escluse le abilit\u00e0 speciali con area\\nd'effetto)."
 	},
 	{
+		"key": "MSID_H_\u4e8c\u4eba\u306e\u30de\u30eb\u30b9\u306e\u63d0\u706f_SKWINFO",
+		"value": "\u3010La preveggente\u3011\\nMSKW_\u672a\u6765\u3092\u77e5\u308b\u8005_\u77ed_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u672a\u6765\u3092\u77e5\u308b\u8005_\u77ed_Data_v1008a_yukata_SKWINFO",
+		"value": "\u3010Mobilit\u00e0 (\uff12)\u3011\\nMSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff12_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u672a\u6765\u3092\u77e5\u308b\u8005_\u77ed_Data_v1008a_yukata",
+		"value": "Permette l'uso di\u3010Mobilit\u00e0 (\uff12)\u3011.\\n\\nConferisce Att/Vel/Dif/Res +5 all'unit\u00e0 e riduce\\ndi 7 il danno del primo attacco del nemico\\ndurante lo scontro (con \"primo attacco\" si\\nintende normalmente il primo colpo, mentre\\nper gli effetti che conferiscono \"esegue due\\nattacchi\", si intende il primo e il secondo colpo).\\nInoltre, se l'unit\u00e0 attacca per prima e se\\nl'attacco del nemico pu\u00f2 attivare la sua abilit\u00e0\\nspeciale, infligge contatore +1 al nemico prima\\ndel primo attacco del nemico durante lo scontro\\n(non \u00e8 possibile oltrepassare il limite massimo\\ndel contatore nemico)."
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff12_Data_v1008a_yukata",
+		"value": "Dopo un attacco, un'abilit\u00e0 di aiuto o\\nla distruzione di una struttura, l'unit\u00e0 pu\u00f2\\nspostarsi di \uff12 spazio/i.\\n\\n(Una volta per turno e non cumulabile.\\nSi applica solo il valore pi\u00f9 alto.)"
+	},
+	{
 		"key": "MSID_H_\u6e29\u6cc9\u306e\u770b\u677f",
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1).\\n\\nSe il contatore dell'abilit\u00e0 speciale dell'unit\u00e0 \u00e8\\nal massimo all'inizio del turno, conferisce\\ncontatore -2 all'unit\u00e0; se \u00e8 al massimo meno 1,\\nconferisce contatore -1 all'unit\u00e0.\\n\\nInfligge Vel/Dif -7,\u3010Fragilit\u00e0\u3011,\u3010Frena Vel\u3011\\ne\u3010Frena Dif\u3011ai nemici pi\u00f9 vicini e ai nemici\\nentro 2 spazi da quei nemici durante le loro\\nprossime azioni all'inizio del turno o dopo\\nl'azione dell'unit\u00e0 o dopo l'attivazione di Mobilit\u00e0.\\n\\nConferisce Att/Vel/Dif/Res +X all'unit\u00e0 (il valore\\ndi X \u00e8 pari al numero di bonus e penalit\u00e0 attivi\\nsull'unit\u00e0 moltiplicato per 2, esclusi i bonus e\\nle penalit\u00e0 ai parametri, pi\u00f9 10), l'unit\u00e0 infligge\\n+25 di danno (escluse le abilit\u00e0 speciali con\\narea d'effetto), riduce di 15 il danno da attacchi\\ndel nemico (escluse le abilit\u00e0 speciali con area\\nd'effetto) e riduce ulteriormente di 15 il danno\\nda abilit\u00e0 speciali del nemico durante lo scontro\\n(escluse le abilit\u00e0 speciali con area d'effetto).\\n\\n\u3010Fragilit\u00e0\u3011\\nGli attacchi del nemico infliggono +10 danni.\\n\\n\u3010Frena Vel\u3011\\nLa Vel dell'unit\u00e0 diminuisce durante lo scontro\\ndi un valore pari al numero di Penalit\u00e0 attive\\nsull'unit\u00e0 pi\u00f9 4, escluse le penalit\u00e0 ai parametri\\n(massimo 8).\\n\\n\u3010Frena Dif\u3011\\nLa Dif dell'unit\u00e0 diminuisce durante lo scontro\\ndi un valore pari al numero di penalit\u00e0 attive\\nsull'unit\u00e0 pi\u00f9 4, escluse le penalit\u00e0 ai parametri\\n(massimo 8)."
 	},
 	{
 		"key": "MSID_H_\u6e29\u6cc9\u306e\u770b\u677f_NOSKW",
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1).\\n\\nSe il contatore dell'abilit\u00e0 speciale dell'unit\u00e0 \u00e8\\nal massimo all'inizio del turno, conferisce\\ncontatore -2 all'unit\u00e0; se \u00e8 al massimo meno 1,\\nconferisce contatore -1 all'unit\u00e0.\\n\\nInfligge Vel/Dif -7,\u3010Fragilit\u00e0\u3011,\u3010Frena Vel\u3011\\ne\u3010Frena Dif\u3011ai nemici pi\u00f9 vicini e ai nemici\\nentro 2 spazi da quei nemici durante le loro\\nprossime azioni all'inizio del turno o dopo\\nl'azione dell'unit\u00e0 o dopo l'attivazione di Mobilit\u00e0.\\n\\nConferisce Att/Vel/Dif/Res +X all'unit\u00e0 (il valore\\ndi X \u00e8 pari al numero di bonus e penalit\u00e0 attivi\\nsull'unit\u00e0 moltiplicato per 2, esclusi i bonus e\\nle penalit\u00e0 ai parametri, pi\u00f9 10), l'unit\u00e0 infligge\\n+25 di danno (escluse le abilit\u00e0 speciali con\\narea d'effetto), riduce di 15 il danno da attacchi\\ndel nemico (escluse le abilit\u00e0 speciali con area\\nd'effetto) e riduce ulteriormente di 15 il danno\\nda abilit\u00e0 speciali del nemico durante lo scontro\\n(escluse le abilit\u00e0 speciali con area d'effetto)."
+	},
+	{
+		"key": "MSID_H_\u6e29\u6cc9\u306e\u770b\u677f_SKWINFO",
+		"value": "\u3010Fragilit\u00e0\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1008a_yukata\\n\u3010Frena Vel\u3011\\nMSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1008a_yukata\\n\u3010Frena Dif\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1008a_yukata",
+		"value": "La Vel dell'unit\u00e0 diminuisce durante lo scontro\\ndi un valore pari al numero di Penalit\u00e0 attive\\nsull'unit\u00e0 pi\u00f9 4, escluse le penalit\u00e0 ai parametri\\n(massimo 8)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1008a_yukata",
+		"value": "La Dif dell'unit\u00e0 diminuisce durante lo scontro\\ndi un valore pari al numero di penalit\u00e0 attive\\nsull'unit\u00e0 pi\u00f9 4, escluse le penalit\u00e0 ai parametri\\n(massimo 8)."
 	},
 	{
 		"key": "MSID_H_\u6e29\u6cc9\u306e\u6e6f\u6876",
@@ -692,12 +772,28 @@
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1). Efficace contro le unit\u00e0\\ncorazzate e quelle che usano spada, lancia,\\nascia e arco neutro.\\n\\nConferisce Att/Vel +6,\u3010Sensibilit\u00e0\u3011\\ne\u3010Nega att. doppi\u3011all'unit\u00e0 e agli alleati\\nentro 2 spazi dall'unit\u00e0 per 1 turno all'inizio\\ndella fase del giocatore o di quella nemica.\\n\\nConferisce Att/Vel/Dif/Res +15 all'unit\u00e0, l'unit\u00e0\\ninfligge +25 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto) e riduce di 15 il danno da\\nattacchi del nemico durante lo scontro (escluse\\nle abilit\u00e0 speciali con area d'effetto). Se l'unit\u00e0\\npu\u00f2 eseguire un attacco doppio riducendo di 10\\nla differenza di Vel necessaria all'unit\u00e0 per\\neseguirlo (esclusi quelli garantiti o annullati),\\nattiva\u3010Doppio potente 100%\u3011durante lo scontro.\\n\\nSe \u00e8 il primo scontro di ogni turno in cui l'unit\u00e0\\nattacca per prima un nemico di tipo corazzato o\\nche usa spada, lancia, ascia o arco neutro, o \u00e8\\nil primo scontro di ogni turno in cui un nemico\\ndi tipo corazzato o che usa spada, lancia, ascia\\no arco neutro attacca per primo, riduce il danno\\ndel primo attacco del nemico fino a un massimo\\ndi 1 durante lo scontro (con \"primo attacco\" si\\nintende normalmente il primo colpo, mentre per\\ngli effetti che conferiscono \"esegue due attacchi\",\\nsi intende il primo e il secondo colpo)."
 	},
 	{
+		"key": "MSID_H_\u6e29\u6cc9\u306e\u6e6f\u6876_SKWINFO",
+		"value": "\u3010Sensibilit\u00e0\u3011\\nMSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1008a_yukata\\n\u3010Nega att. doppi\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u8ffd\u6483\u52b9\u679c_\u77ed_Data_v1008a_yukata\\n\u3010Doppio potente 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1008a_yukata",
+		"value": "Att/Vel/Dif/Res dell'unit\u00e0 aumentano di\\nun valore pari al numero di tipi di Bonus,\\nesclusi i bonus ai parametri, e di Penalit\u00e0,\\nescluse le penalit\u00e0 ai parametri, attivi sulla\\nsquadra del giocatore e del nemico durante\\nlo scontro (massimo 7)."
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u8ffd\u6483\u52b9\u679c_\u77ed_Data_v1008a_yukata",
+		"value": "Se l'unit\u00e0 ha Vel superiore rispetto al nemico,\\nannulla gli effetti che garantiscono attacchi\\ndoppi al nemico e quelli che impediscono\\nattacchi doppi all'unit\u00e0 durante lo scontro."
+	},
+	{
 		"key": "MSID_H_\u9b54\u5668\u30fb\u30a2\u30d2\u30eb\u306e\u6e6f\u6876",
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1).\\n\\nInfligge Vel/Res -7,\u3010Fragilit\u00e0\u3011e\u3010Discordia\u3011ai\\nnemici pi\u00f9 vicini e ai nemici entro 2 spazi da quei\\nnemici durante le loro prossime azioni all'inizio\\ndel turno o dopo l'azione dell'unit\u00e0 o dopo\\nl'attivazione di Mobilit\u00e0.\\n\\nConferisce Att/Vel/Dif/Res +15 all'unit\u00e0, l'unit\u00e0\\ninfligge +25 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto), riduce di 15 il danno da\\nattacchi del nemico (escluse le abilit\u00e0 speciali\\ncon area d'effetto) e riduce del 50%\\nla percentuale delle abilit\u00e0 non speciali del\\nnemico con \"riduce di X% i danni\" durante\\nlo scontro (escluse le abilit\u00e0 speciali con\\narea d'effetto).\\n\\n\u3010Fragilit\u00e0\u3011\\nGli attacchi del nemico infliggono +10 danni.\\n\\n\u3010Discordia\u3011\\nInfligge Att/Vel/Dif/Res -X all'unit\u00e0 durante\\nlo scontro (il valore di X \u00e8 pari a 2 pi\u00f9 il numero\\ndi alleati entro 2 spazi dall'unit\u00e0; massimo 5)."
 	},
 	{
 		"key": "MSID_H_\u9b54\u5668\u30fb\u30a2\u30d2\u30eb\u306e\u6e6f\u6876_NOSKW",
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1).\\n\\nInfligge Vel/Res -7,\u3010Fragilit\u00e0\u3011e\u3010Discordia\u3011ai\\nnemici pi\u00f9 vicini e ai nemici entro 2 spazi da quei\\nnemici durante le loro prossime azioni all'inizio\\ndel turno o dopo l'azione dell'unit\u00e0 o dopo\\nl'attivazione di Mobilit\u00e0.\\n\\nConferisce Att/Vel/Dif/Res +15 all'unit\u00e0, l'unit\u00e0\\ninfligge +25 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto), riduce di 15 il danno da\\nattacchi del nemico (escluse le abilit\u00e0 speciali\\ncon area d'effetto) e riduce del 50%\\nla percentuale delle abilit\u00e0 non speciali del\\nnemico con \"riduce di X% i danni\" durante\\nlo scontro (escluse le abilit\u00e0 speciali con\\narea d'effetto)."
+	},
+	{
+		"key": "MSID_H_\u9b54\u5668\u30fb\u30a2\u30d2\u30eb\u306e\u6e6f\u6876_SKWINFO",
+		"value": "\u3010Fragilit\u00e0\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1008a_yukata\\n\u3010Discordia\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1008a_yukata"
 	},
 	{
 		"key": "MSID_H_\u771f\u904b\u547d\u3092\u5909\u3048\u308b\uff01",
@@ -708,12 +804,40 @@
 		"value": "$aSposta il bersaglio alleato sul lato opposto\\ndell'unit\u00e0. Conferisce\u3010Svolta del destino\u3011\\ne\u3010Doppio colpo\u3011all'unit\u00e0 e al bersaglio alleato\\nper 1 turno, conferisce contatore -1 all'unit\u00e0 e\\nal bersaglio alleato, e conferisce i bonus\\ndell'unit\u00e0 al bersaglio alleato e viceversa\\n(una volta per turno; i bonus conferiti non\\ncomprendono quelli ai parametri invertiti\\nda Panico).\\n\\nSe l'unit\u00e0 ha usato un'abilit\u00e0 di aiuto nel turno\\nin corso, conferisce un'altra azione all'unit\u00e0\\ndopo Mobilit\u00e0 e permette di nuovo l'uso di\\nMobilit\u00e0 se questa \u00e8 gi\u00e0 stata attivata\\n(una volta per turno; non si attiva quando\\nsubisce gli effetti delle trappole in Blitz eterei\\ndurante Mobilit\u00e0).\\n\\nL'effetto di\u3010Doppio colpo\u3011conferito all'esercito\\ndel giocatore si attiver\u00e0 anche se la seguente\\ncondizione si verifica: \"se l'unit\u00e0 attacca per\\nprima e si trova entro 2 spazi da un alleato con\\nDoppio colpo (unit\u00e0 esclusa)\"."
 	},
 	{
+		"key": "MSID_H_\u771f\u904b\u547d\u3092\u5909\u3048\u308b\uff01_SKWINFO",
+		"value": "\u3010Svolta del destino\u3011\\nMSKW_\u904b\u547d\u3092\u5909\u3048\u308b\uff01_Data_v1008a_yukata\\n\u3010Doppio colpo\u3011\\nMSKW_\u30c7\u30e5\u30a2\u30eb\u30a2\u30bf\u30c3\u30af_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u904b\u547d\u3092\u5909\u3048\u308b\uff01_Data_v1008a_yukata_SKWINFO",
+		"value": "\u3010Mobilit\u00e0 (\uff12)\u3011\\nMSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff12_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u904b\u547d\u3092\u5909\u3048\u308b\uff01_Data_v1008a_yukata",
+		"value": "Permette l'uso di\u3010Mobilit\u00e0 (\uff12)\u3011.\\n\\nConferisce Att/Vel/Dif/Res +5 all'unit\u00e0 e l'unit\u00e0\\ninfligge danni aggiuntivi pari al numero di bonus\\ne di penalit\u00e0 attivi sull'unit\u00e0, esclusi i bonus e\\nle penalit\u00e0 ai parametri, moltiplicato per 3,\\ndurante lo scontro (massimo 15; incluse\\nle abilit\u00e0 speciali con area d'effetto)."
+	},
+	{
+		"key": "MSKW_\u30c7\u30e5\u30a2\u30eb\u30a2\u30bf\u30c3\u30af_Data_v1008a_yukata",
+		"value": "Se l'unit\u00e0 attacca per prima ed \u00e8 adiacente a\\nun alleato con Doppio colpo (unit\u00e0 esclusa),\\nl'unit\u00e0 esegue due attacchi (solo per 1 turno\\ne non cumulabile)."
+	},
+	{
 		"key": "MSID_H_\u6b63\u771f\u708e\u306e\u7d0b\u7ae0",
 		"value": "$aAumenta i danni di un valore pari alla Vel\\ndell'unit\u00e0 all'attivazione dell'abilit\u00e0 speciale.\\n\\nI nemici con 1 di Rgg non possono spostarsi\\nattraverso spazi adiacenti all'unit\u00e0 (non ha\\neffetto su nemici con abilit\u00e0 Passaggio).\\n\\nI nemici con 2 di Rgg non possono spostarsi\\nattraverso spazi entro 2 spazi dall'unit\u00e0 (non\\nha effetto su nemici con abilit\u00e0 Passaggio).\\n\\nConferisce Att/Vel/Dif/Res +7,\u3010Liberazione Vel\u3011\\ne\u3010Emblema Fuoco\u3011e\u3010Nega Panico\u3011all'unit\u00e0\\ne agli alleati entro 3 spazi dall'unit\u00e0 per 1 turno\\nall'inizio della fase del giocatore o di quella\\nnemica.\\n\\nRiduce del 40% il danno da attacchi del nemico\\n(escluse le abilit\u00e0 speciali con area d'effetto) e\\nannulla gli effetti che conferiscono \"contatore -X\"\\nal nemico o che infliggono \"contatore +X\"\\nall'unit\u00e0 durante lo scontro.\\n\\n\u3010Liberazione Vel\u3011\\nLa Vel aumenta durante lo scontro di un valore\\npari al numero di bonus attivi sull'unit\u00e0,\\nesclusi i bonus ai parametri, +4 (massimo 8).\\n\\n\u3010Emblema Fuoco\u3011\\nAnnulla i bonus \"efficace contro\" per tutti i tipi\\ndi movimento.\\n\\nAtt/Vel/Dif/Res dell'unit\u00e0 aumentano di\\nun valore pari al pi\u00f9 alto tra i bonus attivi\\nsu ognuno di quei parametri dell'unit\u00e0 e degli\\nalleati entro 2 spazi dall'unit\u00e0 (ogni parametro\\n\u00e8 calcolato singolarmente) e riduce di 10\\nil danno del primo attacco del nemico durante\\nlo scontro (con \"primo attacco\" si intende\\nnormalmente il primo colpo, mentre per\\ngli effetti che conferiscono \"esegue due\\nattacchi\", si intende il primo e il secondo colpo).\\n\\n\u3010Nega Panico\u3011\\nSe l'unit\u00e0 subisce Panico (i bonus diventano\\npenalit\u00e0), annulla l'effetto \"i bonus del bersaglio\\ndiventano penalit\u00e0\" per 1 turno."
 	},
 	{
 		"key": "MSID_H_\u6b63\u771f\u708e\u306e\u7d0b\u7ae0_NOSKW",
 		"value": "$aAumenta i danni di un valore pari alla Vel\\ndell'unit\u00e0 all'attivazione dell'abilit\u00e0 speciale.\\n\\nI nemici con 1 di Rgg non possono spostarsi\\nattraverso spazi adiacenti all'unit\u00e0 (non ha\\neffetto su nemici con abilit\u00e0 Passaggio).\\n\\nI nemici con 2 di Rgg non possono spostarsi\\nattraverso spazi entro 2 spazi dall'unit\u00e0 (non\\nha effetto su nemici con abilit\u00e0 Passaggio).\\n\\nConferisce Att/Vel/Dif/Res +7,\u3010Liberazione Vel\u3011\\ne\u3010Emblema Fuoco\u3011e\u3010Nega Panico\u3011all'unit\u00e0\\ne agli alleati entro 3 spazi dall'unit\u00e0 per 1 turno\\nall'inizio della fase del giocatore o di quella\\nnemica.\\n\\nRiduce del 40% il danno da attacchi del nemico\\n(escluse le abilit\u00e0 speciali con area d'effetto) e\\nannulla gli effetti che conferiscono \"contatore -X\"\\nal nemico o che infliggono \"contatore +X\"\\nall'unit\u00e0 durante lo scontro."
+	},
+	{
+		"key": "MSID_H_\u6b63\u771f\u708e\u306e\u7d0b\u7ae0_SKWINFO",
+		"value": "\u3010Liberazione Vel\u3011\\nMSKW_\u901f\u3055\u306e\u89e3\u653e_\u77ed_Data_v1008a_yukata\\n\u3010Emblema Fuoco\u3011\\nMSKW_\u708e\u306e\u7d0b\u7ae0_Data_v1008a_yukata\\n\u3010Nega Panico\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u30d1\u30cb\u30c3\u30af_\u88dc\u8db3\u77ed_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u708e\u306e\u7d0b\u7ae0_Data_v1008a_yukata",
+		"value": "Annulla i bonus \"efficace contro\" per tutti i tipi\\ndi movimento.\\n\\nAtt/Vel/Dif/Res dell'unit\u00e0 aumentano di\\nun valore pari al pi\u00f9 alto tra i bonus attivi\\nsu ognuno di quei parametri dell'unit\u00e0 e degli\\nalleati entro 2 spazi dall'unit\u00e0 (ogni parametro\\n\u00e8 calcolato singolarmente) e riduce di 10\\nil danno del primo attacco del nemico durante\\nlo scontro (con \"primo attacco\" si intende\\nnormalmente il primo colpo, mentre per\\ngli effetti che conferiscono \"esegue due\\nattacchi\", si intende il primo e il secondo colpo)."
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u30d1\u30cb\u30c3\u30af_\u88dc\u8db3\u77ed_Data_v1008a_yukata",
+		"value": "Se l'unit\u00e0 subisce Panico (i bonus diventano\\npenalit\u00e0), annulla l'effetto \"i bonus del bersaglio\\ndiventano penalit\u00e0\" per 1 turno."
 	},
 	{
 		"key": "MSID_H_\u9060\u53cd\u30fb\u653b\u901f\u5b88\u306e\u7d46",
@@ -728,12 +852,32 @@
 		"value": "$aConferisce\u3010Nega Trappola veggente\u3011all'unit\u00e0\\nper 1 turno all'inizio del turno.\\n\\nSe l'unit\u00e0 usa un'abilit\u00e0 Sprone o di aiuto al\\nmovimento su un alleato o viceversa,\\nconferisce\u3010Nega Trappola veggente\u3011agli\\nalleati entro 3 spazi dall'unit\u00e0 e dall'alleato\\n(inclusi l'unit\u00e0 e l'alleato) dopo lo spostamento\\nper 1 turno.\\n\\nSe l'unit\u00e0 attacca per prima o si trova entro 3\\nspazi da un alleato, Att/Vel dell'unit\u00e0 aumentano\\ndi un valore pari al numero di bonus attivi sul\\nnemico pi\u00f9 10 (massimo 14; esclusi i bonus ai\\nparametri), l'unit\u00e0 infligge +X di danno (escluse\\nle abilit\u00e0 speciali con area d'effetto), riduce di X\\nil danno del primo attacco del nemico (con\\n\"primo attacco\" si intende normalmente il primo\\ncolpo, mentre per gli effetti che conferiscono\\n\"esegue due attacchi\", si intende il primo e\\nil secondo colpo; se Trappola veggente \u00e8 attiva\\nsul nemico, il valore di X \u00e8 pari a 15; altrimenti,\\n\u00e8 pari a 7) e riduce del 50% la percentuale delle\\nabilit\u00e0 non speciali del nemico con \"riduce di X%\\ni danni\" durante lo scontro (escluse le abilit\u00e0\\nspeciali con area d'effetto)."
 	},
 	{
+		"key": "MSID_H_\u653b\u6483\u901f\u3055\u306e\u4e88\u77e5\u9006\u7528_SKWINFO",
+		"value": "\u3010Nega Trappola veggente\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u4e88\u77e5\u306e\u7f60_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u4e88\u77e5\u306e\u7f60_Data_v1008a_yukata_SKWINFO",
+		"value": "\u3010Trappola veggente\u3011\\nMSKW_\u4e88\u77e5\u306e\u7f60_\u77ed_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u4e88\u77e5\u306e\u7f60_Data_v1008a_yukata",
+		"value": "Annulla gli effetti di\u3010Trappola veggente\u3011del\\nnemico."
+	},
+	{
+		"key": "MSKW_\u4e88\u77e5\u306e\u7f60_\u77ed_Data_v1008a_yukata",
+		"value": "Se il nemico attacca per primo ed \u00e8 il primo\\nattacco del turno in corso (la fase del giocatore\\ne quella nemica sono considerate\\nseparatamente), attiva i seguenti effetti:\\n- Annulla l'attacco del nemico e la sua azione\\nrisulta completata.\\n- Infligge Isolamento e lo stato che impedisce\\ndi contrattaccare il nemico durante la sua\\nprossima azione.\\n- Annulla Trappola veggente sul tuo esercito.\\n\\n(Questi effetti si attivano dopo le trappole in\\nBlitz eterei, ma prima di Aiuto; non si attivano\\nin Pedine di Loki.)"
+	},
+	{
 		"key": "MSID_H_\u653b\u6483\u5b88\u5099\u306e\u4e88\u77e5\u9006\u7528",
 		"value": "$aConferisce\u3010Nega Trappola veggente\u3011all'unit\u00e0\\nper 1 turno all'inizio del turno.\\n\\nSe l'unit\u00e0 usa un'abilit\u00e0 Sprone o di aiuto al\\nmovimento su un alleato o viceversa,\\nconferisce\u3010Nega Trappola veggente\u3011agli\\nalleati entro 3 spazi dall'unit\u00e0 e dall'alleato\\n(inclusi l'unit\u00e0 e l'alleato) dopo lo spostamento\\nper 1 turno.\\n\\nSe l'unit\u00e0 attacca per prima o si trova entro 3\\nspazi da un alleato, Att/Dif dell'unit\u00e0 aumentano\\ndi un valore pari al numero di bonus attivi sul\\nnemico pi\u00f9 10 (massimo 14; esclusi i bonus ai\\nparametri), l'unit\u00e0 infligge +X di danno (escluse\\nle abilit\u00e0 speciali con area d'effetto), riduce di X\\nil danno del primo attacco del nemico (con\\n\"primo attacco\" si intende normalmente il primo\\ncolpo, mentre per gli effetti che conferiscono\\n\"esegue due attacchi\", si intende il primo e\\nil secondo colpo; se Trappola veggente \u00e8 attiva\\nsul nemico, il valore di X \u00e8 pari a 15; altrimenti,\\n\u00e8 pari a 7) e riduce del 50% la percentuale delle\\nabilit\u00e0 non speciali del nemico con \"riduce di X%\\ni danni\" durante lo scontro (escluse le abilit\u00e0\\nspeciali con area d'effetto).\\n\\n\u3010Nega Trappola veggente\u3011\\nAnnulla gli effetti di\u3010Trappola veggente\u3011del\\nnemico.\\n\\n\u3010Trappola veggente\u3011\\nSe il nemico attacca per primo ed \u00e8 il primo\\nattacco del turno in corso (la fase del giocatore\\ne quella nemica sono considerate\\nseparatamente), attiva i seguenti effetti:\\n- Annulla l'attacco del nemico e la sua azione\\nrisulta completata.\\n- Infligge Isolamento e lo stato che impedisce\\ndi contrattaccare il nemico durante la sua\\nprossima azione.\\n- Annulla Trappola veggente sul tuo esercito.\\n\\n(Questi effetti si attivano dopo le trappole in\\nBlitz eterei, ma prima di Aiuto; non si attivano\\nin Pedine di Loki.)"
 	},
 	{
 		"key": "MSID_H_\u653b\u6483\u5b88\u5099\u306e\u4e88\u77e5\u9006\u7528_NOSKW",
 		"value": "$aConferisce\u3010Nega Trappola veggente\u3011all'unit\u00e0\\nper 1 turno all'inizio del turno.\\n\\nSe l'unit\u00e0 usa un'abilit\u00e0 Sprone o di aiuto al\\nmovimento su un alleato o viceversa,\\nconferisce\u3010Nega Trappola veggente\u3011agli\\nalleati entro 3 spazi dall'unit\u00e0 e dall'alleato\\n(inclusi l'unit\u00e0 e l'alleato) dopo lo spostamento\\nper 1 turno.\\n\\nSe l'unit\u00e0 attacca per prima o si trova entro 3\\nspazi da un alleato, Att/Dif dell'unit\u00e0 aumentano\\ndi un valore pari al numero di bonus attivi sul\\nnemico pi\u00f9 10 (massimo 14; esclusi i bonus ai\\nparametri), l'unit\u00e0 infligge +X di danno (escluse\\nle abilit\u00e0 speciali con area d'effetto), riduce di X\\nil danno del primo attacco del nemico (con\\n\"primo attacco\" si intende normalmente il primo\\ncolpo, mentre per gli effetti che conferiscono\\n\"esegue due attacchi\", si intende il primo e\\nil secondo colpo; se Trappola veggente \u00e8 attiva\\nsul nemico, il valore di X \u00e8 pari a 15; altrimenti,\\n\u00e8 pari a 7) e riduce del 50% la percentuale delle\\nabilit\u00e0 non speciali del nemico con \"riduce di X%\\ni danni\" durante lo scontro (escluse le abilit\u00e0\\nspeciali con area d'effetto)."
+	},
+	{
+		"key": "MSID_H_\u653b\u6483\u5b88\u5099\u306e\u4e88\u77e5\u9006\u7528_SKWINFO",
+		"value": "\u3010Nega Trappola veggente\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u4e88\u77e5\u306e\u7f60_Data_v1008a_yukata"
 	},
 	{
 		"key": "MSID_H_\u771f\u5c01\u5370\u306e\u76fe",
@@ -744,12 +888,28 @@
 		"value": "$aInfligge Att/Vel/Dif -5 al nemico, infligge danni\\naggiuntivi pari al 20% della Vel dell'unit\u00e0\\n(escluse le abilit\u00e0 speciali con area d'effetto),\\nriduce il danno da attacchi del nemico di\\nun valore pari al 20% della Vel dell'unit\u00e0\\n(escluse le abilit\u00e0 speciali con area d'effetto),\\nripristina 7 PS all'unit\u00e0 quando l'unit\u00e0 infligge\\ndanni al nemico e conferisce effetti basati sul\\nvalore totale dei bonus garantiti ai 3 alleati con\\nil totale dei bonus pi\u00f9 elevato (unit\u00e0 esclusa)\\ndurante lo scontro: se il totale \u00e8 almeno 20 e se\\nl'unit\u00e0 pu\u00f2 eseguire un attacco doppio riducendo\\ndi 10 la differenza di Vel necessaria all'unit\u00e0 per\\neseguirlo (esclusi quelli garantiti o annullati),\\nattiva\u3010Doppio potente 100%\u3011; se \u00e8 almeno 40\\ne se il nemico attacca per primo, l'unit\u00e0 pu\u00f2\\neffettuare un contrattacco anticipato; e se \u00e8\\nalmeno 60, annulla gli effetti che impediscono\\nall'unit\u00e0 di contrattaccare. Inoltre, se \u00e8 il primo\\nscontro di ogni turno in cui il nemico attacca\\nper primo l'unit\u00e0, l'eventuale attacco doppio\\navr\u00e0 luogo prima del prossimo attacco\\ndell'avversario."
 	},
 	{
+		"key": "MSID_H_\u771f\u5c01\u5370\u306e\u76fe_SKWINFO",
+		"value": "\u3010Doppio potente 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1008a_yukata"
+	},
+	{
 		"key": "MSID_H_\u771f\u8aad\u307f\u901a\u308a\u3067\u3059\uff01",
 		"value": "$aPermette l'uso di Mobilit\u00e0 (2).\\n\\nConferisce\u3010Grido di battaglia\u3011all'unit\u00e0 e agli\\nalleati entro 2 spazi dall'unit\u00e0 e\\ninfligge\u3010Grido silenzioso\u3011ai nemici pi\u00f9\\nvicini e ai nemici entro 2 spazi da quei\\nnemici durante le loro prossime azioni\\nall'inizio del turno o dopo l'azione\\ndell'unit\u00e0 o dopo l'attivazione di Mobilit\u00e0.\\nSe l'unit\u00e0 ha usato un'abilit\u00e0 di aiuto nel\\nturno in corso, conferisce un'altra azione\\nall'unit\u00e0 dopo Mobilit\u00e0 (inclusi i casi in cui\\nl'azione si \u00e8 conclusa a causa di Mobilit\u00e0\\nlimitata) e permette di nuovo l'uso di Mobilit\u00e0\\nse questa \u00e8 gi\u00e0 stata attivata (una volta per\\nturno; non si attiva quando subisce gli effetti\\ndelle trappole in Blitz eterei durante Mobilit\u00e0).\\n\\nPer l'unit\u00e0 e gli alleati sulla mappa\\ncon\u3010Grido di battaglia\u3011attivo, se \u00e8 il primo\\nscontro di ogni turno in cui l'unit\u00e0 o l'alleato\\nattaccano, e se \u00e8 il primo scontro di ogni turno\\ndel bersaglio nemico attaccato da quell'unit\u00e0\\ne quegli alleati, se\u3010Grido silenzioso\u3011\u00e8 attivo sul\\nnemico, riduce il danno del primo attacco\\ndel nemico fino a un massimo di 1 durante lo\\nscontro (con \"primo attacco\" si intende\\nnormalmente il primo colpo, mentre per gli\\neffetti che conferiscono \"esegue due attacchi\",\\nsi intende il primo e il secondo colpo).\\n\\nInfligge Att/Vel/Res -5 al nemico e l'unit\u00e0 infligge\\n+X moltiplicato per 5 di danno (massimo 25;\\nescluse le abilit\u00e0 speciali con area d'effetto) e\\nriduce di X moltiplicato per 3 il danno da attacchi\\ndel nemico durante lo scontro (massimo 15;\\nescluse le abilit\u00e0 speciali con area d'effetto;\\nil valore di X \u00e8 pari al totale dei bonus attivi\\nsull'unit\u00e0, esclusi i bonus ai parametri, pi\u00f9\\nil numero di penalit\u00e0 attive sul nemico, escluse\\nle penalit\u00e0 ai parametri). Se l'unit\u00e0 pu\u00f2 eseguire\\nun attacco doppio riducendo di 10 la differenza\\ndi Vel necessaria all'unit\u00e0 per eseguirlo (esclusi\\nquelli garantiti o annullati),\\nattiva\u3010Doppio potente 100%\u3011\\ndurante lo scontro.\\n\\n\u3010Grido di battaglia\u3011\\nConferisce Att/Vel/Dif/Res +5 all'unit\u00e0 durante\\nlo scontro. Inoltre, se l'attacco dell'unit\u00e0 pu\u00f2\\nattivare la sua abilit\u00e0 speciale, conferisce\\ncontatore -X all'unit\u00e0 prima del suo primo\\nattacco durante lo scontro (il valore di X \u00e8 pari\\na 1 se l'unit\u00e0 pu\u00f2 attivare l'effetto \"l'unit\u00e0\\nesegue due attacchi\" o se il limite massimo del\\ncontatore dell'unit\u00e0 viene ridotto (contatore -X);\\nin caso contrario, il valore di X \u00e8 uguale a 2).\\n(Solo per 1 turno.)\\n\\n\u3010Grido silenzioso\u3011\\nInfligge Att/Vel/Dif/Res -5 all'unit\u00e0 durante\\nlo scontro. Se l'attacco dell'unit\u00e0 pu\u00f2 attivare\\nla sua abilit\u00e0 speciale, infligge contatore +1\\nall'unit\u00e0 prima del suo primo attacco durante\\nlo scontro (non \u00e8 possibile oltrepassare il limite\\nmassimo del contatore dell'unit\u00e0). Se il limite\\nmassimo del contatore dell'unit\u00e0 viene ridotto\\n(contatore -X) e se l'attacco del nemico pu\u00f2\\nattivare la sua abilit\u00e0 speciale, conferisce\\ncontatore -1 al nemico prima del primo attacco\\ndell'unit\u00e0 durante lo scontro.\\n\\n\u3010Doppio potente 100%\u3011\\nAttiva un attacco doppio aggiuntivo subito\\ndopo l'attacco doppio dell'unit\u00e0 e infligge\\ndanni aggiuntivi pari al 100% del danno inflitto\\ndall'attacco dell'unit\u00e0 (se l'unit\u00e0 non pu\u00f2\\neseguire un attacco doppio, questo effetto\\nsi attiva quando l'attacco doppio avrebbe\\navuto luogo; questo effetto viene considerato\\nun attacco doppio, quindi si applicano gli effetti\\ncome \"riduce di X% i danni\", ma non gli effetti\\nche impediscono gli attacchi doppi o gli effetti\\n\"esegue due attacchi\"; non cumulabile;\\nsi applica solo il valore pi\u00f9 alto)."
 	},
 	{
 		"key": "MSID_H_\u771f\u8aad\u307f\u901a\u308a\u3067\u3059\uff01_NOSKW",
 		"value": "$aPermette l'uso di Mobilit\u00e0 (2).\\n\\nConferisce\u3010Grido di battaglia\u3011all'unit\u00e0 e agli\\nalleati entro 2 spazi dall'unit\u00e0 e\\ninfligge\u3010Grido silenzioso\u3011ai nemici pi\u00f9\\nvicini e ai nemici entro 2 spazi da quei\\nnemici durante le loro prossime azioni\\nall'inizio del turno o dopo l'azione\\ndell'unit\u00e0 o dopo l'attivazione di Mobilit\u00e0.\\nSe l'unit\u00e0 ha usato un'abilit\u00e0 di aiuto nel\\nturno in corso, conferisce un'altra azione\\nall'unit\u00e0 dopo Mobilit\u00e0 (inclusi i casi in cui\\nl'azione si \u00e8 conclusa a causa di Mobilit\u00e0\\nlimitata) e permette di nuovo l'uso di Mobilit\u00e0\\nse questa \u00e8 gi\u00e0 stata attivata (una volta per\\nturno; non si attiva quando subisce gli effetti\\ndelle trappole in Blitz eterei durante Mobilit\u00e0).\\n\\nPer l'unit\u00e0 e gli alleati sulla mappa\\ncon\u3010Grido di battaglia\u3011attivo, se \u00e8 il primo\\nscontro di ogni turno in cui l'unit\u00e0 o l'alleato\\nattaccano, e se \u00e8 il primo scontro di ogni turno\\ndel bersaglio nemico attaccato da quell'unit\u00e0\\ne quegli alleati, se\u3010Grido silenzioso\u3011\u00e8 attivo sul\\nnemico, riduce il danno del primo attacco\\ndel nemico fino a un massimo di 1 durante lo\\nscontro (con \"primo attacco\" si intende\\nnormalmente il primo colpo, mentre per gli\\neffetti che conferiscono \"esegue due attacchi\",\\nsi intende il primo e il secondo colpo).\\n\\nInfligge Att/Vel/Res -5 al nemico e l'unit\u00e0 infligge\\n+X moltiplicato per 5 di danno (massimo 25;\\nescluse le abilit\u00e0 speciali con area d'effetto) e\\nriduce di X moltiplicato per 3 il danno da attacchi\\ndel nemico durante lo scontro (massimo 15;\\nescluse le abilit\u00e0 speciali con area d'effetto;\\nil valore di X \u00e8 pari al totale dei bonus attivi\\nsull'unit\u00e0, esclusi i bonus ai parametri, pi\u00f9\\nil numero di penalit\u00e0 attive sul nemico, escluse\\nle penalit\u00e0 ai parametri). Se l'unit\u00e0 pu\u00f2 eseguire\\nun attacco doppio riducendo di 10 la differenza\\ndi Vel necessaria all'unit\u00e0 per eseguirlo (esclusi\\nquelli garantiti o annullati),\\nattiva\u3010Doppio potente 100%\u3011\\ndurante lo scontro."
+	},
+	{
+		"key": "MSID_H_\u771f\u8aad\u307f\u901a\u308a\u3067\u3059\uff01_SKWINFO",
+		"value": "\u3010Grido di battaglia\u3011\\nMSKW_\u4e03\u8272\u306e\u53eb\u3073_Data_v1008a_yukata\\n\u3010Grido silenzioso\u3011\\nMSKW_\u4e03\u8272\u306e\u56c1\u304d_Data_v1008a_yukata\\n\u3010Doppio potente 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u4e03\u8272\u306e\u53eb\u3073_Data_v1008a_yukata",
+		"value": "Conferisce Att/Vel/Dif/Res +5 all'unit\u00e0 durante\\nlo scontro. Inoltre, se l'attacco dell'unit\u00e0 pu\u00f2\\nattivare la sua abilit\u00e0 speciale, conferisce\\ncontatore -X all'unit\u00e0 prima del suo primo\\nattacco durante lo scontro (il valore di X \u00e8 pari\\na 1 se l'unit\u00e0 pu\u00f2 attivare l'effetto \"l'unit\u00e0\\nesegue due attacchi\" o se il limite massimo del\\ncontatore dell'unit\u00e0 viene ridotto (contatore -X);\\nin caso contrario, il valore di X \u00e8 uguale a 2).\\n(Solo per 1 turno.)"
+	},
+	{
+		"key": "MSKW_\u4e03\u8272\u306e\u56c1\u304d_Data_v1008a_yukata",
+		"value": "Infligge Att/Vel/Dif/Res -5 all'unit\u00e0 durante\\nlo scontro. Se l'attacco dell'unit\u00e0 pu\u00f2 attivare\\nla sua abilit\u00e0 speciale, infligge contatore +1\\nall'unit\u00e0 prima del suo primo attacco durante\\nlo scontro (non \u00e8 possibile oltrepassare il limite\\nmassimo del contatore dell'unit\u00e0). Se il limite\\nmassimo del contatore dell'unit\u00e0 viene ridotto\\n(contatore -X) e se l'attacco del nemico pu\u00f2\\nattivare la sua abilit\u00e0 speciale, conferisce\\ncontatore -1 al nemico prima del primo attacco\\ndell'unit\u00e0 durante lo scontro."
 	},
 	{
 		"key": "MSID_H_\u771f\u611b\u3092\u4fe1\u3058\u307e\u3059\u304b\uff1f",
@@ -766,6 +926,18 @@
 	{
 		"key": "MSID_H_\u53cc\u754c\u30de\u30eb\u30b9_NOSKW",
 		"value": "$aConferisce\u3010Risonanza: lame\u3011,\u3010Bonus estremo\u3011,\\ne\u3010Liberazione Att\u3011all'unit\u00e0 e agli alleati che\\nvengono dagli stessi titoli da cui proviene l'unit\u00e0\\nper 1 turno.\\n\\nUna volta usata, l'abilit\u00e0 armonica non pu\u00f2 essere\\nattivata di nuovo immediatamente. Se \u00e8 stata gi\u00e0\\nusata, questa abilit\u00e0 armonica diventa di nuovo\\nutilizzabile all'inizio di ogni terzo turno (1, 4, 7\\ne cos\u00ec via)."
+	},
+	{
+		"key": "MSID_H_\u53cc\u754c\u30de\u30eb\u30b9_SKWINFO",
+		"value": "\u3010Risonanza: lame\u3011\\nMSKW_\u53cc\u754c\u52b9\u679c\u30fb\u5203_Data_v1008a_yukata\\n\u3010Bonus estremo\u3011\\nMSKW_\u771f\u5f37\u5316\u5897\u5e45_Data_v1008a_yukata\\n\u3010Liberazione Att\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u53cc\u754c\u52b9\u679c\u30fb\u5203_Data_v1008a_yukata",
+		"value": "Conferisce Att/Vel +4 durante lo scontro\\nper 1 turno."
+	},
+	{
+		"key": "MSKW_\u771f\u5f37\u5316\u5897\u5e45_Data_v1008a_yukata",
+		"value": "Att/Vel/Dif/Res aumentano durante lo scontro\\ndi un valore pari al pi\u00f9 alto tra i bonus attivi\\nsu ognuno di quei parametri dell'unit\u00e0 e degli\\nalleati entro 2 spazi dall'unit\u00e0 per 1 turno.\\nOgni parametro \u00e8 calcolato singolarmente."
 	},
 	{
 		"key": "MSID_H_\u6f01\u795e\u306e\u6075\u69cd\u6539",
@@ -786,6 +958,18 @@
 	{
 		"key": "MSID_H_\u58ca\u5203\u306e\u6226\u69cd\u6539_NOSKW",
 		"value": "$aConferisce Att +3.\\n\\nInfligge Att/Vel/Dif -7,\u3010Panico\u3011e\u3010Sabotaggio\u3011\\nai nemici con l'Att, la Vel e la Dif maggiore nella\\npropria squadra e ai nemici entro 2 spazi da\\nquei nemici durante le loro prossime azioni\\nall'inizio del turno e dopo l'azione dell'unit\u00e0\\n(se Mobilit\u00e0 si attiva, dopo Mobilit\u00e0).\\n\\nInfligge Att/Dif -6 e Vel -5 al nemico, riduce di\\n15 il danno da attacchi del nemico (escluse\\nle abilit\u00e0 speciali con area d'effetto) e l'unit\u00e0\\nesegue un attacco doppio durante lo scontro."
+	},
+	{
+		"key": "MSID_H_\u58ca\u5203\u306e\u6226\u69cd\u6539_SKWINFO",
+		"value": "\u3010Panico\u3011\\nMSKW_\u30d1\u30cb\u30c3\u30af_\u77ed_Data_v1008a_yukata\\n\u3010Sabotaggio\u3011\\nMSKW_\u6df7\u4e71_\u77ed_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u30d1\u30cb\u30c3\u30af_\u77ed_Data_v1008a_yukata",
+		"value": "I bonus dell'unit\u00e0 diventano penalit\u00e0."
+	},
+	{
+		"key": "MSKW_\u6df7\u4e71_\u77ed_Data_v1008a_yukata",
+		"value": "Att/Vel/Dif/Res dell'unit\u00e0 diminuiscono durante\\nlo scontro di un valore pari alla pi\u00f9 alta tra\\nle penalit\u00e0 attive su ognuno di quei parametri\\ndell'unit\u00e0 e degli alleati entro 2 spazi dall'unit\u00e0.\\nOgni parametro \u00e8 calcolato singolarmente."
 	},
 	{
 		"key": "MID_CHAPTER_TITLE_CX126",

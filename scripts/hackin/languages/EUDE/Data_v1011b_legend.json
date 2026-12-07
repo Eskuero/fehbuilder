@@ -812,12 +812,52 @@
 		"value": "$aDie Einheit kann unabh\u00e4ngig vom Abstand zum\\nGegner kontern.\\n\\nZu Beginn der Spieler- oder Gegnerphase erhal-\\nten die Einheit und Verb\u00fcndete im Umkreis von\\n3 Feldern der Einheit\u3010Angr.-Befreiung\u3011,\\n\u3010Ver.-Befreiung\u3011und\u3010Reflex\u3011f\u00fcr 1 Zug.\\n\\nIst das Feld der Einheit nicht durch ihr Team\\nmit einem G\u00f6ttliche Ader-Effekt belegt worden\\nnachdem in der Gegnerphase die Effekte zu\\nBeginn der Runde ausgel\u00f6st wurden, wirkt auf\\ndieses Feld f\u00fcr 1 Zug\u3010G\u00f6ttliche Ader (Eis)\u3011\\n(ausgenommen Teleport-Felder im Revierkampf).\\n\\nGreift der Gegner einen Verb\u00fcndeten auf der\\nKarte an und wird dieser Verb\u00fcndete im Kampf\\nbesiegt, wirkt nach dem Kampf f\u00fcr 1 Zug\\n\u3010G\u00f6ttliche Ader (Eis)\u3011auf das Feld der Einheit\\nund auf das dieses Verb\u00fcndeten (ausgenommen\\nTeleport-Felder im Revierkampf).\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +10, sie\\nf\u00fcgt +7 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung), der Schaden durch\\ngegnerische Angriffe wird um 7 verringert (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung)\\nund Effekte, die der Einheit \"Erholungszeit wird\\num X zur\u00fcckgesetzt\" zuf\u00fcgen, werden im Kampf\\naufgehoben.\\n\\nIst das Feld der Einheit durch ihr Team mit\\neinem G\u00f6ttliche Ader-Effekt belegt worden,\\nwird der Schaden durch gegnerische Angriffe\\nim Kampf auf 0 reduziert (ausgenommen Spe-\\nzialangriffe mit Fl\u00e4chenwirkung; R\u00f8kkr erleiden\\nmindestens 1 Schaden).\\n\\nIst das Feld der Einheit nach dem Kampf durch\\nihr Team mit einem G\u00f6ttliche Ader-Effekt belegt\\nworden, wird dieser aufgehoben. (Wird ein\\nG\u00f6ttliche Ader-Effekt gleichzeitig angewandt,\\nzerst\u00f6rt und aufgehoben, geschehen Anwendung,\\nZerst\u00f6rung und Aufhebung des Effekts nach-\\neinander.)"
 	},
 	{
+		"key": "MSID_H_\u4eba\u306e\u5fc3\u3092_SKWINFO",
+		"value": "\u3010Angr.-Befreiung\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1011b_legend\\n\u3010Ver.-Befreiung\u3011\\nMSKW_\u5b88\u5099\u306e\u89e3\u653e_\u77ed_Data_v1011b_legend\\n\u3010Reflex\u3011\\nMSKW_\u53cd\u5c04_Data_v1011b_legend\\n\u3010G\u00f6ttliche Ader (Eis)\u3011\\nMSKW_\u5929\u8108\u30fb\u6c37_\u77ed_Data_v1011b_legend"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1011b_legend",
+		"value": "Gew\u00e4hrt im Kampf Bonus auf Angr. in H\u00f6he der\\nAnzahl an Auftrieb-Effekten, die auf die Einheit\\nwirken, ausgenommen Werteboni, +4 (max. 8)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u89e3\u653e_\u77ed_Data_v1011b_legend",
+		"value": "Gew\u00e4hrt im Kampf Bonus auf Ver. in H\u00f6he der\\nAnzahl an Auftrieb-Effekten, die auf die Einheit\\nwirken, ausgenommen Werteboni, +4 (max. 8)."
+	},
+	{
+		"key": "MSKW_\u53cd\u5c04_Data_v1011b_legend",
+		"value": "Der Schaden durch den ersten Angriff des Geg-\\nners wird im Kampf um 7 verringert (normaler-\\nweise bezieht sich \"erster Angriff\" auf den ersten\\nSchlag; bei Effekten, die \"Einheit greift 2-mal an\"\\ngew\u00e4hren, sind der erste und zweite Schlag ge-\\nmeint) und der n\u00e4chste Angriff der Einheit f\u00fcgt\\nzus\u00e4tzlichen Schaden in H\u00f6he des Gesamtwerts\\ndes beim ersten Angriff des Gegners reduzierten\\nSchadens zu (auch durch andere F\u00e4higkeiten;\\nwird am Ende des Kampfes zur\u00fcckgesetzt).\\n(F\u00fcr 1 Zug.)"
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u6c37_\u77ed_Data_v1011b_legend",
+		"value": "Auf diesem Feld gilt folgender Status: F\u00fcr Gegner\\nz\u00e4hlt das Feld als unpassierbares Gel\u00e4nde, w\u00e4h-\\nrend der Status aktiv ist. Der Status ist zerst\u00f6rbar\\n(mit 1 KP). Verb\u00fcndete k\u00f6nnen auf das Feld\\nziehen und es besetzen. Besetzt ein Verb\u00fcndeter\\nein Feld, auf das G\u00f6ttliche Ader (Eis) wirkt, wird\\nbei Angriffen auf dieses Feld vorrangig nicht die\\nG\u00f6ttliche Ader (Eis) zerst\u00f6rt, sondern der Ver-\\nb\u00fcndete wird getroffen (kann nicht bei \"Lokis\\nBauern\" ausgel\u00f6st werden)."
+	},
+	{
 		"key": "MSID_H_\u6b7b\u306e\u738b\u306e\u540d\u306b\u304a\u3044\u3066",
 		"value": "$aZu Beginn der Spieler- oder Gegnerphase erhal-\\nten die Einheit und Verb\u00fcndete im Umkreis von\\n2 Feldern der Einheit\u3010Wahrlich befl\u00fcgelt\u3011und\\n\u3010Sch\u00f6pfungspuls\u3011f\u00fcr 1 Zug.\\n\\nZu Beginn des Zuges wirkt f\u00fcr 1 Zug\\n\u3010G\u00f6ttliche Ader (Nebel)\u3011auf die Felder der\\nGegner mit der geringsten Entfernung und\\nauf jedes Feld im Umkreis von 2 Feldern\\ndieser Felder.\\n\\nInitiiert die Einheit den Kampf, wirkt nach dem\\nKampf f\u00fcr 1 Zug\u3010G\u00f6ttliche Ader (Nebel)\u3011auf\\ndas Feld des Ziels und auf jedes Feld im Umkreis\\nvon 2 Feldern des Ziels.\\n\\nHat die Einheit im aktuellen Zug bereits angegrif-\\nfen, erh\u00e4lt sie nach 2. Schritt eine weitere Aktion\\n(auch wenn ihre Aktion durch Schrittlimit beendet\\nwurde) und 2. Schritt wird erneut gew\u00e4hrt (1-mal\\npro Zug; wird nicht ausgel\u00f6st, wenn in \u00c4therraub-\\nz\u00fcgen w\u00e4hrend 2. Schritt Falleneffekte auf die\\nEinheit wirken).\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +5, sie\\nf\u00fcgt +7 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung), der Schaden durch\\ngegnerische Angriffe wird um 7 verringert (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung)\\nund die Erholungszeit der Einheit wird vor ihrem\\nersten Folgeangriff im Kampf um 2 beschleunigt.\\n\\nVerwendet der Gegner keine Magie oder St\u00e4be,\\nerleidet er im Kampf Angr./Ges./Ver./Res. -X\\n(X = Wert von\u3010Gro\u00dfes Talent\u3011des Gegners;\\njeder Wert wird einzeln berechnet).\\n\\n\u3010Wahrlich befl\u00fcgelt\u3011\\nVerleiht im Kampf Angr./Ges./Ver./Res. +X\\n(X = Anzahl der Felder zwischen Anfangs- und\\nEndposition des Kampfinitiators x2; max. 8).\\n\\n\u3010Sch\u00f6pfungspuls\u3011\\nKann der Angriff der Einheit ihren Spezialangriff\\nausl\u00f6sen, wird ihre Erholungszeit vor ihrem\\nersten Angriff im Kampf um X beschleunigt\\n(X = Anzahl an auf den Gegner wirkenden\\nStrafe-Effekten, ausgenommen Werteverrin-\\ngerungen; max. 2). (F\u00fcr 1 Zug.)\\n\\n\u3010G\u00f6ttliche Ader (Nebel)\u3011\\nAuf diesem Feld gelten die folgenden Effekte:\\nDer Gegner erleidet Angr./Ges./Ver./Res. -5 und\\nseine Boni werden im Kampf aufgehoben.\\n\\n\u3010Gro\u00dfes Talent\u3011\\nWendet den Effekt von Gro\u00dfes Talent (+X) auf\\nbestimmte Statuswerte an (bis zum Ende des\\nKampfes; der max. Wert von X wird durch die\\nStatuswert-Obergrenze von 99 bestimmt; jeder\\nStatuswert wird einzeln berechnet und kann\\nden H\u00f6chstwert der jeweiligen F\u00e4higkeit nicht\\n\u00fcberschreiten; Werteerh\u00f6hungen werden nicht\\nals Bonuseffekte behandelt)."
 	},
 	{
 		"key": "MSID_H_\u6b7b\u306e\u738b\u306e\u540d\u306b\u304a\u3044\u3066_NOSKW",
 		"value": "$aZu Beginn der Spieler- oder Gegnerphase erhal-\\nten die Einheit und Verb\u00fcndete im Umkreis von\\n2 Feldern der Einheit\u3010Wahrlich befl\u00fcgelt\u3011und\\n\u3010Sch\u00f6pfungspuls\u3011f\u00fcr 1 Zug.\\n\\nZu Beginn des Zuges wirkt f\u00fcr 1 Zug\\n\u3010G\u00f6ttliche Ader (Nebel)\u3011auf die Felder der\\nGegner mit der geringsten Entfernung und\\nauf jedes Feld im Umkreis von 2 Feldern\\ndieser Felder.\\n\\nInitiiert die Einheit den Kampf, wirkt nach dem\\nKampf f\u00fcr 1 Zug\u3010G\u00f6ttliche Ader (Nebel)\u3011auf\\ndas Feld des Ziels und auf jedes Feld im Umkreis\\nvon 2 Feldern des Ziels.\\n\\nHat die Einheit im aktuellen Zug bereits angegrif-\\nfen, erh\u00e4lt sie nach 2. Schritt eine weitere Aktion\\n(auch wenn ihre Aktion durch Schrittlimit beendet\\nwurde) und 2. Schritt wird erneut gew\u00e4hrt (1-mal\\npro Zug; wird nicht ausgel\u00f6st, wenn in \u00c4therraub-\\nz\u00fcgen w\u00e4hrend 2. Schritt Falleneffekte auf die\\nEinheit wirken).\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +5, sie\\nf\u00fcgt +7 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung), der Schaden durch\\ngegnerische Angriffe wird um 7 verringert (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung)\\nund die Erholungszeit der Einheit wird vor ihrem\\nersten Folgeangriff im Kampf um 2 beschleunigt.\\n\\nVerwendet der Gegner keine Magie oder St\u00e4be,\\nerleidet er im Kampf Angr./Ges./Ver./Res. -X\\n(X = Wert von\u3010Gro\u00dfes Talent\u3011des Gegners;\\njeder Wert wird einzeln berechnet)."
+	},
+	{
+		"key": "MSID_H_\u6b7b\u306e\u738b\u306e\u540d\u306b\u304a\u3044\u3066_SKWINFO",
+		"value": "\u3010Wahrlich befl\u00fcgelt\u3011\\nMSKW_\u771f\u596e\u6fc0_Data_v1011b_legend\\n\u3010Sch\u00f6pfungspuls\u3011\\nMSKW_\u958b\u95e2\u306e\u9f13\u52d5_\u88dc\u8db3\u77ed_Data_v1011b_legend\\n\u3010G\u00f6ttliche Ader (Nebel)\u3011\\nMSKW_\u5929\u8108\u30fb\u7634\u6c17_\u77ed_Data_v1011b_legend\\n\u3010Gro\u00dfes Talent\u3011\\nMSKW_\u5927\u5668_Data_v1011b_legend"
+	},
+	{
+		"key": "MSKW_\u771f\u596e\u6fc0_Data_v1011b_legend",
+		"value": "Verleiht im Kampf Angr./Ges./Ver./Res. +X\\n(X = Anzahl der Felder zwischen Anfangs- und\\nEndposition des Kampfinitiators x2; max. 8)."
+	},
+	{
+		"key": "MSKW_\u958b\u95e2\u306e\u9f13\u52d5_\u88dc\u8db3\u77ed_Data_v1011b_legend",
+		"value": "Kann der Angriff der Einheit ihren Spezialangriff\\nausl\u00f6sen, wird ihre Erholungszeit vor ihrem\\nersten Angriff im Kampf um X beschleunigt\\n(X = Anzahl an auf den Gegner wirkenden\\nStrafe-Effekten, ausgenommen Werteverrin-\\ngerungen; max. 2). (F\u00fcr 1 Zug.)"
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u7634\u6c17_\u77ed_Data_v1011b_legend",
+		"value": "Auf diesem Feld gelten die folgenden Effekte:\\nDer Gegner erleidet Angr./Ges./Ver./Res. -5 und\\nseine Boni werden im Kampf aufgehoben."
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1011b_legend",
+		"value": "Wendet den Effekt von Gro\u00dfes Talent (+X) auf\\nbestimmte Statuswerte an (bis zum Ende des\\nKampfes; der max. Wert von X wird durch die\\nStatuswert-Obergrenze von 99 bestimmt; jeder\\nStatuswert wird einzeln berechnet und kann\\nden H\u00f6chstwert der jeweiligen F\u00e4higkeit nicht\\n\u00fcberschreiten; Werteerh\u00f6hungen werden nicht\\nals Bonuseffekte behandelt)."
 	},
 	{
 		"key": "MSID_H_\u30b5\u30a4\u30ec\u30b9\u30ac\u30fc\u30c9\u30fb\u5e83",

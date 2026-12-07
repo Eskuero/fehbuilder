@@ -16,6 +16,14 @@
 		"value": "$aDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +X x2, sie\\nf\u00fcgt +X x3 Schaden zu (ausgenommen Spezial-\\nangriffe mit Fl\u00e4chenwirkung) und der Schaden\\ndurch gegnerische Angriffe wird im Kampf um\\nX x3 verringert (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung; X = Anzahl an Verb\u00fcndeten\\nauf der Karte, auf die der \"Gesetz von Sacae\"-\\nEffekt wirkt, inkl. Einheit; max. 3).\\n\\nInitiiert die Einheit den Kampf, erleiden das Ziel\\nund Gegner im Umkreis von 2 Feldern des\\nZiels bis nach ihren n\u00e4chsten Aktionen\\n\u3010Geteilte Ausbeute+\u3011nach dem Kampf.\\n(F\u00fcr 1 Zug.)"
 	},
 	{
+		"key": "MID_ENHANCE_FORMAL_HELP_118_SKWINFO",
+		"value": "\u3010Geteilte Ausbeute+\u3011\\nMSKW_\u6226\u679c\u79fb\u8b72\u30fb\u5e83\u57df_Data_v1009b_saka"
+	},
+	{
+		"key": "MSKW_\u6226\u679c\u79fb\u8b72\u30fb\u5e83\u57df_Data_v1009b_saka",
+		"value": "Die Einheit erleidet im Kampf Angr./Ges./Ver./\\nRes. -5 und durch Nicht-Spezialf\u00e4higkeiten der\\nEinheit ausgel\u00f6ste \"Schaden wird um X % ver-\\nringert\"-Effekte werden aufgehoben (ausgenom-\\nmen Spezialangriffe mit Fl\u00e4chenwirkung).\\n\\nFolgendes gilt f\u00fcr die gesamte Karte einmal pro\\nZug: Initiiert der Gegner den Kampf und wird die\\nEinheit im Kampf besiegt, erh\u00e4lt dieser Gegner\\nnach dem Kampf eine weitere Aktion (dieser Ef-\\nfekt hat Vorrang vor anderen \u00e4hnlichen Effekten\\nbis auf Geteilte Ausbeute; sind dieser Status und\\nGeteilte Ausbeute zur gleichen Zeit aktiv, gelten\\nsie beide als ausgel\u00f6st; \u00e4hnliche Effekte bis auf\\nGeteilte Ausbeute gelten als nicht ausgel\u00f6st)."
+	},
+	{
 		"key": "MID_ENHANCE_HELP_118",
 		"value": "Umso st\u00e4rker, je mehr Verb\u00fcndete denselben\\n  Effekt haben; Gegner erleiden nach dem\\n  Kampf Geteilte Ausbeute"
 	},
@@ -648,12 +656,36 @@
 		"value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\\n\\nZu Beginn der Spieler- oder Gegnerphase erhal-\\nten die Einheit und Verb\u00fcndete im Umkreis von\\n2 Feldern der Einheit f\u00fcr 1 Zug\u3010Zeittor\u3011,\\n\u3010Empathie\u3011und Angr./Res. +6.\\n\\nHat ein Verb\u00fcndeter den Kampf initiiert und wirkt\\n\u3010Zeittor\u3011auf ihn, erh\u00e4lt dieser Verb\u00fcndete nach\\ndem Kampf eine weitere Aktion (wurde zur glei-\\nchen Zeit ein weiterer Effekt durch eine F\u00e4higkeit\\ndieses Verb\u00fcndeten aktiviert, der ihm eine weite-\\nre Aktion gew\u00e4hrt, wie etwa Wirbelwind, wird\\ndieser Effekt als nicht ausgel\u00f6st gewertet; wurde\\nzur gleichen Zeit ein weiterer Effekt anderweitig\\naktiviert, der diesem Verb\u00fcndeten eine weitere\\nAktion gew\u00e4hrt, wird dieser Effekt als ausgel\u00f6st\\ngewertet; 1-mal pro Zug).\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +15, sie\\nf\u00fcgt +25 Schaden zu (einschlie\u00dflich Spezialan-\\ngriffe mit Fl\u00e4chenwirkung) und der Schaden\\ndurch gegnerische Angriffe wird im Kampf\\num 15 verringert (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung).\\n\\nInitiiert die Einheit den Kampf, werden abh\u00e4ngig\\nvom Spezialangriff der Einheit die folgenden\\nEffekte ausgel\u00f6st: Ist die Einheit mit einem Spe-\\nzialangriff mit Fl\u00e4chenwirkung ausger\u00fcstet, wird\\nihre Erholungszeit um X beschleunigt, bevor der\\nSpezialangriff vor dem Kampf ausgel\u00f6st wird; ist\\ndie Einheit mit einem Spezialangriff ausger\u00fcstet,\\nder ausgel\u00f6st wird, wenn sie angreift (ausgenom-\\nmen Spezialangriffe mit Fl\u00e4chenwirkung), wird\\nihre Erholungszeit vor ihrem ersten Angriff im\\nKampf um X beschleunigt (X = Anzahl der Felder\\nzwischen Anfangs- und Endposition der Einheit\\noder Anzahl an Z\u00fcgen; h\u00f6herer Wert gilt; max. 3)."
 	},
 	{
+		"key": "MSID_H_\u5e0c\u671b\u306e\u5973\u795e\u306e\u8056\u5177_SKWINFO",
+		"value": "\u3010Zeittor\u3011\\nMSKW_\u6642\u306e\u9580_Data_v1009b_saka\\n\u3010Empathie\u3011\\nMSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1009b_saka"
+	},
+	{
+		"key": "MSKW_\u6642\u306e\u9580_Data_v1009b_saka",
+		"value": "Verb\u00fcndete im Umkreis von 4 Feldern der Ein-\\nheit k\u00f6nnen sich auf ein benachbartes Feld der\\nEinheit bewegen (nur in diesem Zug)."
+	},
+	{
+		"key": "MSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1009b_saka",
+		"value": "Die Einheit erh\u00e4lt im Kampf Angr./Ges./Ver./\\nRes + X (X = Anzahl an verschiedenen Arten\\nvon Auftrieb-Effekten, ausgenommen Werte-\\nboni, und Strafe-Effekten, ausgenommen Wer-\\nteverringerungen, die auf das Team des Spielers\\nund das gegnerische Team wirken; max. 7)."
+	},
+	{
 		"key": "MSID_H_\u30b5\u30ab\u306e\u5a18\u4e8c\u4eba\u306e\u5f13",
 		"value": "$aGew\u00e4hrt\u30102. Schritt (\uff12)\u3011.\\nBeschleunigt Spezialangriffe (Erholungszeit -1).\\nEffektiv gegen Flugeinheiten.\\n\\nDie Einheit und Verb\u00fcndete innerhalb von 3 Rei-\\nhen oder 3 Spalten um die Einheit erhalten Angr./\\nGes./Ver./Res. +X (Einheit: X = 15; Verb\u00fcndete:\\nX = 5), sie f\u00fcgen +Y Schaden zu (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung; Einheit:\\nY = 25, Verb\u00fcndete: Y = 10) und ihre Erholungs-\\nzeit wird vor ihrem ersten Folgeangriff im Kampf\\num 2 beschleunigt.\\n\\nDer Schaden durch gegnerische Angriffe wird um\\n15 verringert (ausgenommen Spezialangriffe mit\\nFl\u00e4chenwirkung), Effekte, die der Einheit \"Erho-\\nlungszeit wird um X zur\u00fcckgesetzt\" zuf\u00fcgen, wer-\\nden im Kampf aufgehoben und nach dem Kampf\\nwerden bei der Einheit 7 KP wiederhergestellt.\\n\\nDie Einheit kann den folgenden\u3010Stil\u3011verwenden:\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015 Stil: Astrasturm \u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nDie Einheit kann unabh\u00e4ngig von ihrer Reichweite\\nGegner, die sich im Umkreis von 6 Feldern der\\nEinheit und innerhalb von 3 Reihen oder 3 Spalten\\num die Einheit befinden, angreifen.\\n\\nWird mindestens eine der folgenden Bedingungen\\nerf\u00fcllt, erleidet die Einheit einen Gegenangriff:\\nDer Gegner ist gepanzert mit Rw. = 2, er kann\\nunabh\u00e4ngig vom Abstand zur Einheit kontern\\noder die Rw. des Gegners = Distanz zwischen\\nEinheit und Gegner.\\n\\nDie Einheit kann sich weder bewegen noch Ob-\\njekte angreifen, Effekte, die sich auf die Bewe-\\ngung nach dem Kampf auswirken, erfolgen nicht,\\ndie Spezialangriffe mit Fl\u00e4chenwirkung der Ein-\\nheit k\u00f6nnen nicht ausgel\u00f6st werden und die von\\n2. Schritt gew\u00e4hrte verbleibende Bewegung wird\\nals 0 gewertet. Die Reichweite des Effekts dieser\\nF\u00e4higkeit wird als 2 gewertet. Dieser Stil kann\\nnur 1-mal pro Zug angewendet werden.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n\\n\u30102. Schritt (\uff12)\u3011\\nNach einem Angriff, einer Beistehf\u00e4higkeit oder\\nnach der Zerst\u00f6rung eines Objektes kann sich\\ndie Einheit \uff12 Feld(er) bewegen.\\n(1-mal pro Zug. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)\\n\\n\u3010Stil\u3011\\nWechsle den Stil, indem du unten auf dem Bild-\\nschirm auf das Stil-Symbol tippst.\\n\\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\\nAktion ausf\u00fchrt. Es ist nicht m\u00f6glich, einen Stil\\nzu verwenden, wenn die Einheit \u00fcber \"Kombi\"\\nentsandt wird oder wenn die Einheit \u00fcber meh-\\nrere F\u00e4higkeiten verf\u00fcgt, die einen Stil haben."
 	},
 	{
 		"key": "MSID_H_\u30b5\u30ab\u306e\u5a18\u4e8c\u4eba\u306e\u5f13_NOSKW",
 		"value": "$aGew\u00e4hrt\u30102. Schritt (\uff12)\u3011.\\nBeschleunigt Spezialangriffe (Erholungszeit -1).\\nEffektiv gegen Flugeinheiten.\\n\\nDie Einheit und Verb\u00fcndete innerhalb von 3 Rei-\\nhen oder 3 Spalten um die Einheit erhalten Angr./\\nGes./Ver./Res. +X (Einheit: X = 15; Verb\u00fcndete:\\nX = 5), sie f\u00fcgen +Y Schaden zu (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung; Einheit:\\nY = 25, Verb\u00fcndete: Y = 10) und ihre Erholungs-\\nzeit wird vor ihrem ersten Folgeangriff im Kampf\\num 2 beschleunigt.\\n\\nDer Schaden durch gegnerische Angriffe wird um\\n15 verringert (ausgenommen Spezialangriffe mit\\nFl\u00e4chenwirkung), Effekte, die der Einheit \"Erho-\\nlungszeit wird um X zur\u00fcckgesetzt\" zuf\u00fcgen, wer-\\nden im Kampf aufgehoben und nach dem Kampf\\nwerden bei der Einheit 7 KP wiederhergestellt.\\n\\nDie Einheit kann den folgenden\u3010Stil\u3011verwenden:\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015 Stil: Astrasturm \u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nDie Einheit kann unabh\u00e4ngig von ihrer Reichweite\\nGegner, die sich im Umkreis von 6 Feldern der\\nEinheit und innerhalb von 3 Reihen oder 3 Spalten\\num die Einheit befinden, angreifen.\\n\\nWird mindestens eine der folgenden Bedingungen\\nerf\u00fcllt, erleidet die Einheit einen Gegenangriff:\\nDer Gegner ist gepanzert mit Rw. = 2, er kann\\nunabh\u00e4ngig vom Abstand zur Einheit kontern\\noder die Rw. des Gegners = Distanz zwischen\\nEinheit und Gegner.\\n\\nDie Einheit kann sich weder bewegen noch Ob-\\njekte angreifen, Effekte, die sich auf die Bewe-\\ngung nach dem Kampf auswirken, erfolgen nicht,\\ndie Spezialangriffe mit Fl\u00e4chenwirkung der Ein-\\nheit k\u00f6nnen nicht ausgel\u00f6st werden und die von\\n2. Schritt gew\u00e4hrte verbleibende Bewegung wird\\nals 0 gewertet. Die Reichweite des Effekts dieser\\nF\u00e4higkeit wird als 2 gewertet. Dieser Stil kann\\nnur 1-mal pro Zug angewendet werden.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
+	},
+	{
+		"key": "MSID_H_\u30b5\u30ab\u306e\u5a18\u4e8c\u4eba\u306e\u5f13_SKWINFO",
+		"value": "\u30102. Schritt (\uff12)\u3011\\nMSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff12_Data_v1009b_saka\\n\u3010Stil\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1009b_saka"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff12_Data_v1009b_saka",
+		"value": "Nach einem Angriff, einer Beistehf\u00e4higkeit oder\\nnach der Zerst\u00f6rung eines Objektes kann sich\\ndie Einheit \uff12 Feld(er) bewegen.\\n(1-mal pro Zug. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)"
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1009b_saka",
+		"value": "Wechsle den Stil, indem du unten auf dem Bild-\\nschirm auf das Stil-Symbol tippst.\\n\\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\\nAktion ausf\u00fchrt. Es ist nicht m\u00f6glich, einen Stil\\nzu verwenden, wenn die Einheit \u00fcber \"Kombi\"\\nentsandt wird oder wenn die Einheit \u00fcber meh-\\nrere F\u00e4higkeiten verf\u00fcgt, die einen Stil haben."
 	},
 	{
 		"key": "MSID_H_\u8349\u539f\u306e\u98fe\u308a\u5f13",
@@ -664,6 +696,22 @@
 		"value": "$aGew\u00e4hrt\u30102. Schritt (Entf.; Max. \uff13, min. \uff11)\u3011.\\nBeschleunigt Spezialangriffe (Erholungszeit -1).\\nEffektiv gegen Bestien, berittene Einheiten und\\nFlugeinheiten.\\n\\nIst der Gegner im Kampf eine Bestie, berittene\\nEinheit oder Flugeinheit, werden gegnerische\\nSchutz-Effekte nicht ausgel\u00f6st.\\n\\nZu Beginn der Spieler- oder Gegnerphase erhal-\\nten die Einheit und Verb\u00fcndete im Umkreis von\\n2 Feldern der Einheit f\u00fcr 1 Zug Angr./Ges. +6,\\n\u3010Wahrlich befl\u00fcgelt\u3011und \"die Reduzierung des\\nSchadens bei Gegnern mit der Nicht-Spezialf\u00e4hig-\\nkeit 'der erlittene Schaden wird um X % verrin-\\ngert' ist im Kampf um 50 % geringer (ausgenom-\\nmen Spezialangriffe mit Fl\u00e4chenwirkung)\".\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +15, sie\\nf\u00fcgt +25 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung) und der Schaden\\ndurch gegnerische Angriffe wird im Kampf um\\n15 verringert (ausgenommen Spezialangriffe mit\\nFl\u00e4chenwirkung). Ist der Gegner zudem eine Bes-\\ntie, berittene Einheit oder Flugeinheit oder k\u00f6nnte\\ndie Einheit durch die Verringerung des f\u00fcr die\\nAusf\u00fchrung eines Folgeangriffs n\u00f6tigen Ges.-\\nWertunterschieds um 10 einen Folgeangriff\\nausf\u00fchren (garantierte oder verhinderte Folge-\\nangriffe ausgenommen) wird im Kampf\\n\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011ausgel\u00f6st."
 	},
 	{
+		"key": "MSID_H_\u8349\u539f\u306e\u98fe\u308a\u5f13_SKWINFO",
+		"value": "\u30102. Schritt (Entf.; Max. \uff13, min. \uff11)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1009b_saka\\n\u3010Wahrlich befl\u00fcgelt\u3011\\nMSKW_\u771f\u596e\u6fc0_Data_v1009b_saka\\n\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1009b_saka"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1009b_saka",
+		"value": "Nach einem Angriff, einer Beistehf\u00e4higkeit oder\\nnach der Zerst\u00f6rung eines Objektes kann sich\\ndie Einheit X Felder weit bewegen (X = Anzahl\\nan Feldern zwischen Anfangs- und Endposition\\nder Einheit vor ihrer Aktion; max. \uff13,\\nmin. \uff11; hat sich die Einheit mit\\neiner Bewegungsf\u00e4higkeit teleportiert, kann\\nsie sich \uff11 Feld(er) weit bewegen)."
+	},
+	{
+		"key": "MSKW_\u771f\u596e\u6fc0_Data_v1009b_saka",
+		"value": "Verleiht im Kampf Angr./Ges./Ver./Res. +X\\n(X = Anzahl der Felder zwischen Anfangs- und\\nEndposition des Kampfinitiators x2; max. 8)."
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1009b_saka",
+		"value": "L\u00f6st umgehend nach dem Standard-Folgeangriff\\nder Einheit einen zus\u00e4tzl. Folgeangriff aus und\\ndie Einheit f\u00fcgt zus\u00e4tzl. Schaden in H\u00f6he von\\n100 % ihres normalen Angriffsschadens zu.\\n(Kann die Einheit keinen Folgeangriff ausf\u00fchren,\\nwird dieser Effekt ausgel\u00f6st, wenn der Standard-\\nFolgeangr. ausgel\u00f6st werden w\u00fcrde. Dieser Effekt\\nwird als Folgeangr. gewertet, wodurch Effekte\\nwie \"der Schaden wird um X % verringert\" weiter-\\nhin gelten. Effekte, die Folgeangr. verhindern\\noder \"Einh. greift 2-mal an\" gew\u00e4hren, haben\\njedoch keine Wirkung. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)"
+	},
+	{
 		"key": "MSID_H_\u8349\u539f\u306e\u72e9\u4eba\u306e\u5f13",
 		"value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\\nEffektiv gegen Flugeinheiten.\\n\\nGegner mit der geringsten Entfernung sowie Geg-\\nner im Umkreis von 2 Feldern dieser Gegner er-\\nleiden zu Beginn des Zuges und nach der Aktion\\nder Einheit (wird 2. Schritt ausgel\u00f6st, nach\\n2. Schritt) bis nach ihren n\u00e4chsten Aktionen\\n\u3010Schutzlos\u3011,\u3010Sabotage\u3011und Ges./Ver. -7.\\n\\nInitiiert die Einheit oder ein Verb\u00fcndeter auf der\\nKarte den Kampf und besiegt einen Gegner, auf\\nden im Kampf der\u3010Schutzlos\u3011-Effekt wirkt, er-\\nhalten die Einheit und Verb\u00fcndete auf der Karte\\nnach dem Kampf Angr./Ges.\u3010Gro\u00dfes Talent\u3011+4.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +15, sie\\nf\u00fcgt +25 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung), der Schaden durch\\ngegnerische Angriffe wird um 15 verringert (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung)\\nund die F\u00e4higkeiten aller Gegner (aktueller\\nGegner ausgenommen) werden im Kampf\\naufgehoben.\\n\\n(Diese F\u00e4higkeit gew\u00e4hrt der Einheit\\nmax.\u3010Gro\u00dfes Talent\u3011+24 und Verb\u00fcndeten\\nmax.\u3010Gro\u00dfes Talent\u3011+12.)\\n\\n\u3010Schutzlos\u3011\\nGegnerische Angriffe f\u00fcgen +10 Schaden zu.\\n\\n\u3010Sabotage\u3011\\nDie Einheit erleidet im Kampf Angr./Ges./Ver./\\nRes. -X (X = h\u00f6chste Werteverringerung auf\\nden jeweiligen Wert der Einheit oder von Ver-\\nb\u00fcndeten im Umkreis von 2 Feldern der Einheit).\\nJeder Werteabzug wird einzeln berechnet.\\n\\n\u3010Gro\u00dfes Talent\u3011\\nWendet den Effekt von Gro\u00dfes Talent (+X) auf\\nbestimmte Statuswerte an (bis zum Ende des\\nKampfes; der max. Wert von X wird durch die\\nStatuswert-Obergrenze von 99 bestimmt; jeder\\nStatuswert wird einzeln berechnet und kann\\nden H\u00f6chstwert der jeweiligen F\u00e4higkeit nicht\\n\u00fcberschreiten; Werteerh\u00f6hungen werden nicht\\nals Bonuseffekte behandelt)."
 	},
@@ -672,12 +720,36 @@
 		"value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\\nEffektiv gegen Flugeinheiten.\\n\\nGegner mit der geringsten Entfernung sowie Geg-\\nner im Umkreis von 2 Feldern dieser Gegner er-\\nleiden zu Beginn des Zuges und nach der Aktion\\nder Einheit (wird 2. Schritt ausgel\u00f6st, nach\\n2. Schritt) bis nach ihren n\u00e4chsten Aktionen\\n\u3010Schutzlos\u3011,\u3010Sabotage\u3011und Ges./Ver. -7.\\n\\nInitiiert die Einheit oder ein Verb\u00fcndeter auf der\\nKarte den Kampf und besiegt einen Gegner, auf\\nden im Kampf der\u3010Schutzlos\u3011-Effekt wirkt, er-\\nhalten die Einheit und Verb\u00fcndete auf der Karte\\nnach dem Kampf Angr./Ges.\u3010Gro\u00dfes Talent\u3011+4.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +15, sie\\nf\u00fcgt +25 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung), der Schaden durch\\ngegnerische Angriffe wird um 15 verringert (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung)\\nund die F\u00e4higkeiten aller Gegner (aktueller\\nGegner ausgenommen) werden im Kampf\\naufgehoben.\\n\\n(Diese F\u00e4higkeit gew\u00e4hrt der Einheit\\nmax.\u3010Gro\u00dfes Talent\u3011+24 und Verb\u00fcndeten\\nmax.\u3010Gro\u00dfes Talent\u3011+12.)"
 	},
 	{
+		"key": "MSID_H_\u8349\u539f\u306e\u72e9\u4eba\u306e\u5f13_SKWINFO",
+		"value": "\u3010Schutzlos\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1009b_saka\\n\u3010Sabotage\u3011\\nMSKW_\u6df7\u4e71_\u77ed_Data_v1009b_saka\\n\u3010Gro\u00dfes Talent\u3011\\nMSKW_\u5927\u5668_Data_v1009b_saka"
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1009b_saka",
+		"value": "Gegnerische Angriffe f\u00fcgen +10 Schaden zu."
+	},
+	{
+		"key": "MSKW_\u6df7\u4e71_\u77ed_Data_v1009b_saka",
+		"value": "Die Einheit erleidet im Kampf Angr./Ges./Ver./\\nRes. -X (X = h\u00f6chste Werteverringerung auf\\nden jeweiligen Wert der Einheit oder von Ver-\\nb\u00fcndeten im Umkreis von 2 Feldern der Einheit).\\nJeder Werteabzug wird einzeln berechnet."
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1009b_saka",
+		"value": "Wendet den Effekt von Gro\u00dfes Talent (+X) auf\\nbestimmte Statuswerte an (bis zum Ende des\\nKampfes; der max. Wert von X wird durch die\\nStatuswert-Obergrenze von 99 bestimmt; jeder\\nStatuswert wird einzeln berechnet und kann\\nden H\u00f6chstwert der jeweiligen F\u00e4higkeit nicht\\n\u00fcberschreiten; Werteerh\u00f6hungen werden nicht\\nals Bonuseffekte behandelt)."
+	},
+	{
 		"key": "MSID_H_\u8349\u539f\u306e\u98a8\u547c\u3073\u306e\u5f13",
 		"value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\\nEffektiv gegen Flugeinheiten.\\nDie Einheit kann unabh\u00e4ngig vom Abstand zum\\nGegner kontern.\\n\\nDie Einheit kann durch gegnerische Felder ziehen.\\n\\nDie Einheit kann sich auf ein Feld im Umkreis\\nvon 4 Feldern der Einheit bewegen (wird als\\nTeleportieren gewertet).\\n\\nZu Beginn der Spieler- oder Gegnerphase erhal-\\nten die Einheit und Verb\u00fcndete im Umkreis von\\n2 Feldern der Einheit f\u00fcr 1 Zug\u3010Empathie\u3011,\\n\u3010Reflex\u3011und \"der Ges.-Wertunterschied, der\\nn\u00f6tig ist, damit der Gegner einen Folgeangriff\\nausf\u00fchren kann, wird im Kampf um 10 erh\u00f6ht\".\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +15, sie\\nf\u00fcgt +25 Schaden zu (ausgenommen Spezial-\\nangriffe mit Fl\u00e4chenwirkung) und der Schaden\\ndurch gegnerische Angriffe wird im Kampf\\num 15 verringert (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung). K\u00f6nnte die Einheit zudem\\ndurch die Verringerung des f\u00fcr die Ausf\u00fchrung ei-\\nnes Folgeangriffs n\u00f6tigen Ges.-Wertunterschieds\\num 10 einen Folgeangriff ausf\u00fchren (garantierte\\noder verhinderte Folgeangriffe ausgenommen),\\nwird im Kampf\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nausgel\u00f6st.\\n\\n\u3010Empathie\u3011\\nDie Einheit erh\u00e4lt im Kampf Angr./Ges./Ver./\\nRes + X (X = Anzahl an verschiedenen Arten\\nvon Auftrieb-Effekten, ausgenommen Werte-\\nboni, und Strafe-Effekten, ausgenommen Wer-\\nteverringerungen, die auf das Team des Spielers\\nund das gegnerische Team wirken; max. 7).\\n\\n\u3010Reflex\u3011\\nDer Schaden durch den ersten Angriff des Geg-\\nners wird im Kampf um 7 verringert (normaler-\\nweise bezieht sich \"erster Angriff\" auf den ersten\\nSchlag; bei Effekten, die \"Einheit greift 2-mal an\"\\ngew\u00e4hren, sind der erste und zweite Schlag ge-\\nmeint) und der n\u00e4chste Angriff der Einheit f\u00fcgt\\nzus\u00e4tzlichen Schaden in H\u00f6he des Gesamtwerts\\ndes beim ersten Angriff des Gegners reduzierten\\nSchadens zu (auch durch andere F\u00e4higkeiten;\\nwird am Ende des Kampfes zur\u00fcckgesetzt).\\n(F\u00fcr 1 Zug.)\\n\\n\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nL\u00f6st umgehend nach dem Standard-Folgeangriff\\nder Einheit einen zus\u00e4tzl. Folgeangriff aus und\\ndie Einheit f\u00fcgt zus\u00e4tzl. Schaden in H\u00f6he von\\n100 % ihres normalen Angriffsschadens zu.\\n(Kann die Einheit keinen Folgeangriff ausf\u00fchren,\\nwird dieser Effekt ausgel\u00f6st, wenn der Standard-\\nFolgeangr. ausgel\u00f6st werden w\u00fcrde. Dieser Effekt\\nwird als Folgeangr. gewertet, wodurch Effekte\\nwie \"der Schaden wird um X % verringert\" weiter-\\nhin gelten. Effekte, die Folgeangr. verhindern\\noder \"Einh. greift 2-mal an\" gew\u00e4hren, haben\\njedoch keine Wirkung. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)"
 	},
 	{
 		"key": "MSID_H_\u8349\u539f\u306e\u98a8\u547c\u3073\u306e\u5f13_NOSKW",
 		"value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\\nEffektiv gegen Flugeinheiten.\\nDie Einheit kann unabh\u00e4ngig vom Abstand zum\\nGegner kontern.\\n\\nDie Einheit kann durch gegnerische Felder ziehen.\\n\\nDie Einheit kann sich auf ein Feld im Umkreis\\nvon 4 Feldern der Einheit bewegen (wird als\\nTeleportieren gewertet).\\n\\nZu Beginn der Spieler- oder Gegnerphase erhal-\\nten die Einheit und Verb\u00fcndete im Umkreis von\\n2 Feldern der Einheit f\u00fcr 1 Zug\u3010Empathie\u3011,\\n\u3010Reflex\u3011und \"der Ges.-Wertunterschied, der\\nn\u00f6tig ist, damit der Gegner einen Folgeangriff\\nausf\u00fchren kann, wird im Kampf um 10 erh\u00f6ht\".\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +15, sie\\nf\u00fcgt +25 Schaden zu (ausgenommen Spezial-\\nangriffe mit Fl\u00e4chenwirkung) und der Schaden\\ndurch gegnerische Angriffe wird im Kampf\\num 15 verringert (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung). K\u00f6nnte die Einheit zudem\\ndurch die Verringerung des f\u00fcr die Ausf\u00fchrung ei-\\nnes Folgeangriffs n\u00f6tigen Ges.-Wertunterschieds\\num 10 einen Folgeangriff ausf\u00fchren (garantierte\\noder verhinderte Folgeangriffe ausgenommen),\\nwird im Kampf\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nausgel\u00f6st."
+	},
+	{
+		"key": "MSID_H_\u8349\u539f\u306e\u98a8\u547c\u3073\u306e\u5f13_SKWINFO",
+		"value": "\u3010Empathie\u3011\\nMSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1009b_saka\\n\u3010Reflex\u3011\\nMSKW_\u53cd\u5c04_Data_v1009b_saka\\n\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1009b_saka"
+	},
+	{
+		"key": "MSKW_\u53cd\u5c04_Data_v1009b_saka",
+		"value": "Der Schaden durch den ersten Angriff des Geg-\\nners wird im Kampf um 7 verringert (normaler-\\nweise bezieht sich \"erster Angriff\" auf den ersten\\nSchlag; bei Effekten, die \"Einheit greift 2-mal an\"\\ngew\u00e4hren, sind der erste und zweite Schlag ge-\\nmeint) und der n\u00e4chste Angriff der Einheit f\u00fcgt\\nzus\u00e4tzlichen Schaden in H\u00f6he des Gesamtwerts\\ndes beim ersten Angriff des Gegners reduzierten\\nSchadens zu (auch durch andere F\u00e4higkeiten;\\nwird am Ende des Kampfes zur\u00fcckgesetzt).\\n(F\u00fcr 1 Zug.)"
 	},
 	{
 		"key": "MSID_H_\u30cf\u30f3\u30bf\u30fc\u30dc\u30ec\u30fc",
@@ -692,12 +764,36 @@
 		"value": "$aZu Beginn der Spieler- oder Gegnerphase erhal-\\nten die Einheit und Verb\u00fcndete im Umkreis von\\n2 Feldern der Einheit\u3010Gesetz von Sacae\u3011\\nund\u3010Folge-Negation\u3011f\u00fcr 1 Zug.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +10, sie\\nf\u00fcgt +7 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung), der Schaden durch\\ngegnerische Angriffe wird um 7 verringert (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung)\\nund die F\u00e4higkeiten aller Gegner (aktueller Geg-\\nner ausgenommen) werden im Kampf aufgeho-\\nben. K\u00f6nnte die Einheit zudem durch die Verrin-\\ngerung des f\u00fcr die Ausf\u00fchrung eines Folgeangriffs\\nn\u00f6tigen Ges.-Wertunterschieds um 10 einen Fol-\\ngeangriff ausf\u00fchren (garantierte oder verhinderte\\nFolgeangriffe ausgenommen), wird im Kampf\\n\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011ausgel\u00f6st.\\n\\nBefindet sich die Einheit im Umkreis von\\n3 Feldern eines Verb\u00fcndeten, auf den der\\n\u3010Gesetz von Sacae\u3011-Effekt wirkt, und sind die\\nKP der Einheit > 1, \u00fcberlebt sie einen ansonsten\\nt\u00f6dlichen Angriff mit 1 KP (einmal pro Kampf;\\nnicht mit Effekten kombinierbar, die nicht als\\nEffekte eines Spezialangriffs z\u00e4hlen und der\\nEinheit erm\u00f6glichen, einen ansonsten t\u00f6dlichen\\nAngriff mit 1 KP zu \u00fcberleben)."
 	},
 	{
+		"key": "MSID_H_\u6b63\u771f\u30b5\u30ab\u306e\u639f_SKWINFO",
+		"value": "\u3010Gesetz von Sacae\u3011\\nMSKW_\u30b5\u30ab\u306e\u639f_Data_v1009b_saka\\n\u3010Folge-Negation\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u8ffd\u6483\u52b9\u679c_\u77ed_Data_v1009b_saka\\n\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1009b_saka"
+	},
+	{
+		"key": "MSKW_\u30b5\u30ab\u306e\u639f_Data_v1009b_saka_SKWINFO",
+		"value": "\u3010Geteilte Ausbeute+\u3011\\nMSKW_\u6226\u679c\u79fb\u8b72\u30fb\u5e83\u57df_Data_v1009b_saka"
+	},
+	{
+		"key": "MSKW_\u30b5\u30ab\u306e\u639f_Data_v1009b_saka",
+		"value": "Die Einheit erh\u00e4lt Angr./Ges./Ver./Res. +X x2, sie\\nf\u00fcgt +X x3 Schaden zu (ausgenommen Spezial-\\nangriffe mit Fl\u00e4chenwirkung) und der Schaden\\ndurch gegnerische Angriffe wird im Kampf um\\nX x3 verringert (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung; X = Anzahl an Verb\u00fcndeten\\nauf der Karte, auf die der \"Gesetz von Sacae\"-\\nEffekt wirkt, inkl. Einheit; max. 3).\\n\\nInitiiert die Einheit den Kampf, erleiden das Ziel\\nund Gegner im Umkreis von 2 Feldern des\\nZiels bis nach ihren n\u00e4chsten Aktionen\\n\u3010Geteilte Ausbeute+\u3011nach dem Kampf."
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u8ffd\u6483\u52b9\u679c_\u77ed_Data_v1009b_saka",
+		"value": "Ist Ges. der Einheit h\u00f6her als Ges. des Gegners,\\nwerden Effekte, die dem Gegner Folgeangriffe\\ngarantieren oder Folgeangriffe der Einheit ver-\\nhindern, im Kampf aufgehoben."
+	},
+	{
 		"key": "MSID_H_\u51f6\u9ce5\u306e\u4e00\u6483",
 		"value": "$aGew\u00e4hrt\u30102. Schritt (\uff12)\u3011.\\n\\nGegner mit der geringsten Entfernung sowie\\nGegner im Umkreis von 2 Feldern dieser Gegner\\nerleiden zu Beginn des Zuges und nach der\\nAktion der Einheit (wird 2. Schritt ausgel\u00f6st,\\nnach 2. Schritt) bis nach ihren n\u00e4chsten Aktionen\\nAngr./Ges./Ver. -7.\\n\\nInitiiert die Einheit den Kampf oder wirkt\\n\u3010Auftrieb\u3011auf sie, erh\u00e4lt sie Angr./Ges./\\nVer. +10, sie f\u00fcgt +X Schaden zu (ausgenom-\\nmen Spezialangriffe mit Fl\u00e4chenwirkung; X =\\n60 % der h\u00f6chsten Summe an Werteverringe-\\nrungen des Ziels und von Gegnern im Umkreis\\nvon 2 Feldern des Ziels) und der Schaden durch\\nden ersten Angriff des Gegners wird im Kampf\\num 7 verringert (normalerweise bezieht sich \"ers-\\nter Angriff\" auf den ersten Schlag; bei Effekten,\\ndie \"Einheit greift 2-mal an\" gew\u00e4hren, sind der\\nerste und zweite Schlag gemeint).\\n\\n\u30102. Schritt (\uff12)\u3011\\nNach einem Angriff, einer Beistehf\u00e4higkeit oder\\nnach der Zerst\u00f6rung eines Objektes kann sich\\ndie Einheit \uff12 Feld(er) bewegen.\\n(1-mal pro Zug. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)\\n\\n\u3010Auftrieb\u3011\\nAlle Effekte, die \"f\u00fcr 1 Zug\" oder \"nur in diesem\\nZug\" gelten. Beinhaltet Boni durch F\u00e4higkeiten\\nwie Sammeln/Verbessern und positive\\nStatuseffekte (zus\u00e4tzliche Bewegung oder\\nEffekte wie \"Dominanz\")."
 	},
 	{
 		"key": "MSID_H_\u51f6\u9ce5\u306e\u4e00\u6483_NOSKW",
 		"value": "$aGew\u00e4hrt\u30102. Schritt (\uff12)\u3011.\\n\\nGegner mit der geringsten Entfernung sowie\\nGegner im Umkreis von 2 Feldern dieser Gegner\\nerleiden zu Beginn des Zuges und nach der\\nAktion der Einheit (wird 2. Schritt ausgel\u00f6st,\\nnach 2. Schritt) bis nach ihren n\u00e4chsten Aktionen\\nAngr./Ges./Ver. -7.\\n\\nInitiiert die Einheit den Kampf oder wirkt\\n\u3010Auftrieb\u3011auf sie, erh\u00e4lt sie Angr./Ges./\\nVer. +10, sie f\u00fcgt +X Schaden zu (ausgenom-\\nmen Spezialangriffe mit Fl\u00e4chenwirkung; X =\\n60 % der h\u00f6chsten Summe an Werteverringe-\\nrungen des Ziels und von Gegnern im Umkreis\\nvon 2 Feldern des Ziels) und der Schaden durch\\nden ersten Angriff des Gegners wird im Kampf\\num 7 verringert (normalerweise bezieht sich \"ers-\\nter Angriff\" auf den ersten Schlag; bei Effekten,\\ndie \"Einheit greift 2-mal an\" gew\u00e4hren, sind der\\nerste und zweite Schlag gemeint)."
+	},
+	{
+		"key": "MSID_H_\u51f6\u9ce5\u306e\u4e00\u6483_SKWINFO",
+		"value": "\u30102. Schritt (\uff12)\u3011\\nMSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff12_Data_v1009b_saka\\n\u3010Auftrieb\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1009b_saka"
+	},
+	{
+		"key": "MSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1009b_saka",
+		"value": "Alle Effekte, die \"f\u00fcr 1 Zug\" oder \"nur in diesem\\nZug\" gelten. Beinhaltet Boni durch F\u00e4higkeiten\\nwie Sammeln/Verbessern und positive\\nStatuseffekte (zus\u00e4tzliche Bewegung oder\\nEffekte wie \"Dominanz\")."
 	},
 	{
 		"key": "MSID_H_\u653b\u9632\u4e00\u4f53\u306e\u9663",
@@ -718,6 +814,14 @@
 	{
 		"key": "MSID_H_\u53cc\u754c\u30ea\u30f32_NOSKW",
 		"value": "$aDie Einheit, Verb\u00fcndete aus denselben Spielen\\nwie die Einheit und Verb\u00fcndete, auf die der\\n\"Gesetz von Sacae\"-Effekt wirkt, erhalten\\n\u3010Resonanz: Klingen\u3011.\\n\\nErm\u00f6glicht einem bestimmten Ziel eine weitere\\nAktion und wurde 2. Schritt bereits ausgel\u00f6st,\\nwird es erneut gew\u00e4hrt (befinden sich Verb\u00fcn-\\ndete aus denselben Spielen wie die Einheit, die\\nbereits eine Aktion ausgef\u00fchrt haben, oder Ver-\\nb\u00fcndete, auf die der \"Gesetz von Sacae\"-Effekt\\nwirkt, auf der Karte, bezieht sich der Effekt auf\\nden Verb\u00fcndeten mit den h\u00f6chsten KP unter den\\nVerb\u00fcndeten, die bereits eine Aktion ausgef\u00fchrt\\nhaben; Effekt wird nicht ausgel\u00f6st, wenn mehrere\\nZiele die Bedingungen erf\u00fcllen)."
+	},
+	{
+		"key": "MSID_H_\u53cc\u754c\u30ea\u30f32_SKWINFO",
+		"value": "\u3010Resonanz: Klingen\u3011\\nMSKW_\u53cc\u754c\u52b9\u679c\u30fb\u5203_Data_v1009b_saka"
+	},
+	{
+		"key": "MSKW_\u53cc\u754c\u52b9\u679c\u30fb\u5203_Data_v1009b_saka",
+		"value": "Verleiht Angr./Ges. +4 im Kampf f\u00fcr 1 Zug."
 	},
 	{
 		"key": "MID_CHAPTER_TITLE_CX127",

@@ -388,6 +388,22 @@
 		"value": "$aAcc\u00e9l\u00e8re l'activation des aptitudes sp\u00e9ciales\\n(compteur -1).\\n\\nEn d\u00e9but de tour et apr\u00e8s l'action de l'unit\u00e9\\n(et apr\u00e8s Mobilit\u00e9 si celle-ci se d\u00e9clenche),\\ninflige\u3010Vuln\u00e9rabilit\u00e9\u3011,\u3010Cong\u00e9lation\u3011\\net\u3010D\u00e9f entrav\u00e9e\u3011aux ennemis les plus proches\\net aux ennemis \u00e0 2 cases ou moins de ces\\nderniers jusqu'\u00e0 la fin de leur phase.\\n\\nConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +15 \u00e0 l'unit\u00e9, neutralise\\nles bonus d'Atq/D\u00e9f dont l'ennemi b\u00e9n\u00e9ficie,\\nl'unit\u00e9 inflige 25 d\u00e9g\u00e2ts suppl\u00e9mentaires\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone exclues),\\nr\u00e9duit les d\u00e9g\u00e2ts des attaques de l'ennemi\\nde 15 (aptitudes sp\u00e9ciales \u00e0 effet de zone\\nexclues), r\u00e9duit les d\u00e9g\u00e2ts des aptitudes\\nsp\u00e9ciales de l'ennemi de 15 en plus (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues), et r\u00e9duit\\nde 50\u00a0% le pourcentage des aptitudes des\\nennemis (sauf aptitudes sp\u00e9ciales) qui\\nr\u00e9duisent les d\u00e9g\u00e2ts \u00e0 hauteur d'un certain\\npourcentage pendant le combat (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues)."
 	},
 	{
+		"key": "MSID_H_\u9ed2\u9df2\u306e\u65a7_SKWINFO",
+		"value": "\u3010Vuln\u00e9rabilit\u00e9\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1000c_legend\\n\u3010Cong\u00e9lation\u3011\\nMSKW_\u51cd\u7d50_\u77ed_Data_v1000c_legend\\n\u3010D\u00e9f entrav\u00e9e\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1000c_legend"
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1000c_legend",
+		"value": "Les attaques de l'ennemi infligent 10 d\u00e9g\u00e2ts\\nsuppl\u00e9mentaires."
+	},
+	{
+		"key": "MSKW_\u51cd\u7d50_\u77ed_Data_v1000c_legend",
+		"value": "Augmente de X la diff\u00e9rence de Vit n\u00e9cessaire\\npour que l'unit\u00e9 r\u00e9alise une double frappe et\\nr\u00e9duit de X la diff\u00e9rence de Vit n\u00e9cessaire\\npour que l'ennemi r\u00e9alise une double frappe\\npendant le combat (si D\u00e9f de l'ennemi > D\u00e9f\\nde l'unit\u00e9, X = 10 + diff\u00e9rence entre les D\u00e9f\\nrespectives \u00d72 ; dans le cas contraire, X = 10)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1000c_legend",
+		"value": "Inflige un malus de D\u00e9f \u00e0 l'unit\u00e9 pendant\\nle combat \u00e9quivalent au nombre d'effets\\nde malus affectant l'unit\u00e9 +4, malus\\nde caract\u00e9ristiques exclus (8 maximum)."
+	},
+	{
 		"key": "MSID_H_\u9023\u82b1\u6708\u98a8\u9583\u30fb\u72c2\u5d50",
 		"value": "Si l'aptitude sp\u00e9ciale se d\u00e9clenche, augmente\\nles d\u00e9g\u00e2ts d'une valeur \u00e9gale \u00e0 la D\u00e9f de l'unit\u00e9\\nou de l'ennemi en fonction de celle qui est\\nla plus \u00e9lev\u00e9e.\\n\\nR\u00e9duit les d\u00e9g\u00e2ts des attaques de l'ennemi\\nde 40\u00a0% pendant le combat (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues).\\n\\nSi l'unit\u00e9 initie le combat, elle peut agir \u00e0 nouveau\\napr\u00e8s le combat (jusqu'\u00e0 deux fois par tour)."
 	},
@@ -400,12 +416,24 @@
 		"value": "$aSi l'unit\u00e9 initie le combat ou se trouve \u00e0 2 cases\\nou moins d'un alli\u00e9, conf\u00e8re Atq/D\u00e9f +3 \u00e0 l'unit\u00e9\\net elle inflige 1 d\u00e9g\u00e2t suppl\u00e9mentaire pendant\\nle combat (aptitudes sp\u00e9ciales \u00e0 effet de zone\\nexclues).\\n\\nSi l'unit\u00e9 initie le combat, inflige 7 d\u00e9g\u00e2ts \u00e0\\nl'ennemi apr\u00e8s le d\u00e9but du combat (les effets\\nqui r\u00e9duisent les d\u00e9g\u00e2ts pendant le combat\\nne s'appliquent pas\u00a0; les PV de l'ennemi ne\\npeuvent pas descendre en dessous de 1)\\net applique\u3010Veine divine (feu)\u3011sur 5\u00a0cases sur\\nune ligne ayant pour centre la case de l'ennemi\\n(de gauche \u00e0 droite en fonction de l'orientation\\nde l'unit\u00e9) pendant un tour apr\u00e8s le combat."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a081_SKWINFO",
+		"value": "\u3010Veine divine (feu)\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend",
+		"value": "Les effets suivants s'appliquent \u00e0 la case :\\nfonctionne comme un terrain difficile pour\\nles ennemis avec une port\u00e9e de 2 (il faut\\nutiliser +1 mouvement pour se d\u00e9placer sur\\ncette case ; ne s'applique pas aux effets \u00ab l'unit\u00e9\\nn'est pas ralentie par les effets de terrain \u00bb ;\\nle total de mouvements ne peut pas d\u00e9passer\\nla limite de mouvements accord\u00e9e \u00e0 l'unit\u00e9).\\nEn d\u00e9but de phase ennemie, inflige 7 d\u00e9g\u00e2ts\\n\u00e0 l'ennemi, et apr\u00e8s le d\u00e9but du combat,\\nlui inflige 7 d\u00e9g\u00e2ts en plus (les effets\\nqui r\u00e9duisent les d\u00e9g\u00e2ts pendant le combat\\nne s'appliquent pas ; les PV de l'ennemi\\nne peuvent pas descendre en dessous de 1).\\n(Les effets de Veine divine ne sont pas\\ncumulables. Remplace tout effet de Veine divine\\nactif. Les effets de Veine divine s'appliquant\\nen m\u00eame temps s'annulent.)"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a082",
 		"value": "$aSi l'unit\u00e9 initie le combat ou se trouve \u00e0 2 cases\\nou moins d'un alli\u00e9, conf\u00e8re Atq/D\u00e9f +5 \u00e0 l'unit\u00e9\\net elle inflige 3 d\u00e9g\u00e2ts suppl\u00e9mentaires pendant\\nle combat (aptitudes sp\u00e9ciales \u00e0 effet de zone\\nexclues).\\n\\nSi l'unit\u00e9 initie le combat, inflige 7 d\u00e9g\u00e2ts \u00e0\\nl'ennemi apr\u00e8s le d\u00e9but du combat (les effets\\nqui r\u00e9duisent les d\u00e9g\u00e2ts pendant le combat\\nne s'appliquent pas\u00a0; les PV de l'ennemi ne\\npeuvent pas descendre en dessous de 1)\\net applique\u3010Veine divine (feu)\u3011sur 5\u00a0cases sur\\nune ligne ayant pour centre la case de l'ennemi\\n(de gauche \u00e0 droite en fonction de l'orientation\\nde l'unit\u00e9) pendant un tour apr\u00e8s le combat.\\n\\n\u3010Veine divine (feu)\u3011\\nLes effets suivants s'appliquent \u00e0 la case :\\nfonctionne comme un terrain difficile pour\\nles ennemis avec une port\u00e9e de 2 (il faut\\nutiliser +1 mouvement pour se d\u00e9placer sur\\ncette case ; ne s'applique pas aux effets \u00ab l'unit\u00e9\\nn'est pas ralentie par les effets de terrain \u00bb ;\\nle total de mouvements ne peut pas d\u00e9passer\\nla limite de mouvements accord\u00e9e \u00e0 l'unit\u00e9).\\nEn d\u00e9but de phase ennemie, inflige 7 d\u00e9g\u00e2ts\\n\u00e0 l'ennemi, et apr\u00e8s le d\u00e9but du combat,\\nlui inflige 7 d\u00e9g\u00e2ts en plus (les effets\\nqui r\u00e9duisent les d\u00e9g\u00e2ts pendant le combat\\nne s'appliquent pas ; les PV de l'ennemi\\nne peuvent pas descendre en dessous de 1).\\n(Les effets de Veine divine ne sont pas\\ncumulables. Remplace tout effet de Veine divine\\nactif. Les effets de Veine divine s'appliquant\\nen m\u00eame temps s'annulent.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a082_NOSKW",
 		"value": "$aSi l'unit\u00e9 initie le combat ou se trouve \u00e0 2 cases\\nou moins d'un alli\u00e9, conf\u00e8re Atq/D\u00e9f +5 \u00e0 l'unit\u00e9\\net elle inflige 3 d\u00e9g\u00e2ts suppl\u00e9mentaires pendant\\nle combat (aptitudes sp\u00e9ciales \u00e0 effet de zone\\nexclues).\\n\\nSi l'unit\u00e9 initie le combat, inflige 7 d\u00e9g\u00e2ts \u00e0\\nl'ennemi apr\u00e8s le d\u00e9but du combat (les effets\\nqui r\u00e9duisent les d\u00e9g\u00e2ts pendant le combat\\nne s'appliquent pas\u00a0; les PV de l'ennemi ne\\npeuvent pas descendre en dessous de 1)\\net applique\u3010Veine divine (feu)\u3011sur 5\u00a0cases sur\\nune ligne ayant pour centre la case de l'ennemi\\n(de gauche \u00e0 droite en fonction de l'orientation\\nde l'unit\u00e9) pendant un tour apr\u00e8s le combat."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a082_SKWINFO",
+		"value": "\u3010Veine divine (feu)\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a083",
@@ -416,12 +444,20 @@
 		"value": "$aSi l'unit\u00e9 initie le combat ou se trouve \u00e0 2 cases\\nou moins d'un alli\u00e9, conf\u00e8re Atq/D\u00e9f +7 \u00e0 l'unit\u00e9\\net elle inflige 5 d\u00e9g\u00e2ts suppl\u00e9mentaires pendant\\nle combat (aptitudes sp\u00e9ciales \u00e0 effet de zone\\nexclues).\\n\\nSi l'unit\u00e9 initie le combat, inflige 7 d\u00e9g\u00e2ts \u00e0\\nl'ennemi apr\u00e8s le d\u00e9but du combat (les effets\\nqui r\u00e9duisent les d\u00e9g\u00e2ts pendant le combat\\nne s'appliquent pas\u00a0; les PV de l'ennemi ne\\npeuvent pas descendre en dessous de 1)\\net applique\u3010Veine divine (feu)\u3011sur 5\u00a0cases sur\\nune ligne ayant pour centre la case de l'ennemi\\net sur les 5\u00a0cases derri\u00e8re celles-ci (de gauche\\n\u00e0 droite en fonction de l'orientation de l'unit\u00e9)\\npendant un tour apr\u00e8s le combat."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a083_SKWINFO",
+		"value": "\u3010Veine divine (feu)\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a084",
 		"value": "$aSi l'unit\u00e9 initie le combat ou se trouve \u00e0 2 cases\\nou moins d'un alli\u00e9, conf\u00e8re Atq/D\u00e9f +10 \u00e0 l'unit\u00e9\\net elle inflige 5 d\u00e9g\u00e2ts suppl\u00e9mentaires pendant\\nle combat (aptitudes sp\u00e9ciales \u00e0 effet de zone\\nexclues), r\u00e9duit les d\u00e9g\u00e2ts de la premi\u00e8re\\nattaque de l'ennemi de 5 (de fa\u00e7on g\u00e9n\u00e9rale,\\nla \u00ab\u00a0premi\u00e8re attaque\u00a0\u00bb se r\u00e9f\u00e8re uniquement\\n\u00e0 la premi\u00e8re frappe\u00a0; pour les effets qui\\nconf\u00e8rent \u00ab\u00a0l'unit\u00e9 attaque deux fois\u00a0\u00bb, se\\nr\u00e9f\u00e8re \u00e0 la premi\u00e8re et la deuxi\u00e8me frappe),\\net conf\u00e8re compteur -1 \u00e0 l'unit\u00e9 par attaque\\npendant le combat (s'il y a plusieurs effets\\nsimilaires, seul le plus puissant s'applique).\\n\\nSi l'unit\u00e9 initie le combat, inflige 7 d\u00e9g\u00e2ts \u00e0\\nl'ennemi apr\u00e8s le d\u00e9but du combat (les effets\\nqui r\u00e9duisent les d\u00e9g\u00e2ts pendant le combat\\nne s'appliquent pas\u00a0; les PV de l'ennemi ne\\npeuvent pas descendre en dessous de 1)\\net applique\u3010Veine divine (feu)\u3011sur 5\u00a0cases sur\\nune ligne ayant pour centre la case de l'ennemi\\net sur les 5\u00a0cases derri\u00e8re celles-ci (de gauche\\n\u00e0 droite en fonction de l'orientation de l'unit\u00e9)\\npendant un tour apr\u00e8s le combat.\\n\\n\u3010Veine divine (feu)\u3011\\nLes effets suivants s'appliquent \u00e0 la case :\\nfonctionne comme un terrain difficile pour\\nles ennemis avec une port\u00e9e de 2 (il faut\\nutiliser +1 mouvement pour se d\u00e9placer sur\\ncette case ; ne s'applique pas aux effets \u00ab l'unit\u00e9\\nn'est pas ralentie par les effets de terrain \u00bb ;\\nle total de mouvements ne peut pas d\u00e9passer\\nla limite de mouvements accord\u00e9e \u00e0 l'unit\u00e9).\\nEn d\u00e9but de phase ennemie, inflige 7 d\u00e9g\u00e2ts\\n\u00e0 l'ennemi, et apr\u00e8s le d\u00e9but du combat,\\nlui inflige 7 d\u00e9g\u00e2ts en plus (les effets\\nqui r\u00e9duisent les d\u00e9g\u00e2ts pendant le combat\\nne s'appliquent pas ; les PV de l'ennemi\\nne peuvent pas descendre en dessous de 1).\\n(Les effets de Veine divine ne sont pas\\ncumulables. Remplace tout effet de Veine divine\\nactif. Les effets de Veine divine s'appliquant\\nen m\u00eame temps s'annulent.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a084_NOSKW",
 		"value": "$aSi l'unit\u00e9 initie le combat ou se trouve \u00e0 2 cases\\nou moins d'un alli\u00e9, conf\u00e8re Atq/D\u00e9f +10 \u00e0 l'unit\u00e9\\net elle inflige 5 d\u00e9g\u00e2ts suppl\u00e9mentaires pendant\\nle combat (aptitudes sp\u00e9ciales \u00e0 effet de zone\\nexclues), r\u00e9duit les d\u00e9g\u00e2ts de la premi\u00e8re\\nattaque de l'ennemi de 5 (de fa\u00e7on g\u00e9n\u00e9rale,\\nla \u00ab\u00a0premi\u00e8re attaque\u00a0\u00bb se r\u00e9f\u00e8re uniquement\\n\u00e0 la premi\u00e8re frappe\u00a0; pour les effets qui\\nconf\u00e8rent \u00ab\u00a0l'unit\u00e9 attaque deux fois\u00a0\u00bb, se\\nr\u00e9f\u00e8re \u00e0 la premi\u00e8re et la deuxi\u00e8me frappe),\\net conf\u00e8re compteur -1 \u00e0 l'unit\u00e9 par attaque\\npendant le combat (s'il y a plusieurs effets\\nsimilaires, seul le plus puissant s'applique).\\n\\nSi l'unit\u00e9 initie le combat, inflige 7 d\u00e9g\u00e2ts \u00e0\\nl'ennemi apr\u00e8s le d\u00e9but du combat (les effets\\nqui r\u00e9duisent les d\u00e9g\u00e2ts pendant le combat\\nne s'appliquent pas\u00a0; les PV de l'ennemi ne\\npeuvent pas descendre en dessous de 1)\\net applique\u3010Veine divine (feu)\u3011sur 5\u00a0cases sur\\nune ligne ayant pour centre la case de l'ennemi\\net sur les 5\u00a0cases derri\u00e8re celles-ci (de gauche\\n\u00e0 droite en fonction de l'orientation de l'unit\u00e9)\\npendant un tour apr\u00e8s le combat."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a084_SKWINFO",
+		"value": "\u3010Veine divine (feu)\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64831",
@@ -432,12 +468,24 @@
 		"value": "$aEn d\u00e9but de tour, si un ennemi se trouve dans\\nune croix de 3 cases de long sur 3 de haut ayant\\npour centre l'unit\u00e9, conf\u00e8re\u3010V\u00e9ritable invasion\u3011\\n\u00e0 l'unit\u00e9 et aux alli\u00e9s \u00e0 2 cases ou moins\\nde l'unit\u00e9 pendant un tour.\\n\\nInflige Atq/D\u00e9f/R\u00e9s -2 aux ennemis situ\u00e9s dans\\nune croix de 3 cases de long sur 3 de haut ayant\\npour centre l'unit\u00e9 et ces derniers subissent\\n1 d\u00e9g\u00e2t suppl\u00e9mentaire pendant le combat\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone exclues)."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64831_SKWINFO",
+		"value": "\u3010V\u00e9ritable invasion\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
+	},
+	{
+		"key": "MSKW_\u771f\u7a81\u6483_Data_v1000c_legend",
+		"value": "L'unit\u00e9 peut se d\u00e9placer jusqu'\u00e0 3 cases sur\\nla m\u00eame ligne horizontale ou verticale sans\\n\u00eatre affect\u00e9e par des effets d'obstruction\\nde d\u00e9placement des aptitudes. (L'unit\u00e9 ne peut\\npas passer au travers des ennemis et des\\nterrains entravant le mouvement. Le mouvement\\nconf\u00e9r\u00e9 est consid\u00e9r\u00e9 comme une t\u00e9l\u00e9portation.)"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64832",
 		"value": "$aEn d\u00e9but de tour, si un ennemi se trouve dans\\nune croix de 3 cases de long sur 3 de haut ayant\\npour centre l'unit\u00e9, conf\u00e8re\u3010V\u00e9ritable invasion\u3011\\n\u00e0 l'unit\u00e9 et aux alli\u00e9s \u00e0 2 cases ou moins\\nde l'unit\u00e9 pendant un tour.\\n\\nInflige Atq/D\u00e9f/R\u00e9s -3 aux ennemis situ\u00e9s dans\\nune croix de 3 cases de long sur 3 de haut ayant\\npour centre l'unit\u00e9 et ces derniers subissent\\n2 d\u00e9g\u00e2ts suppl\u00e9mentaires pendant le combat\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone exclues).\\n\\n\u3010V\u00e9ritable invasion\u3011\\nL'unit\u00e9 peut se d\u00e9placer jusqu'\u00e0 3 cases sur\\nla m\u00eame ligne horizontale ou verticale sans\\n\u00eatre affect\u00e9e par des effets d'obstruction\\nde d\u00e9placement des aptitudes. (L'unit\u00e9 ne peut\\npas passer au travers des ennemis et des\\nterrains entravant le mouvement. Le mouvement\\nconf\u00e9r\u00e9 est consid\u00e9r\u00e9 comme une t\u00e9l\u00e9portation.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64832_NOSKW",
 		"value": "$aEn d\u00e9but de tour, si un ennemi se trouve dans\\nune croix de 3 cases de long sur 3 de haut ayant\\npour centre l'unit\u00e9, conf\u00e8re\u3010V\u00e9ritable invasion\u3011\\n\u00e0 l'unit\u00e9 et aux alli\u00e9s \u00e0 2 cases ou moins\\nde l'unit\u00e9 pendant un tour.\\n\\nInflige Atq/D\u00e9f/R\u00e9s -3 aux ennemis situ\u00e9s dans\\nune croix de 3 cases de long sur 3 de haut ayant\\npour centre l'unit\u00e9 et ces derniers subissent\\n2 d\u00e9g\u00e2ts suppl\u00e9mentaires pendant le combat\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone exclues)."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64832_SKWINFO",
+		"value": "\u3010V\u00e9ritable invasion\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64833",
@@ -448,12 +496,20 @@
 		"value": "$aEn d\u00e9but de tour, si un ennemi se trouve dans\\nune croix de 3 cases de long sur 3 de haut ayant\\npour centre l'unit\u00e9 ou si PV de l'unit\u00e9 = 100\u00a0%,\\nconf\u00e8re\u3010V\u00e9ritable invasion\u3011\u00e0 l'unit\u00e9 et aux alli\u00e9s\\n\u00e0 2 cases ou moins de l'unit\u00e9 pendant un tour.\\n\\nInflige Atq/D\u00e9f/R\u00e9s -4 aux ennemis situ\u00e9s dans\\nune croix de 3 cases de long sur 3 de haut ayant\\npour centre l'unit\u00e9 et ces derniers subissent\\n3 d\u00e9g\u00e2ts suppl\u00e9mentaires pendant le combat\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone exclues)."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64833_SKWINFO",
+		"value": "\u3010V\u00e9ritable invasion\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64834",
 		"value": "$aEn d\u00e9but de tour, si un ennemi se trouve dans\\nune croix de 3 cases de long sur 3 de haut ayant\\npour centre l'unit\u00e9 ou si PV de l'unit\u00e9 = 100\u00a0%,\\nconf\u00e8re\u3010V\u00e9ritable invasion\u3011\u00e0 l'unit\u00e9 et aux alli\u00e9s\\n\u00e0 2 cases ou moins de l'unit\u00e9 pendant un tour\\net elle peut se d\u00e9placer d'une case\\nsuppl\u00e9mentaire (valable pour ce tour\\nuniquement, non cumulable).\\n\\nInflige Atq/D\u00e9f/R\u00e9s -4 aux ennemis situ\u00e9s dans\\nune croix de 3 cases de long sur 3 de haut ayant\\npour centre l'unit\u00e9 et ces derniers subissent\\n5 d\u00e9g\u00e2ts suppl\u00e9mentaires pendant le combat\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone exclues).\\n\\n\u3010V\u00e9ritable invasion\u3011\\nL'unit\u00e9 peut se d\u00e9placer jusqu'\u00e0 3 cases sur\\nla m\u00eame ligne horizontale ou verticale sans\\n\u00eatre affect\u00e9e par des effets d'obstruction\\nde d\u00e9placement des aptitudes. (L'unit\u00e9 ne peut\\npas passer au travers des ennemis et des\\nterrains entravant le mouvement. Le mouvement\\nconf\u00e9r\u00e9 est consid\u00e9r\u00e9 comme une t\u00e9l\u00e9portation.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64834_NOSKW",
 		"value": "$aEn d\u00e9but de tour, si un ennemi se trouve dans\\nune croix de 3 cases de long sur 3 de haut ayant\\npour centre l'unit\u00e9 ou si PV de l'unit\u00e9 = 100\u00a0%,\\nconf\u00e8re\u3010V\u00e9ritable invasion\u3011\u00e0 l'unit\u00e9 et aux alli\u00e9s\\n\u00e0 2 cases ou moins de l'unit\u00e9 pendant un tour\\net elle peut se d\u00e9placer d'une case\\nsuppl\u00e9mentaire (valable pour ce tour\\nuniquement, non cumulable).\\n\\nInflige Atq/D\u00e9f/R\u00e9s -4 aux ennemis situ\u00e9s dans\\nune croix de 3 cases de long sur 3 de haut ayant\\npour centre l'unit\u00e9 et ces derniers subissent\\n5 d\u00e9g\u00e2ts suppl\u00e9mentaires pendant le combat\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone exclues)."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64834_SKWINFO",
+		"value": "\u3010V\u00e9ritable invasion\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u7d0b\u7ae0\u30a8\u30fc\u30c7\u30eb",

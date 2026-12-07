@@ -684,6 +684,22 @@
 		"value": "$aAccelerates Special trigger (cooldown count-1).\\nEffective against flying foes.\\n\\nIf a Rally or movement Assist skill is used by\\nunit, grants another action to unit (once per\\nturn; if another effect that grants action to unit\\nhas been activated at the same time, this effect\\nis also considered to have been triggered).\\n\\nIf a Rally or movement Assist skill is used by\\nunit or targets unit, grants\u3010Future Witness\u3011\\nand\u3010Dodge\u3011to allies within 2 spaces of both\\nunit and target after movement (including unit\\nand target) for 1 turn.\\n\\nGrants Atk/Spd/Res/Def+15 to unit, neutralizes\\nfoe's bonuses to Spd/Def, unit deals +25\\ndamage (excluding area-of-effect Specials),\\nand reduces damage from foe's attacks by 15\\nduring combat (excluding area-of-effect\\nSpecials), and also, if decreasing the Spd\\ndifference necessary to make a follow-up\\nattack by 10 would allow unit to trigger a\\nfollow-up attack (excluding guaranteed or\\nprevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011during\\ncombat."
 	},
 	{
+		"key": "MSID_H_\u8056\u738b\u5973\u306e\u5f13_SKWINFO",
+		"value": "\u3010Future Witness\u3011\\nMSKW_\u672a\u6765\u3092\u77e5\u308b\u8005_\u77ed_\u518d\u79fb\u52d5\u76f4_Data_v1003c_legend\\n\u3010Dodge\u3011\\nMSKW_\u56de\u907f_\u77ed_Data_v1003c_legend\\n\u3010Potent Follow 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1003c_legend"
+	},
+	{
+		"key": "MSKW_\u672a\u6765\u3092\u77e5\u308b\u8005_\u77ed_\u518d\u79fb\u52d5\u76f4_Data_v1003c_legend",
+		"value": "Enables Canto (2).\\n\\nGrants Atk/Spd/Def/Res+5 to unit and reduces\\ndamage from foe's first attack by 7 during\\ncombat (\"first attack\" normally means only\\nthe first strike; for effects that grant \"unit\\nattacks twice,\" it means the first and second\\nstrikes), and also, if unit initiates combat and\\nfoe's attack can trigger foe's Special, inflicts\\nSpecial cooldown count+1 on foe before\\nfoe's first attack during combat (cannot\\nexceed the foe's maximum Special cooldown)."
+	},
+	{
+		"key": "MSKW_\u56de\u907f_\u77ed_Data_v1003c_legend",
+		"value": "If unit's Spd > foe's Spd, reduces damage from\\nattacks during combat and from area-of-effect\\nSpecials (excluding R\u00f8kkr area-of-effect\\nSpecials) by percentage = difference between\\nstats \u00d7 4 (max 40%)."
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1003c_legend",
+		"value": "Triggers an additional follow-up attack\\nimmediately after unit's standard follow-up\\nattack and deals damage = 100% of\\nunit's normal attack damage (if unit cannot\\nmake a follow-up attack, this effect triggers\\nwhen the standard follow-up attack would\\noccur; this effect is treated like a follow-up\\nattack, so effects like \"reduce damage by\\nX%\" still apply, but this effect is not affected\\nby effects that prevent follow-ups or\\n\"attacks twice\" effects; only highest\\nvalue applied; does not stack)."
+	},
+	{
 		"key": "MSID_H_\u30aa\u30fc\u30eb\u30d5\u30a9\u30fc\u30ef\u30f3",
 		"value": "Boosts damage by X% of unit's Spd when\\nSpecial triggers (X = 40 + the number of\\nallies within 3 rows or 3 columns centered on\\nunit \u00d7 20; max 100%).\\n\\nReduces damage from foe's attacks by Y%\\nduring combat (Y = the number of allies within\\n3 rows or 3 columns centered on unit \u00d7 20;\\nif unit initiates combat, max 60%; otherwise,\\nmax 40%; excluding area-of-effect Specials).\\n\\nFor allies within 3 rows or 3 columns centered\\non unit, if ally initiates combat, reduces damage\\nfrom foe's attack by 40% during combat\\n(excluding area-of-effect Specials; counts as if\\ndamage reduction is from a Special).\\n\\nFor certain target allies within 3 rows or 3\\ncolumns centered on unit, if foe initiates\\ncombat, reduces damage from foe's attacks by\\n40% during combat (excluding area-of-effect\\nSpecials; only triggers once per turn; counts as\\nif damage reduction is from a Special). (If\\nsupport partner is on player team, targets any\\nsupport partner; otherwise, targets any ally.)"
 	},

@@ -388,6 +388,22 @@
 		"value": "$aAccelerates Special trigger (cooldown count-1).\\n\\nAt start of turn and after unit acts (if Canto\\ntriggers, after Canto), inflicts\u3010Exposure\u3011,\\n\u3010Frozen\u3011, and\u3010Def Shackle\u3011on closest foes\\nand foes within 2 spaces of those foes through\\ntheir next actions.\\n\\nGrants Atk/Spd/Def/Res+15 to unit, neutralizes\\nfoe's bonuses to Atk/Def, unit deals +25\\ndamage (excluding area-of-effect Specials),\\nreduces damage from foe's attacks by 15\\n(excluding area-of-effect Specials), reduces\\ndamage from foe's Specials by an additional\\n15 (excluding area-of-effect Specials), and\\nreduces the percentage of foe's non-Special\\n\"reduce damage by X%\" skills by 50% during\\ncombat (excluding area-of-effect Specials)."
 	},
 	{
+		"key": "MSID_H_\u9ed2\u9df2\u306e\u65a7_SKWINFO",
+		"value": "\u3010Exposure\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1000c_legend\\n\u3010Frozen\u3011\\nMSKW_\u51cd\u7d50_\u77ed_Data_v1000c_legend\\n\u3010Def Shackle\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1000c_legend"
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1000c_legend",
+		"value": "Foe's attacks deal +10 damage."
+	},
+	{
+		"key": "MSKW_\u51cd\u7d50_\u77ed_Data_v1000c_legend",
+		"value": "Increases Spd difference necessary for unit to\\nmake a follow-up attack by X and decreases\\nSpd difference necessary for foe to make a\\nfollow-up attack by X during combat (if foe's\\nDef > unit's Def, X = 10 + difference between\\nDef stats \u00d7 2; otherwise, X = 10)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1000c_legend",
+		"value": "Inflicts penalty on unit's Def during combat =\\nnumber of Penalty effects active on unit + 4,\\nexcluding stat penalties (max 8)."
+	},
+	{
 		"key": "MSID_H_\u9023\u82b1\u6708\u98a8\u9583\u30fb\u72c2\u5d50",
 		"value": "When Special triggers, boosts damage by the\\ngreater of unit's Def or foe's Def.\\n\\nReduces damage from foe's attacks by 40%\\nduring combat (excluding area-of-effect\\nSpecials).\\n\\nIf unit initiates combat, grants another action\\nto unit after combat (up to twice per turn)."
 	},
@@ -400,12 +416,24 @@
 		"value": "$aIf unit initiates combat or is within 2 spaces of\\nan ally, grants Atk/Def+3 to unit and unit deals\\n+1 damage during combat (excluding\\narea-of-effect Specials).\\n\\nIf unit initiates combat, deals 7 damage\\nto foe as combat begins (effects that\\nreduce damage \"during combat\" do not\\napply; will not reduce foe's HP below 1),\\nand applies\u3010Divine Vein (Flame)\u3011on 5\\nspaces in a line centered on foe's space\\n(oriented left to right based on the direction\\nunit is facing) for 1 turn after combat."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a081_SKWINFO",
+		"value": "\u3010Divine Vein (Flame)\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend",
+		"value": "Applies the following effects on space: Acts as\\ndifficult terrain for foes with Range = 2 (moving\\nover this space costs +1 movement; does not\\napply to \"cannot be slowed by terrain\" effects;\\nmovement cost cannot exceed unit's allowed\\nmovement). At start of enemy phase, deals\\n7 damage to foe, and also, as combat begins,\\ndeals an additional 7 damage to foe (effects\\nthat reduce damage \"during combat\" do not\\napply; will not reduce foe's HP below 1).\\n(Divine Vein effects do not stack; replaces any\\nexisting Divine Vein effect; Divine Vein effects\\napplied simultaneously cancel each other out.)"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a082",
 		"value": "$aIf unit initiates combat or is within 2 spaces of\\nan ally, grants Atk/Def+5 to unit and unit deals\\n+3 damage during combat (excluding\\narea-of-effect Specials).\\n\\nIf unit initiates combat, deals 7 damage\\nto foe as combat begins (effects that\\nreduce damage \"during combat\" do not\\napply; will not reduce foe's HP below 1),\\nand applies\u3010Divine Vein (Flame)\u3011on 5\\nspaces in a line centered on foe's space\\n(oriented left to right based on the direction\\nunit is facing) for 1 turn after combat.\\n\\n\u3010Divine Vein (Flame)\u3011\\nApplies the following effects on space: Acts as\\ndifficult terrain for foes with Range = 2 (moving\\nover this space costs +1 movement; does not\\napply to \"cannot be slowed by terrain\" effects;\\nmovement cost cannot exceed unit's allowed\\nmovement). At start of enemy phase, deals\\n7 damage to foe, and also, as combat begins,\\ndeals an additional 7 damage to foe (effects\\nthat reduce damage \"during combat\" do not\\napply; will not reduce foe's HP below 1).\\n(Divine Vein effects do not stack; replaces any\\nexisting Divine Vein effect; Divine Vein effects\\napplied simultaneously cancel each other out.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a082_NOSKW",
 		"value": "$aIf unit initiates combat or is within 2 spaces of\\nan ally, grants Atk/Def+5 to unit and unit deals\\n+3 damage during combat (excluding\\narea-of-effect Specials).\\n\\nIf unit initiates combat, deals 7 damage\\nto foe as combat begins (effects that\\nreduce damage \"during combat\" do not\\napply; will not reduce foe's HP below 1),\\nand applies\u3010Divine Vein (Flame)\u3011on 5\\nspaces in a line centered on foe's space\\n(oriented left to right based on the direction\\nunit is facing) for 1 turn after combat."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a082_SKWINFO",
+		"value": "\u3010Divine Vein (Flame)\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a083",
@@ -416,12 +444,20 @@
 		"value": "$aIf unit initiates combat or is within 2 spaces of\\nan ally, grants Atk/Def+7 to unit and unit deals\\n+5 damage during combat (excluding\\narea-of-effect Specials).\\n\\nIf unit initiates combat, deals 7 damage\\nto foe as combat begins (effects that\\nreduce damage \"during combat\" do not\\napply; will not reduce foe's HP below 1),\\nand applies\u3010Divine Vein (Flame)\u3011on 5\\nspaces in a line centered on foe's space\\nand on the 5 spaces behind those spaces\\n(oriented left to right based on the direction\\nunit is facing) for 1 turn after combat."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a083_SKWINFO",
+		"value": "\u3010Divine Vein (Flame)\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a084",
 		"value": "$aIf unit initiates combat or is within 2 spaces\\nof an ally, grants Atk/Def+10 to unit and unit\\ndeals +5 damage during combat (excluding\\narea-of-effect Specials), reduces damage\\nfrom foe's first attack by 5 (\"first attack\"\\nnormally means only the first strike; for\\neffects that grant \"unit attacks twice,\" it\\nmeans the first and second strikes), and\\ngrants Special cooldown charge +1 to unit\\nper attack during combat (only highest\\nvalue applied; does not stack).\\n\\nIf unit initiates combat, deals 7 damage\\nto foe as combat begins (effects that\\nreduce damage \"during combat\" do not\\napply; will not reduce foe's HP below 1),\\nand applies\u3010Divine Vein (Flame)\u3011on 5\\nspaces in a line centered on foe's space\\nand on the 5 spaces behind those spaces\\n(oriented left to right based on the direction\\nunit is facing) for 1 turn after combat.\\n\\n\u3010Divine Vein (Flame)\u3011\\nApplies the following effects on space: Acts as\\ndifficult terrain for foes with Range = 2 (moving\\nover this space costs +1 movement; does not\\napply to \"cannot be slowed by terrain\" effects;\\nmovement cost cannot exceed unit's allowed\\nmovement). At start of enemy phase, deals\\n7 damage to foe, and also, as combat begins,\\ndeals an additional 7 damage to foe (effects\\nthat reduce damage \"during combat\" do not\\napply; will not reduce foe's HP below 1).\\n(Divine Vein effects do not stack; replaces any\\nexisting Divine Vein effect; Divine Vein effects\\napplied simultaneously cancel each other out.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a084_NOSKW",
 		"value": "$aIf unit initiates combat or is within 2 spaces\\nof an ally, grants Atk/Def+10 to unit and unit\\ndeals +5 damage during combat (excluding\\narea-of-effect Specials), reduces damage\\nfrom foe's first attack by 5 (\"first attack\"\\nnormally means only the first strike; for\\neffects that grant \"unit attacks twice,\" it\\nmeans the first and second strikes), and\\ngrants Special cooldown charge +1 to unit\\nper attack during combat (only highest\\nvalue applied; does not stack).\\n\\nIf unit initiates combat, deals 7 damage\\nto foe as combat begins (effects that\\nreduce damage \"during combat\" do not\\napply; will not reduce foe's HP below 1),\\nand applies\u3010Divine Vein (Flame)\u3011on 5\\nspaces in a line centered on foe's space\\nand on the 5 spaces behind those spaces\\n(oriented left to right based on the direction\\nunit is facing) for 1 turn after combat."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a084_SKWINFO",
+		"value": "\u3010Divine Vein (Flame)\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64831",
@@ -432,12 +468,24 @@
 		"value": "$aAt start of turn, if any foe is within 3 columns\\nor 3 rows centered on unit, grants\\n\u3010True Charge\u3011to unit and allies within\\n2 spaces of unit for 1 turn.\\n\\nInflicts Atk/Def/Res-2 on foes within 3 rows or\\n3 columns centered on unit, and those foes\\nsuffer +1 damage during combat (excluding\\narea-of-effect Specials)."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64831_SKWINFO",
+		"value": "\u3010True Charge\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
+	},
+	{
+		"key": "MSKW_\u771f\u7a81\u6483_Data_v1000c_legend",
+		"value": "Unit can move up to 3 spaces in any cardinal\\ndirection without being affected by movement\\nobstruction effects from skills. (Cannot move\\nthrough foes or terrain that blocks movement.\\nGranted movement treated as Warp movement.)"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64832",
 		"value": "$aAt start of turn, if any foe is within 3 columns\\nor 3 rows centered on unit, grants\\n\u3010True Charge\u3011to unit and allies within\\n2 spaces of unit for 1 turn.\\n\\nInflicts Atk/Def/Res-3 on foes within 3 rows or\\n3 columns centered on unit, and those foes\\nsuffer +2 damage during combat (excluding\\narea-of-effect Specials).\\n\\n\u3010True Charge\u3011\\nUnit can move up to 3 spaces in any cardinal\\ndirection without being affected by movement\\nobstruction effects from skills. (Cannot move\\nthrough foes or terrain that blocks movement.\\nGranted movement treated as Warp movement.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64832_NOSKW",
 		"value": "$aAt start of turn, if any foe is within 3 columns\\nor 3 rows centered on unit, grants\\n\u3010True Charge\u3011to unit and allies within\\n2 spaces of unit for 1 turn.\\n\\nInflicts Atk/Def/Res-3 on foes within 3 rows or\\n3 columns centered on unit, and those foes\\nsuffer +2 damage during combat (excluding\\narea-of-effect Specials)."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64832_SKWINFO",
+		"value": "\u3010True Charge\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64833",
@@ -448,12 +496,20 @@
 		"value": "$aAt start of turn, if any foe is within 3 columns\\nor 3 rows centered on unit or if unit's HP =\\n100%, grants\u3010True Charge\u3011to unit and allies\\nwithin 2 spaces of unit for 1 turn.\\n\\nInflicts Atk/Def/Res-4 on foes within 3 rows or\\n3 columns centered on unit, and those foes\\nsuffer +3 damage during combat (excluding\\narea-of-effect Specials)."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64833_SKWINFO",
+		"value": "\u3010True Charge\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64834",
 		"value": "$aAt start of turn, if any foe is within 3 columns\\nor 3 rows centered on unit or if unit's HP =\\n100%, grants\u3010True Charge\u3011to unit and allies\\nwithin 2 spaces of unit for 1 turn, and grants\\n\"unit can move 1 extra space\" to unit (that\\nturn only; does not stack).\\n\\nInflicts Atk/Def/Res-4 on foes within 3 rows or\\n3 columns centered on unit, and those foes\\nsuffer +5 damage during combat (excluding\\narea-of-effect Specials).\\n\\n\u3010True Charge\u3011\\nUnit can move up to 3 spaces in any cardinal\\ndirection without being affected by movement\\nobstruction effects from skills. (Cannot move\\nthrough foes or terrain that blocks movement.\\nGranted movement treated as Warp movement.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64834_NOSKW",
 		"value": "$aAt start of turn, if any foe is within 3 columns\\nor 3 rows centered on unit or if unit's HP =\\n100%, grants\u3010True Charge\u3011to unit and allies\\nwithin 2 spaces of unit for 1 turn, and grants\\n\"unit can move 1 extra space\" to unit (that\\nturn only; does not stack).\\n\\nInflicts Atk/Def/Res-4 on foes within 3 rows or\\n3 columns centered on unit, and those foes\\nsuffer +5 damage during combat (excluding\\narea-of-effect Specials)."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64834_SKWINFO",
+		"value": "\u3010True Charge\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u7d0b\u7ae0\u30a8\u30fc\u30c7\u30eb",

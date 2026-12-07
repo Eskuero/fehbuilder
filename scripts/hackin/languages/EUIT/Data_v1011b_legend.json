@@ -812,12 +812,52 @@
 		"value": "$aL'unit\u00e0 pu\u00f2 contrattaccare da qualunque distanza.\\n\\nConferisce\u3010Liberazione Att\u3011,\u3010Liberazione Dif\u3011\\ne\u3010Riflesso\u3011all'unit\u00e0 e agli alleati entro 3 spazi\\ndall'unit\u00e0 per 1 turno all'inizio della fase del\\ngiocatore o di quella nemica.\\n\\nSe allo spazio dell'unit\u00e0 non \u00e8 stato applicato\\nalcun effetto Vena div. dalla squadra dell'unit\u00e0,\\napplica\u3010Vena div. (ghiaccio)\u3011a quello spazio\\nper 1 turno dopo l'attivazione di effetti all'inizio\\ndel turno durante la fase nemica (esclusi i punti\\ndi trasferimento in Lotta di potere).\\n\\nSe il nemico attacca per primo un alleato sulla\\nmappa e quell'alleato \u00e8 sconfitto durante\\nlo scontro, applica\u3010Vena div. (ghiaccio)\u3011allo\\nspazio dell'unit\u00e0 e allo spazio di quell'alleato per\\n1 turno dopo lo scontro (esclusi i punti di\\ntrasferimento in Lotta di potere).\\n\\nConferisce Att/Vel/Dif/Res +10 all'unit\u00e0, l'unit\u00e0\\ninfligge +7 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto), riduce di 7 il danno da\\nattacchi del nemico (escluse le abilit\u00e0 speciali con\\narea d'effetto) e annulla gli effetti che infliggono\\n\"contatore +X\" all'unit\u00e0 durante lo scontro.\\n\\nSe allo spazio dell'unit\u00e0 \u00e8 stato applicato\\nun effetto Vena div. dalla squadra dell'unit\u00e0,\\nil danno degli attacchi nemici \u00e8 ridotto a 0\\ndurante lo scontro (escluse le abilit\u00e0 speciali con\\narea d'effetto; i r\u00f8kkr subiscono almeno 1 di\\ndanno).\\n\\nSe allo spazio dell'unit\u00e0 \u00e8 stato applicato\\nun effetto Vena div. dalla squadra dell'unit\u00e0 dopo\\nlo scontro, annulla quell'effetto. (Se l'effetto\\nVena div. \u00e8 applicato, distrutto e annullato allo\\nstesso tempo, l'applicazione, la distruzione e\\nl'annullamento dell'effetto sono effettuati in\\nordine.)"
 	},
 	{
+		"key": "MSID_H_\u4eba\u306e\u5fc3\u3092_SKWINFO",
+		"value": "\u3010Liberazione Att\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1011b_legend\\n\u3010Liberazione Dif\u3011\\nMSKW_\u5b88\u5099\u306e\u89e3\u653e_\u77ed_Data_v1011b_legend\\n\u3010Riflesso\u3011\\nMSKW_\u53cd\u5c04_Data_v1011b_legend\\n\u3010Vena div. (ghiaccio)\u3011\\nMSKW_\u5929\u8108\u30fb\u6c37_\u77ed_Data_v1011b_legend"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1011b_legend",
+		"value": "L'Att aumenta durante lo scontro di un valore\\npari al numero di bonus attivi sull'unit\u00e0,\\nesclusi i bonus ai parametri, +4 (massimo 8)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u89e3\u653e_\u77ed_Data_v1011b_legend",
+		"value": "La Dif aumenta durante lo scontro di un valore\\npari al numero di bonus attivi sull'unit\u00e0,\\nesclusi i bonus ai parametri, +4 (massimo 8)."
+	},
+	{
+		"key": "MSKW_\u53cd\u5c04_Data_v1011b_legend",
+		"value": "Riduce di 7 il danno del primo attacco del\\nnemico durante lo scontro (con \"primo attacco\"\\nsi intende normalmente il primo colpo, mentre\\nper gli effetti che conferiscono \"esegue due\\nattacchi\", si intende il primo e il secondo colpo)\\ne l'attacco successivo dell'unit\u00e0 infligge danni\\naggiuntivi pari al totale dei danni ridotti del\\nprimo attacco del nemico (derivante da qualsiasi\\nfonte, incluse altre abilit\u00e0; si azzera alla fine\\ndello scontro). (Per 1 turno.)"
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u6c37_\u77ed_Data_v1011b_legend",
+		"value": "Applica il seguente stato sullo spazio: i nemici\\ntrattano lo spazio come terreno impraticabile\\nmentre lo stato \u00e8 attivo, ma pu\u00f2 essere distrutto\\n(ha 1 PS). Gli alleati possono spostarsi attraverso\\nlo spazio e occuparlo. Se un alleato occupa degli\\nspazi con Vena div. (ghiaccio), gli attacchi che\\nhanno come bersaglio quegli spazi colpiranno\\nl'alleato piuttosto che distruggere Vena div.\\n(ghiaccio). (Non si attiva in Pedine di Loki.)"
+	},
+	{
 		"key": "MSID_H_\u6b7b\u306e\u738b\u306e\u540d\u306b\u304a\u3044\u3066",
 		"value": "$aConferisce\u3010Vera ispirazione\u3011e\u3010Battito iniziale\u3011\\nall'unit\u00e0 e agli alleati entro 2 spazi dall'unit\u00e0\\nper 1 turno all'inizio della fase del giocatore o di\\nquella nemica.\\n\\nApplica\u3010Vena div. (nebbia)\u3011agli spazi dei nemici\\npi\u00f9 vicini e a tutti gli spazi entro 2 spazi da quegli\\nspazi per 1 turno all'inizio del turno.\\n\\nSe l'unit\u00e0 attacca per prima,\\napplica\u3010Vena div. (nebbia)\u3011allo spazio del\\nbersaglio e a tutti gli spazi entro 2 spazi dallo\\nspazio del bersaglio per 1 turno dopo lo scontro.\\n\\nSe l'unit\u00e0 ha partecipato a uno scontro durante\\nil turno in corso, conferisce un'altra azione\\nall'unit\u00e0 dopo Mobilit\u00e0 (inclusi i casi in cui l'azione\\nsi \u00e8 conclusa a causa di Mobilit\u00e0 limitata) e\\npermette di nuovo l'uso di Mobilit\u00e0 se questa \u00e8\\ngi\u00e0 stata attivata (una volta per turno; non si\\nattiva quando subisce gli effetti delle trappole in\\nBlitz eterei durante Mobilit\u00e0).\\n\\nConferisce Att/Vel/Dif/Res +5, infligge +7 di\\ndanno (escluse le abilit\u00e0 speciali con area\\nd'effetto), riduce di 7 il danno da attacchi del\\nnemico (escluse le abilit\u00e0 speciali con area\\nd'effetto) e conferisce contatore -2 all'unit\u00e0\\nprima del suo primo attacco doppio durante\\nlo scontro.\\n\\nSe il nemico non usa tomo o bastone,\\ninfligge Att/Vel/Dif/Res -X al nemico durante\\nlo scontro (il valore di X \u00e8 pari al valore\\ndi\u3010Grande talento\u3011del nemico; ogni parametro \u00e8\\ncalcolato singolarmente).\\n\\n\u3010Vera ispirazione\u3011\\nAtt/Vel/Dif/Res aumentano durante lo scontro\\ndi un valore pari al numero di spazi tra\\nla posizione di partenza e quella di arrivo\\ndi chi ha attaccato per primo moltiplicato\\nper 2 (massimo 8).\\n\\n\u3010Battito iniziale\u3011\\nSe l'attacco dell'unit\u00e0 pu\u00f2 attivare la sua abilit\u00e0\\nspeciale, conferisce contatore -X prima del\\nprimo attacco dell'unit\u00e0 durante lo scontro\\n(il valore di X \u00e8 pari al numero di penalit\u00e0 attive\\nsul nemico, escluse le penalit\u00e0 ai parametri;\\nmassimo 2).\\n(Per 1 turno.)\\n\\n\u3010Vena div. (nebbia)\u3011\\nApplica i seguenti effetti sullo spazio: infligge\\nAtt/Vel/Dif/Res -5 al nemico e i bonus del\\nnemico sono annullati durante lo scontro.\\n\\n\u3010Grande talento\u3011\\nAggiunge il valore di Grande talento (+X) ai\\nparametri specificati (fino alla fine dello scontro;\\nil valore massimo di X \u00e8 determinato dal\\nparametro che raggiunge il limite di 99, ogni\\nparametro \u00e8 calcolato separatamente e non\\npu\u00f2 superare il limite massimo di ogni abilit\u00e0;\\ngli aumenti ai parametri non si considerano\\ncome bonus)."
 	},
 	{
 		"key": "MSID_H_\u6b7b\u306e\u738b\u306e\u540d\u306b\u304a\u3044\u3066_NOSKW",
 		"value": "$aConferisce\u3010Vera ispirazione\u3011e\u3010Battito iniziale\u3011\\nall'unit\u00e0 e agli alleati entro 2 spazi dall'unit\u00e0\\nper 1 turno all'inizio della fase del giocatore o di\\nquella nemica.\\n\\nApplica\u3010Vena div. (nebbia)\u3011agli spazi dei nemici\\npi\u00f9 vicini e a tutti gli spazi entro 2 spazi da quegli\\nspazi per 1 turno all'inizio del turno.\\n\\nSe l'unit\u00e0 attacca per prima,\\napplica\u3010Vena div. (nebbia)\u3011allo spazio del\\nbersaglio e a tutti gli spazi entro 2 spazi dallo\\nspazio del bersaglio per 1 turno dopo lo scontro.\\n\\nSe l'unit\u00e0 ha partecipato a uno scontro durante\\nil turno in corso, conferisce un'altra azione\\nall'unit\u00e0 dopo Mobilit\u00e0 (inclusi i casi in cui l'azione\\nsi \u00e8 conclusa a causa di Mobilit\u00e0 limitata) e\\npermette di nuovo l'uso di Mobilit\u00e0 se questa \u00e8\\ngi\u00e0 stata attivata (una volta per turno; non si\\nattiva quando subisce gli effetti delle trappole in\\nBlitz eterei durante Mobilit\u00e0).\\n\\nConferisce Att/Vel/Dif/Res +5, infligge +7 di\\ndanno (escluse le abilit\u00e0 speciali con area\\nd'effetto), riduce di 7 il danno da attacchi del\\nnemico (escluse le abilit\u00e0 speciali con area\\nd'effetto) e conferisce contatore -2 all'unit\u00e0\\nprima del suo primo attacco doppio durante\\nlo scontro.\\n\\nSe il nemico non usa tomo o bastone,\\ninfligge Att/Vel/Dif/Res -X al nemico durante\\nlo scontro (il valore di X \u00e8 pari al valore\\ndi\u3010Grande talento\u3011del nemico; ogni parametro \u00e8\\ncalcolato singolarmente)."
+	},
+	{
+		"key": "MSID_H_\u6b7b\u306e\u738b\u306e\u540d\u306b\u304a\u3044\u3066_SKWINFO",
+		"value": "\u3010Vera ispirazione\u3011\\nMSKW_\u771f\u596e\u6fc0_Data_v1011b_legend\\n\u3010Battito iniziale\u3011\\nMSKW_\u958b\u95e2\u306e\u9f13\u52d5_\u88dc\u8db3\u77ed_Data_v1011b_legend\\n\u3010Vena div. (nebbia)\u3011\\nMSKW_\u5929\u8108\u30fb\u7634\u6c17_\u77ed_Data_v1011b_legend\\n\u3010Grande talento\u3011\\nMSKW_\u5927\u5668_Data_v1011b_legend"
+	},
+	{
+		"key": "MSKW_\u771f\u596e\u6fc0_Data_v1011b_legend",
+		"value": "Att/Vel/Dif/Res aumentano durante lo scontro\\ndi un valore pari al numero di spazi tra\\nla posizione di partenza e quella di arrivo\\ndi chi ha attaccato per primo moltiplicato\\nper 2 (massimo 8)."
+	},
+	{
+		"key": "MSKW_\u958b\u95e2\u306e\u9f13\u52d5_\u88dc\u8db3\u77ed_Data_v1011b_legend",
+		"value": "Se l'attacco dell'unit\u00e0 pu\u00f2 attivare la sua abilit\u00e0\\nspeciale, conferisce contatore -X prima del\\nprimo attacco dell'unit\u00e0 durante lo scontro\\n(il valore di X \u00e8 pari al numero di penalit\u00e0 attive\\nsul nemico, escluse le penalit\u00e0 ai parametri;\\nmassimo 2).\\n(Per 1 turno.)"
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u7634\u6c17_\u77ed_Data_v1011b_legend",
+		"value": "Applica i seguenti effetti sullo spazio: infligge\\nAtt/Vel/Dif/Res -5 al nemico e i bonus del\\nnemico sono annullati durante lo scontro."
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1011b_legend",
+		"value": "Aggiunge il valore di Grande talento (+X) ai\\nparametri specificati (fino alla fine dello scontro;\\nil valore massimo di X \u00e8 determinato dal\\nparametro che raggiunge il limite di 99, ogni\\nparametro \u00e8 calcolato separatamente e non\\npu\u00f2 superare il limite massimo di ogni abilit\u00e0;\\ngli aumenti ai parametri non si considerano\\ncome bonus)."
 	},
 	{
 		"key": "MSID_H_\u30b5\u30a4\u30ec\u30b9\u30ac\u30fc\u30c9\u30fb\u5e83",

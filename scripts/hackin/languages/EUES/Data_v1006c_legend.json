@@ -596,6 +596,26 @@
 		"value": "$aOtorga PV + 5.\\n\\nSi la unidad puede transformarse, a\u00f1ade como\\ncondici\u00f3n \"si la unidad se encuentra en un radio\\nde 2 casillas de un aliado bestia o drag\u00f3n o si\\nel n\u00famero de aliados adyacentes que no sean\\nbestias ni dragones es \u2264 2\" a las ya existentes\\npara que la unidad se transforme.\\n\\nAl defender en los asaltos et\u00e9reos, si se cumplen\\nlas condiciones para que la unidad se transforme\\nal inicio del primer turno del enemigo, la unidad\\nse transforma.\\n\\nAl inicio del turno del jugador o del turno del rival,\\nla unidad y los aliados situados en un radio de\\n3 casillas de esta obtienen, durante 1 turno,\\nlos efectos\u3010Relax\u3011y\u3010Regeneraci\u00f3n\u3011.\\n\\nLa unidad obtiene Ata, Vel, Def y Res + 9,\\ninflige 7 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto),\\nse reduce en 7 puntos el da\u00f1o de los ataques\\nenemigos (incluso al ocasionar da\u00f1o con una\\nhabilidad especial con \u00e1rea de efecto; sin contar\\nlas efectuadas por Sombras) y la unidad obtiene\\n- 2 a la cuenta atr\u00e1s antes del primer ataque\\ndel rival en combate."
 	},
 	{
+		"key": "MSID_H_\u306e\u3093\u3073\u308a\u3060\u3089\u30fc\u3093_SKWINFO",
+		"value": "\u3010Relax\u3011\\nMSKW_\u306e\u3093\u3073\u308a\u3060\u3089\u30fc\u3093_Data_v1006c_legend\\n\u3010Regeneraci\u00f3n\u3011\\nMSKW_\u6cbb\u7652_Data_v1006c_legend"
+	},
+	{
+		"key": "MSKW_\u6cbb\u7652_Data_v1006c_legend_SKWINFO",
+		"value": "\u3010Heridas profundas\u3011\\nMSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1006c_legend"
+	},
+	{
+		"key": "MSKW_\u306e\u3093\u3073\u308a\u3060\u3089\u30fc\u3093_Data_v1006c_legend",
+		"value": "La unidad obtiene Ata, Vel, Def y Res + 4 y una\\nbonificaci\u00f3n adicional a su Ata, Vel, Def y Res\\nequivalente a la penalizaci\u00f3n m\u00e1s alta de cada\\natributo entre los de los aliados situados en\\nun radio de 2 casillas de la unidad (cada\\nbonificaci\u00f3n se aplica por separado), se anulan\\nsus penalizaciones y se reduce en 7 puntos\\nel da\u00f1o de los ataques enemigos en combate\\n(incluso al ocasionar da\u00f1o con una habilidad\\nespecial con \u00e1rea de efecto; sin contar\\nlas efectuadas por Sombras)."
+	},
+	{
+		"key": "MSKW_\u6cbb\u7652_Data_v1006c_legend",
+		"value": "Hasta el final del turno, se reduce el efecto\\nde\u3010Heridas profundas\u3011en la unidad en un 50 %\\nen combate y la unidad recupera un 40 %\\nde sus PV m\u00e1ximos cuando empieza\\nsu enfrentamiento (se activa tras los efectos\\nque infligen da\u00f1o cuando empieza el combate;\\nsolo se aplica el valor m\u00e1s alto; no acumulable)."
+	},
+	{
+		"key": "MSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1006c_legend",
+		"value": "No se pueden curar los PV de la unidad en su\\nsiguiente acci\u00f3n."
+	},
+	{
 		"key": "MSID_H_\u9244\u58c1\u968a\u5f62",
 		"value": "El rival sufre Ata, Def y Res - 4, la unidad inflige\\nun 25 % de su Def como da\u00f1o adicional\\n(sin contar las habilidades especiales con \u00e1rea\\nde efecto), se reduce el da\u00f1o de los ataques\\nenemigos en un 25 % de la Def de la unidad\\n(sin contar las habilidades especiales con \u00e1rea\\nde efecto) y esta ejecuta un ataque doble\\ngarantizado en combate.\\n\\nSi el rival inicia el ataque y la Def de la unidad\\nes \u2265 a la Def del rival + 5, y si el n\u00famero\\nde casillas existentes entre la de la unidad\\ny la del rival (incluyendo la de dicho rival) es \u2265 4,\\no si es \u2264 3 durante el primer enfrentamiento\\nde la unidad iniciado por el rival ese turno,\\nse reduce a un m\u00e1ximo de 1 punto el da\u00f1o que\\nsufre del ataque doble del enemigo en combate."
 	},
@@ -606,6 +626,14 @@
 	{
 		"key": "MSID_H_\u76fe\u306e\u8b77\u308a\u624b\u30fb\u9060\u30fb\u8328_NOSKW",
 		"value": "$aSi un enemigo con alcance de 2 inicia el ataque\\ncontra un aliado situado en un radio de 2 casillas\\nde la unidad, se activa\u3010Protecci\u00f3n\u3011en la unidad.\\n\\nContra enemigos con alcance de 2, la unidad\\nobtiene Def y Res + 4 y se reduce en 5 puntos\\nel da\u00f1o que inflige el primer ataque del enemigo\\nen combate (\"primer ataque\" suele referirse solo\\nal primer golpe; en cambio, con efectos que\\notorgan \"la unidad ataca 2 veces\", se refiere\\nal primero y al segundo). Adem\u00e1s, el siguiente\\nataque de la unidad inflige, como da\u00f1o adicional,\\nun 40 % del da\u00f1o infligido por el enemigo sin\\ncontar reducciones (el efecto se reinicia al final\\ndel enfrentamiento; solo se aplica el valor\\nm\u00e1s alto; no acumulable)."
+	},
+	{
+		"key": "MSID_H_\u76fe\u306e\u8b77\u308a\u624b\u30fb\u9060\u30fb\u8328_SKWINFO",
+		"value": "\u3010Protecci\u00f3n\u3011\\nMSKW_\u8b77\u308a\u624b_Data_v1006c_legend"
+	},
+	{
+		"key": "MSKW_\u8b77\u308a\u624b_Data_v1006c_legend",
+		"value": "La unidad ocupa la casilla del aliado, entra\\nen combate en su lugar y recibe los efectos\\ndespu\u00e9s del combate.\\n\\nNo se activar\u00e1 si el aliado se encuentra en un\\nterreno al que la unidad no pueda desplazarse\\no si varias unidades pueden usar Protecci\u00f3n en\\nel mismo combate. Si se activa, anula\\nlas habilidades que alteran el movimiento\\ndespu\u00e9s del combate."
 	},
 	{
 		"key": "MID_STAGE_HONOR_L0102",

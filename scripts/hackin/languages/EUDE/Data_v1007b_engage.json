@@ -640,6 +640,18 @@
 		"value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\\n\\nZu Beginn der Spieler- oder Gegnerphase erhal-\\nten die Einheit und Verb\u00fcndete im Umkreis von\\n2 Feldern der Einheit f\u00fcr 1 Zug\u3010Drachenfluch\u3011,\\n\u3010Hexklinge\u3011und Angr./Ges. +6.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +15, sie\\nf\u00fcgt +25 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung), der Schaden durch\\ngegnerische Angriffe wird um 15 verringert (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung),\\nder Schaden durch gegnerische Spezialangriffe\\nwird erneut um 15 verringert (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung) und die\\nReduzierung des Schadens bei Gegnern mit der\\nNicht-Spezialf\u00e4higkeit \"der erlittene Schaden\\nwird um X % verringert\" ist im Kampf um 50 %\\ngeringer (ausgenommen Spezialangriffe mit\\nFl\u00e4chenwirkung)."
 	},
 	{
+		"key": "MSID_H_\u9b54\u5668\u30fb\u795e\u7adc\u738b\u306e\u5263_SKWINFO",
+		"value": "\u3010Drachenfluch\u3011\\nMSKW_\u7adc\u546a_Data_v1007b_engage\\n\u3010Hexklinge\u3011\\nMSKW_\u9b54\u5203_Data_v1007b_engage"
+	},
+	{
+		"key": "MSKW_\u7adc\u546a_Data_v1007b_engage",
+		"value": "Der Gegner erleidet im Kampf Angr./Ges./Ver./\\nRes. -5 und jeder dieser Werte wird im Kampf\\nzus\u00e4tzlich f\u00fcr 1 Zug um X verringert (X = 5 - ak-\\ntuell g\u00fcltige Werteverringerungen auf jeden die-\\nser Statuswerte; mind. 0; jeder Werteabzug wird\\neinzeln berechnet)."
+	},
+	{
+		"key": "MSKW_\u9b54\u5203_Data_v1007b_engage",
+		"value": "Schaden (inkl. Schaden durch Spezialangriffe\\nvor dem Kampf) wird f\u00fcr 1 Zug durch Ver. oder\\nRes. des Gegners berechnet (geringerer Wert\\ngilt)."
+	},
+	{
 		"key": "MSID_H_\u935b\u932c\u306e\u65a7",
 		"value": "Die Einheit und Verb\u00fcndete im Umkreis von 3\\nFeldern der Einheit erhalten zu Beginn der Spie-\\nler- oder Gegnerphase f\u00fcr 1 Zug Angr./Ver. +6.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +5, sie\\nf\u00fcgt +X Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung) und der Schaden\\ndurch gegnerische Angriffe wird im Kampf um\\n50 % von X reduziert (ausgenommen Spezial-\\nangriffe mit Fl\u00e4chenwirkung; X = h\u00f6chste Summe\\nan Boni der Einheit oder von Verb\u00fcndeten im\\nUmkreis von 3 Feldern der Einheit)."
 	},
@@ -656,6 +668,18 @@
 		"value": "$aGegner mit der geringsten Entfernung sowie Geg-\\nner im Umkreis von 2 Feldern dieser Gegner erlei-\\nden zu Beginn des Zuges und nach der Aktion der\\nEinheit (wird 2. Schritt ausgel\u00f6st, nach 2. Schritt)\\nbis nach ihren n\u00e4chsten Aktionen\u3010Ges.-Ketten\u3011,\\n\u3010Ver.-Ketten\u3011und Ges./Ver. -7.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +5, sie f\u00fcgt\\n+20 Schaden zu (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung) und der Schaden durch geg-\\nnerische Angriffe wird im Kampf um 15 verringert\\n(ausgenommen Spezialangriffe mit Fl\u00e4chen-\\nwirkung)."
 	},
 	{
+		"key": "MSID_H_\u67b7\u306e\u65a7_SKWINFO",
+		"value": "\u3010Ges.-Ketten\u3011\\nMSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1007b_engage\\n\u3010Ver.-Ketten\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1007b_engage"
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1007b_engage",
+		"value": "Die Einheit erleidet im Kampf Ges. -X (X = An-\\nzahl an Strafe-Effekten, die auf die Einheit\\nwirken, +4, ausgenommen Werteverringe-\\nrungen; max. 8)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1007b_engage",
+		"value": "Die Einheit erleidet im Kampf Ver. -X (X = An-\\nzahl an Strafe-Effekten, die auf die Einheit\\nwirken +4, ausgenommen Werteverringerungen;\\nmax. 8; bis nach ihrer n\u00e4chsten Aktion)."
+	},
+	{
 		"key": "MSID_H_\u67b7\u306e\u65a7\uff0b",
 		"value": "$aGegner mit der geringsten Entfernung sowie Geg-\\nner im Umkreis von 2 Feldern dieser Gegner erlei-\\nden zu Beginn des Zuges und nach der Aktion der\\nEinheit (wird 2. Schritt ausgel\u00f6st, nach 2. Schritt)\\nbis nach ihren n\u00e4chsten Aktionen\u3010Ges.-Ketten\u3011,\\n\u3010Ver.-Ketten\u3011und Ges./Ver. -7.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +5, sie f\u00fcgt\\n+20 Schaden zu (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung) und der Schaden durch geg-\\nnerische Angriffe wird im Kampf um 15 verringert\\n(ausgenommen Spezialangriffe mit Fl\u00e4chen-\\nwirkung).\\n\\n\u3010Ges.-Ketten\u3011\\nDie Einheit erleidet im Kampf Ges. -X (X = An-\\nzahl an Strafe-Effekten, die auf die Einheit\\nwirken, +4, ausgenommen Werteverringe-\\nrungen; max. 8).\\n\\n\u3010Ver.-Ketten\u3011\\nDie Einheit erleidet im Kampf Ver. -X (X = An-\\nzahl an Strafe-Effekten, die auf die Einheit\\nwirken +4, ausgenommen Werteverringerungen;\\nmax. 8; bis nach ihrer n\u00e4chsten Aktion)."
 	},
@@ -664,12 +688,32 @@
 		"value": "$aGegner mit der geringsten Entfernung sowie Geg-\\nner im Umkreis von 2 Feldern dieser Gegner erlei-\\nden zu Beginn des Zuges und nach der Aktion der\\nEinheit (wird 2. Schritt ausgel\u00f6st, nach 2. Schritt)\\nbis nach ihren n\u00e4chsten Aktionen\u3010Ges.-Ketten\u3011,\\n\u3010Ver.-Ketten\u3011und Ges./Ver. -7.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +5, sie f\u00fcgt\\n+20 Schaden zu (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung) und der Schaden durch geg-\\nnerische Angriffe wird im Kampf um 15 verringert\\n(ausgenommen Spezialangriffe mit Fl\u00e4chen-\\nwirkung)."
 	},
 	{
+		"key": "MSID_H_\u67b7\u306e\u65a7\uff0b_SKWINFO",
+		"value": "\u3010Ges.-Ketten\u3011\\nMSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1007b_engage\\n\u3010Ver.-Ketten\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1007b_engage"
+	},
+	{
 		"key": "MSID_H_\u771f\u7d46\u30fb\u795e\u7adc\u7834",
 		"value": "$aWird der Spezialangriff ausgel\u00f6st, wird der Scha-\\nden um den Ges.-Wert der Einheit erh\u00f6ht.\\n\\nDie Einheit kann unabh\u00e4ngig vom Abstand zum\\nGegner kontern.\\n\\nBefindet sich zu Beginn der Spielerphase oder\\nbeim Verteidigen in \u00c4therraubz\u00fcgen zu Beginn\\ndes 1. Zuges der Gegnerphase kein Unterst\u00fct-\\nzungspartner auf der Karte, erhalten Verb\u00fcndete\\nmit dem h\u00f6chsten Angr.-Wert zu Beginn des\\nKampfes\u3010Verbunden\u3011(\"zu Beginn des Kampfes\"\\ngrenzt jegliche Angr.-Boni aus, die nach dem\\nEntsenden des Verb\u00fcndeten gew\u00e4hrt werden,\\nwie etwa Legend\u00e4re Effekte, Mythische Effekte,\\nBonushelden, Gro\u00dfes Talent etc.).\\n\\nZu Beginn der Spieler- oder Gegnerphase\\nerhalten die Einheit und Verb\u00fcndete im Um-\\nkreis von 3 Feldern der Einheit f\u00fcr 1 Zug\\n\u3010G\u00f6ttl. Inspiration\u3011und \"der Ges.-Wert-\\nunterschied, der n\u00f6tig ist, damit der Gegner\\neinen Folgeangriff ausf\u00fchren kann, wird im\\nKampf um 10 erh\u00f6ht\".\\n\\nDer Schaden durch gegnerische Angriffe wird f\u00fcr\\nUnterst\u00fctzungspartner und Verb\u00fcndete, auf die\\nder\u3010Verbunden\u3011-Effekt wirkt, im Kampf um\\n40 % verringert (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung; wird wie die Schadensredu-\\nzierung eines Spezialangriffs behandelt; dieser\\nEffekt wird nur 1-mal pro Zug ausgel\u00f6st, wenn\\nder Gegner den Kampf initiiert und die Anzahl\\nder Felder vom Feld des Verb\u00fcndeten bis zum\\nFeld des Gegners \u2264 3 ist; dieser Effekt wird\\nbeliebig oft ausgel\u00f6st, wenn der Verb\u00fcndete den\\nKampf initiiert oder der Gegner den Kampf initi-\\niert und die Anzahl der Felder vom Feld des\\nVerb\u00fcndeten bis zum Feld des Gegners \u2265 4 ist).\\n\\nDer Schaden durch gegnerische Angriffe wird im\\nKampf um 40 % verringert (ausgenommen Spezi-\\nalangriffe mit Fl\u00e4chenwirkung). K\u00f6nnte die Einheit\\nzudem durch die Verringerung des f\u00fcr die Aus-\\nf\u00fchrung eines Folgeangriffs n\u00f6tigen Ges.-Wert-\\nunterschieds um 10 einen Folgeangriff ausf\u00fchren\\n(garantierte oder verhinderte Folgeangriffe aus-\\ngenommen), wird\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nausgel\u00f6st.\\n\\n\u3010Verbunden\u3011\\nGew\u00e4hrt einen Status, der bei der Einheit f\u00fcr\\n1 Zug bestimmte F\u00e4higkeiteneffekte ausl\u00f6sen\\nkann.\\n\\n\u3010G\u00f6ttl. Inspiration\u3011\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +X x3\\n(X = Anzahl der Verb\u00fcndeten im Umkreis\\nvon 3 Feldern der Einheit, auf die G\u00f6ttliche\\nInspiration wirkt; Einheit ausgenommen; max. 2),\\ndie Erholungszeit der Einheit wird vor dem ers-\\nten Angriff des Gegners um X beschleunigt und\\nf\u00fcgt die Einheit dem Gegner im Kampf Schaden\\nzu, werden bei ihr im Kampf X x4 KP wieder-\\nhergestellt.\\n\\n\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nL\u00f6st umgehend nach dem Standard-Folgeangriff\\nder Einheit einen zus\u00e4tzl. Folgeangriff aus und\\ndie Einheit f\u00fcgt zus\u00e4tzl. Schaden in H\u00f6he von\\n100 % ihres normalen Angriffsschadens zu.\\n(Kann die Einheit keinen Folgeangriff ausf\u00fchren,\\nwird dieser Effekt ausgel\u00f6st, wenn der Standard-\\nFolgeangr. ausgel\u00f6st werden w\u00fcrde. Dieser Effekt\\nwird als Folgeangr. gewertet, wodurch Effekte\\nwie \"der Schaden wird um X % verringert\" weiter-\\nhin gelten. Effekte, die Folgeangr. verhindern\\noder \"Einh. greift 2-mal an\" gew\u00e4hren, haben\\njedoch keine Wirkung. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)"
 	},
 	{
 		"key": "MSID_H_\u771f\u7d46\u30fb\u795e\u7adc\u7834_NOSKW",
 		"value": "$aWird der Spezialangriff ausgel\u00f6st, wird der Scha-\\nden um den Ges.-Wert der Einheit erh\u00f6ht.\\n\\nDie Einheit kann unabh\u00e4ngig vom Abstand zum\\nGegner kontern.\\n\\nBefindet sich zu Beginn der Spielerphase oder\\nbeim Verteidigen in \u00c4therraubz\u00fcgen zu Beginn\\ndes 1. Zuges der Gegnerphase kein Unterst\u00fct-\\nzungspartner auf der Karte, erhalten Verb\u00fcndete\\nmit dem h\u00f6chsten Angr.-Wert zu Beginn des\\nKampfes\u3010Verbunden\u3011(\"zu Beginn des Kampfes\"\\ngrenzt jegliche Angr.-Boni aus, die nach dem\\nEntsenden des Verb\u00fcndeten gew\u00e4hrt werden,\\nwie etwa Legend\u00e4re Effekte, Mythische Effekte,\\nBonushelden, Gro\u00dfes Talent etc.).\\n\\nZu Beginn der Spieler- oder Gegnerphase\\nerhalten die Einheit und Verb\u00fcndete im Um-\\nkreis von 3 Feldern der Einheit f\u00fcr 1 Zug\\n\u3010G\u00f6ttl. Inspiration\u3011und \"der Ges.-Wert-\\nunterschied, der n\u00f6tig ist, damit der Gegner\\neinen Folgeangriff ausf\u00fchren kann, wird im\\nKampf um 10 erh\u00f6ht\".\\n\\nDer Schaden durch gegnerische Angriffe wird f\u00fcr\\nUnterst\u00fctzungspartner und Verb\u00fcndete, auf die\\nder\u3010Verbunden\u3011-Effekt wirkt, im Kampf um\\n40 % verringert (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung; wird wie die Schadensredu-\\nzierung eines Spezialangriffs behandelt; dieser\\nEffekt wird nur 1-mal pro Zug ausgel\u00f6st, wenn\\nder Gegner den Kampf initiiert und die Anzahl\\nder Felder vom Feld des Verb\u00fcndeten bis zum\\nFeld des Gegners \u2264 3 ist; dieser Effekt wird\\nbeliebig oft ausgel\u00f6st, wenn der Verb\u00fcndete den\\nKampf initiiert oder der Gegner den Kampf initi-\\niert und die Anzahl der Felder vom Feld des\\nVerb\u00fcndeten bis zum Feld des Gegners \u2265 4 ist).\\n\\nDer Schaden durch gegnerische Angriffe wird im\\nKampf um 40 % verringert (ausgenommen Spezi-\\nalangriffe mit Fl\u00e4chenwirkung). K\u00f6nnte die Einheit\\nzudem durch die Verringerung des f\u00fcr die Aus-\\nf\u00fchrung eines Folgeangriffs n\u00f6tigen Ges.-Wert-\\nunterschieds um 10 einen Folgeangriff ausf\u00fchren\\n(garantierte oder verhinderte Folgeangriffe aus-\\ngenommen), wird\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nausgel\u00f6st."
+	},
+	{
+		"key": "MSID_H_\u771f\u7d46\u30fb\u795e\u7adc\u7834_SKWINFO",
+		"value": "\u3010Verbunden\u3011\\nMSKW_\u7e01_Data_v1007b_engage\\n\u3010G\u00f6ttl. Inspiration\u3011\\nMSKW_\u795e\u7adc\u306e\u7d50\u675f_Data_v1007b_engage\\n\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1007b_engage"
+	},
+	{
+		"key": "MSKW_\u7e01_Data_v1007b_engage",
+		"value": "Gew\u00e4hrt einen Status, der bei der Einheit f\u00fcr\\n1 Zug bestimmte F\u00e4higkeiteneffekte ausl\u00f6sen\\nkann."
+	},
+	{
+		"key": "MSKW_\u795e\u7adc\u306e\u7d50\u675f_Data_v1007b_engage",
+		"value": "Die Einheit erh\u00e4lt Angr./Ges./Ver./Res. +X x3\\n(X = Anzahl der Verb\u00fcndeten im Umkreis\\nvon 3 Feldern der Einheit, auf die G\u00f6ttliche\\nInspiration wirkt; Einheit ausgenommen; max. 2),\\ndie Erholungszeit der Einheit wird vor dem ers-\\nten Angriff des Gegners um X beschleunigt und\\nf\u00fcgt die Einheit dem Gegner im Kampf Schaden\\nzu, werden bei ihr im Kampf X x4 KP wieder-\\nhergestellt."
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1007b_engage",
+		"value": "L\u00f6st umgehend nach dem Standard-Folgeangriff\\nder Einheit einen zus\u00e4tzl. Folgeangriff aus und\\ndie Einheit f\u00fcgt zus\u00e4tzl. Schaden in H\u00f6he von\\n100 % ihres normalen Angriffsschadens zu.\\n(Kann die Einheit keinen Folgeangriff ausf\u00fchren,\\nwird dieser Effekt ausgel\u00f6st, wenn der Standard-\\nFolgeangr. ausgel\u00f6st werden w\u00fcrde. Dieser Effekt\\nwird als Folgeangr. gewertet, wodurch Effekte\\nwie \"der Schaden wird um X % verringert\" weiter-\\nhin gelten. Effekte, die Folgeangr. verhindern\\noder \"Einh. greift 2-mal an\" gew\u00e4hren, haben\\njedoch keine Wirkung. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)"
 	},
 	{
 		"key": "MSID_H_\u7adc\u306e\u708e\u8328",
@@ -684,6 +728,14 @@
 		"value": "$aDie Einheit kann unabh\u00e4ngig vom Abstand zum\\nGegner kontern.\\n\\nZu Beginn der Spieler- oder Gegnerphase er-\\nhalten die Einheit und Verb\u00fcndete im Umkreis\\nvon 3 Feldern der Einheit f\u00fcr 1 Zug\u3010Wall\u3011,\\n\u3010G\u00f6ttl. Inspiration\u3011und \"der Schaden durch\\nSpezialangriffe mit Fl\u00e4chenwirkung wird um 80 %\\nverringert (au\u00dfer Spezialangriffe mit Fl\u00e4chenwir-\\nkung von R\u00f8kkr)\".\\n\\nIst die Anzahl an Verb\u00fcndeten im Umkreis von 3\\nFeldern der Einheit \u2265 3, nachdem in der Gegner-\\nphase die Effekte zu Beginn des Zuges ausgel\u00f6st\\nwurden oder nach dem Kampf, der durch den\\nGegner initiiert wurde, werden s\u00e4mtliche negati-\\nven Effekte der Einheit aufgehoben (ausgenom-\\nmen negative Effekte, die zur gleichen Zeit ge-\\nw\u00e4hrt werden).\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +9, sie f\u00fcgt\\n+X Schaden zu (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung) und der erlittene Schaden\\nder Einheit wird im Kampf um X reduziert (ein-\\nschlie\u00dflich Spezialangriffe mit Fl\u00e4chenwirkung;\\nau\u00dfer Spezialangriffe mit Fl\u00e4chenwirkung von\\nR\u00f8kkr; wurde der Effekt dieser F\u00e4higkeit, der nur\\n1-mal pro Karte beim Team des Spielers ausge-\\nl\u00f6st wird, bereits zu Beginn des Kampfes aus-\\ngel\u00f6st, gilt: X = 20; ansonsten gilt: X = 10).\\n\\nIst die Anzahl an Verb\u00fcndeten im Umkreis von\\n3 Feldern um die Einheit \u2265 3, initiiert der Gegner\\nden Kampf und sind die KP der Einheit > 1, \u00fcber-\\nlebt die Einheit einen ansonsten t\u00f6dlichen Angriff\\nmit 1 KP und nach dem Kampf werden bei der\\nEinheit 99 KP wiederhergestellt (der Effekt wird\\nnur 1-mal pro Karte beim Team des Spielers aus-\\ngel\u00f6st und ist nicht mit Effekten kombinierbar, die\\nnicht als Effekte eines Spezialangriffs z\u00e4hlen und\\nder Einheit erm\u00f6glichen, einen ansonsten t\u00f6dli-\\nchen Angriff mit 1 KP zu \u00fcberleben; wird ein ver-\\ngleichbarer Effekt bei einer Einheit aktiviert, auf\\ndie dieser Effekt wirkt, dann wird dieser Effekt\\ndennoch ausgel\u00f6st)."
 	},
 	{
+		"key": "MSID_H_\u771f\u7d0b\u7ae0\u306e\u5947\u8de1_SKWINFO",
+		"value": "\u3010Wall\u3011\\nMSKW_\u9632\u58c1_\u77ed_Data_v1007b_engage\\n\u3010G\u00f6ttl. Inspiration\u3011\\nMSKW_\u795e\u7adc\u306e\u7d50\u675f_Data_v1007b_engage"
+	},
+	{
+		"key": "MSKW_\u9632\u58c1_\u77ed_Data_v1007b_engage",
+		"value": "Gegner mit Rw. = 1 k\u00f6nnen nicht durch Felder\\nziehen, die an das Feld der Einheit angrenzen\\n(kein Effekt bei Gegnern mit Passieren-F\u00e4hig-\\nkeiten). Gegner mit Rw. = 2 k\u00f6nnen nicht durch\\nFelder ziehen, die sich im Umkreis von 2 Fel-\\ndern der Einheit befinden (kein Effekt bei Geg-\\nnern mit Passieren-F\u00e4higkeiten)."
+	},
+	{
 		"key": "MSID_H_\u653b\u901f\u7121\u6b20\u30fb\u751f\u547d",
 		"value": "Verleiht KP +7.\\n\\nSind die KP der Einheit zu Beginn des Kampfes\\n\u2265 25 % oder befindet sie sich im Umkreis von\\n3 Feldern eines Verb\u00fcndeten, erh\u00e4lt sie Angr./\\nGes. +9, sie f\u00fcgt im Kampf +7 Schaden zu (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung)\\nund der Schaden durch den ersten Angriff des\\nGegners wird im Kampf um 7 verringert (norma-\\nlerweise bezieht sich \"erster Angriff\" auf den\\nersten Schlag; bei Effekten, die \"Einheit greift\\n2-mal an\" gew\u00e4hren, sind der erste und zweite\\nSchlag gemeint). Ist zudem Ges. der Einheit\\n> Ges. des Gegners, werden Effekte, die dem\\nGegner Folgeangriffe garantieren oder Folge-\\nangriffe der Einheit verhindern, im Kampf auf-\\ngehoben.\\n\\nSind die KP der Einheit zu Beginn des Kampfes\\n\u2265 25 % und befindet sie sich im Umkreis von\\n3 Feldern eines Verb\u00fcndeten, erh\u00e4lt sie im Kampf\\nzus\u00e4tzlich Angr./Ges. +3.\\n\\nSind die KP der Einheit zu Beginn des Kampfes\\n\u2265 25 % oder befindet sie sich im Umkreis von\\n3 Feldern eines Verb\u00fcndeten, werden bei ihr\\nnach dem Kampf 7 KP wiederhergestellt."
 	},
@@ -696,6 +748,22 @@
 		"value": "$aDie Einheit kann durch gegnerische Felder ziehen.\\n\\nVerwendet die Einheit eine Sammeln- oder Bei-\\nstehf\u00e4higkeit, erh\u00e4lt das verb\u00fcndete Ziel f\u00fcr 1 Zug\\n\u3010Ermutigung\u3011.\\n\\nVerwendet die Einheit eine Sammeln- oder Bei-\\nstehf\u00e4higkeit bzw. wirkt eine solche auf sie, er-\\nhalten Einheit, Ziel bzw. Anwender der Beisteh-\\nf\u00e4higkeit und Verb\u00fcndete im Umkreis von 2 Fel-\\ndern der Einheit und des Ziels bzw. Anwenders\\nder Beistehf\u00e4higkeit nach der Bewegung f\u00fcr 1\\nZug Angr./Ges. +6,\u3010Empathie\u3011und\u3010Zeittor\u3011und\\ndie Erholungszeit der Einheit und dieser Verb\u00fcn-\\ndeten wird um 1 beschleunigt (1-mal pro Zug).\\n\\nDie Einheit und Verb\u00fcndete auf der Karte, auf die\\nder\u3010Ermutigung\u3011-Effekt wirkt, f\u00fcgen im Kampf\\n+X Schaden zu (X = h\u00f6chste Summe an Boni auf\\nden Angr.- und Ges.-Wert der Einheit oder von\\nVerb\u00fcndeten, auf die der\u3010Ermutigung\u3011-Effekt\\nwirkt, +10; ausgenommen Spezialangriffe mit\\nFl\u00e4chenwirkung) und wurde Schutz nicht aus-\\ngel\u00f6st, greifen sie im Kampf 2-mal an.\\n\\nVerb\u00fcndete auf der Karte, auf die der\\n\u3010Empathie\u3011-Effekt, aber nicht der\\n\u3010Ermutigung\u3011-Effekt wirkt, f\u00fcgen im Kampf\\n+10 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung).\\n\\nDer Gegner erleidet Angr./Ges./Res. -5, der\\nSchaden durch gegnerische Angriffe wird um\\n15 verringert (ausgenommen Spezialangriffe mit\\nFl\u00e4chenwirkung), Effekte, die dem Gegner Folge-\\nangriffe garantieren oder Folgeangriffe der Ein-\\nheit verhindern, werden aufgehoben und die\\nErholungszeit der Einheit wird im Kampf pro\\nAngriff um 1 beschleunigt (bei mehreren \u00e4hnli-\\nchen Effekten wird nur der h\u00f6chste angewandt)."
 	},
 	{
+		"key": "MSID_H_\u5149\u306e\u5973\u795e\u306e\u5a18_SKWINFO",
+		"value": "\u3010Ermutigung\u3011\\nMSKW_\u304a\u306d\u3060\u308a_Data_v1007b_engage\\n\u3010Empathie\u3011\\nMSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1007b_engage\\n\u3010Zeittor\u3011\\nMSKW_\u6642\u306e\u9580_Data_v1007b_engage"
+	},
+	{
+		"key": "MSKW_\u304a\u306d\u3060\u308a_Data_v1007b_engage",
+		"value": "Gew\u00e4hrt einen Status, der bei der Einheit\\nbestimmte F\u00e4higkeiteneffekte ausl\u00f6sen kann."
+	},
+	{
+		"key": "MSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1007b_engage",
+		"value": "Die Einheit erh\u00e4lt im Kampf Angr./Ges./Ver./\\nRes + X (X = Anzahl an verschiedenen Arten\\nvon Auftrieb-Effekten, ausgenommen Werte-\\nboni, und Strafe-Effekten, ausgenommen Wer-\\nteverringerungen, die auf das Team des Spielers\\nund das gegnerische Team wirken; max. 7)."
+	},
+	{
+		"key": "MSKW_\u6642\u306e\u9580_Data_v1007b_engage",
+		"value": "Verb\u00fcndete im Umkreis von 4 Feldern der Ein-\\nheit k\u00f6nnen sich auf ein benachbartes Feld der\\nEinheit bewegen (nur in diesem Zug)."
+	},
+	{
 		"key": "MSID_H_\u9739\u9742\u9583\u96fb\u30fb\u9b3c\u6ca1",
 		"value": "$aGew\u00e4hrt\u30102. Schritt (Entf. +1; Max. \uff14)\u3011.\\n\\nDie Einheit kann sich zu Beginn des Zuges 1 zu-\\ns\u00e4tzliches Feld bewegen (nur in diesem Zug,\\nnicht kombinierbar).\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +X (X =\\nAnzahl der Felder zwischen Anfangs- und End-\\nposition des Kampfinitiators x2, max. 6), sie\\nf\u00fcgt +5 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung) und der Schaden\\ndurch den ersten Angriff des Gegners wird im\\nKampf um 5 verringert (normalerweise bezieht\\nsich \"erster Angriff\" auf den ersten Schlag; bei\\nEffekten, die \"Einheit greift 2-mal an\" gew\u00e4hren,\\nsind der erste und zweite Schlag gemeint).\\n\\n\u30102. Schritt (Entf. +1; Max. \uff14)\u3011\\nNach einem Angriff, einer Beistehf\u00e4higkeit oder\\nnach der Zerst\u00f6rung eines Objektes kann sich\\ndie Einheit X Felder weit bewegen (X = Anzahl\\nan Feldern zwischen Anfangs- und Endposition\\nder Einheit vor ihrer Aktion +1; max. \uff14).\\n\\n(Einheit bewegt sich entsprechend ihres\\nBewegungstyps. 1-mal pro Zug. Kann keine\\nAngriffe oder Beistehf\u00e4higkeiten ausf\u00fchren. Bei\\nmehreren \u00e4hnlichen Effekten wird nur der\\nh\u00f6chste angewandt. Hat die Einheit sich\\nbewegt und wird eine F\u00e4higkeit ausgel\u00f6st, die\\neine weitere Aktion gew\u00e4hrt (wie Wirbelwind),\\nwird 2. Schritt nach der gew\u00e4hrten Aktion\\nausgel\u00f6st. Die Basisbewegung der Einheit hat\\nkeinen Einfluss auf die gew\u00e4hrte Bewegung.\\nKann sich mit F\u00e4higkeiten wie Gnadenfl\u00fcgel\\nnicht weiter teleportieren, als sie sich mit\\n2. Schritt bewegen k\u00f6nnte.)"
 	},
@@ -704,12 +772,28 @@
 		"value": "$aGew\u00e4hrt\u30102. Schritt (Entf. +1; Max. \uff14)\u3011.\\n\\nDie Einheit kann sich zu Beginn des Zuges 1 zu-\\ns\u00e4tzliches Feld bewegen (nur in diesem Zug,\\nnicht kombinierbar).\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +X (X =\\nAnzahl der Felder zwischen Anfangs- und End-\\nposition des Kampfinitiators x2, max. 6), sie\\nf\u00fcgt +5 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung) und der Schaden\\ndurch den ersten Angriff des Gegners wird im\\nKampf um 5 verringert (normalerweise bezieht\\nsich \"erster Angriff\" auf den ersten Schlag; bei\\nEffekten, die \"Einheit greift 2-mal an\" gew\u00e4hren,\\nsind der erste und zweite Schlag gemeint)."
 	},
 	{
+		"key": "MSID_H_\u9739\u9742\u9583\u96fb\u30fb\u9b3c\u6ca1_SKWINFO",
+		"value": "\u30102. Schritt (Entf. +1; Max. \uff14)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\uff14_Data_v1007b_engage"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\uff14_Data_v1007b_engage",
+		"value": "Nach einem Angriff, einer Beistehf\u00e4higkeit oder\\nnach der Zerst\u00f6rung eines Objektes kann sich\\ndie Einheit X Felder weit bewegen (X = Anzahl\\nan Feldern zwischen Anfangs- und Endposition\\nder Einheit vor ihrer Aktion +1; max. \uff14).\\n\\n(Einheit bewegt sich entsprechend ihres\\nBewegungstyps. 1-mal pro Zug. Kann keine\\nAngriffe oder Beistehf\u00e4higkeiten ausf\u00fchren. Bei\\nmehreren \u00e4hnlichen Effekten wird nur der\\nh\u00f6chste angewandt. Hat die Einheit sich\\nbewegt und wird eine F\u00e4higkeit ausgel\u00f6st, die\\neine weitere Aktion gew\u00e4hrt (wie Wirbelwind),\\nwird 2. Schritt nach der gew\u00e4hrten Aktion\\nausgel\u00f6st. Die Basisbewegung der Einheit hat\\nkeinen Einfluss auf die gew\u00e4hrte Bewegung.\\nKann sich mit F\u00e4higkeiten wie Gnadenfl\u00fcgel\\nnicht weiter teleportieren, als sie sich mit\\n2. Schritt bewegen k\u00f6nnte.)"
+	},
+	{
 		"key": "MSID_H_\u5f71\u52a9\u30fb\u5f15\u623b\u30fb\u5341\u7d0b\u7ae0",
 		"value": "$aWird 2. Schritt ausgel\u00f6st, kann die Einheit\\n\u3010Verlegung\u3011auf einen Verb\u00fcndeten\\nanwenden (dieser Effekt wird nicht als Bei-\\nstehf\u00e4higkeit gewertet; sind \u00e4hnliche Effekte\\naktiv, wird dieser Effekt nicht ausgel\u00f6st).\\n\\nDie Einheit und Verb\u00fcndete innerhalb von 3 Rei-\\nhen oder 3 Spalten um die Einheit erhalten im\\nKampf Angr./Ges./Ver./Res. +4 und nach dem\\nKampf werden 7 KP wiederhergestellt.\\n\\nDie Einheit f\u00fcgt +5 Schaden zu (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung) und der\\nSchaden durch den ersten Angriff des Gegners\\nwird im Kampf um 5 verringert (normalerweise\\nbezieht sich \"erster Angriff\" auf den ersten Schlag;\\nbei Effekten, die \"Einheit greift 2-mal an\" gew\u00e4h-\\nren, sind der erste und zweite Schlag gemeint).\\n\\n\u3010Verlegung\u3011\\nReichweite = 1. Bewegt das Ziel auf die gegen-\\n\u00fcberliegende Seite der Einheit."
 	},
 	{
 		"key": "MSID_H_\u5f71\u52a9\u30fb\u5f15\u623b\u30fb\u5341\u7d0b\u7ae0_NOSKW",
 		"value": "$aWird 2. Schritt ausgel\u00f6st, kann die Einheit\\n\u3010Verlegung\u3011auf einen Verb\u00fcndeten\\nanwenden (dieser Effekt wird nicht als Bei-\\nstehf\u00e4higkeit gewertet; sind \u00e4hnliche Effekte\\naktiv, wird dieser Effekt nicht ausgel\u00f6st).\\n\\nDie Einheit und Verb\u00fcndete innerhalb von 3 Rei-\\nhen oder 3 Spalten um die Einheit erhalten im\\nKampf Angr./Ges./Ver./Res. +4 und nach dem\\nKampf werden 7 KP wiederhergestellt.\\n\\nDie Einheit f\u00fcgt +5 Schaden zu (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung) und der\\nSchaden durch den ersten Angriff des Gegners\\nwird im Kampf um 5 verringert (normalerweise\\nbezieht sich \"erster Angriff\" auf den ersten Schlag;\\nbei Effekten, die \"Einheit greift 2-mal an\" gew\u00e4h-\\nren, sind der erste und zweite Schlag gemeint)."
+	},
+	{
+		"key": "MSID_H_\u5f71\u52a9\u30fb\u5f15\u623b\u30fb\u5341\u7d0b\u7ae0_SKWINFO",
+		"value": "\u3010Verlegung\u3011\\nMSKW_\u5f15\u304d\u623b\u3057_Data_v1007b_engage"
+	},
+	{
+		"key": "MSKW_\u5f15\u304d\u623b\u3057_Data_v1007b_engage",
+		"value": "Reichweite = 1. Bewegt das Ziel auf die gegen-\\n\u00fcberliegende Seite der Einheit."
 	},
 	{
 		"key": "MID_CHAPTER_TITLE_C1009",

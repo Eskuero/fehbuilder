@@ -984,12 +984,44 @@
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1).\\n\\nSe l'unit\u00e0 usa un'abilit\u00e0 Sprone o di aiuto al\\nmovimento, conferisce un'ulteriore azione\\nall'unit\u00e0 (una volta per turno).\\n\\nSe l'unit\u00e0 usa un'abilit\u00e0 Sprone o di aiuto al\\nmovimento su un alleato o viceversa, infligge\\nVel/Res -7,\u3010Sabotaggio\u3011e\u3010Fragilit\u00e0\u3011ai\\nnemici pi\u00f9 vicini all'unit\u00e0 e all'alleato dopo\\nlo spostamento e ai nemici entro 2 spazi da\\nquei nemici durante le loro prossime azioni.\\n\\nConferisce Att/Vel/Dif/Res +15 all'unit\u00e0, l'unit\u00e0\\ninfligge +25 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto), riduce di 15 il danno da\\nattacchi del nemico (escluse le abilit\u00e0 speciali con\\narea d'effetto) e annulla gli effetti che infliggono\\n\"contatore +X\" all'unit\u00e0 durante lo scontro.\\nInoltre, se l'unit\u00e0 pu\u00f2 eseguire un attacco doppio\\nriducendo di 10 la differenza di Vel necessaria\\nall'unit\u00e0 per eseguirlo (esclusi quelli garantiti o\\nannullati), attiva\u3010Doppio potente 100%\u3011\\ndurante lo scontro."
 	},
 	{
+		"key": "MSID_H_\u5c0e\u304d\u624b\u306e\u66f8_SKWINFO",
+		"value": "\u3010Sabotaggio\u3011\\nMSKW_\u6df7\u4e71_\u77ed_Data_v1001c_legend\\n\u3010Fragilit\u00e0\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1001c_legend\\n\u3010Doppio potente 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u6df7\u4e71_\u77ed_Data_v1001c_legend",
+		"value": "Att/Vel/Dif/Res dell'unit\u00e0 diminuiscono durante\\nlo scontro di un valore pari alla pi\u00f9 alta tra\\nle penalit\u00e0 attive su ognuno di quei parametri\\ndell'unit\u00e0 e degli alleati entro 2 spazi dall'unit\u00e0.\\nOgni parametro \u00e8 calcolato singolarmente."
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1001c_legend",
+		"value": "Gli attacchi del nemico infliggono +10 danni."
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1001c_legend",
+		"value": "Attiva un attacco doppio aggiuntivo subito\\ndopo l'attacco doppio dell'unit\u00e0 e infligge\\ndanni aggiuntivi pari al 100% del danno inflitto\\ndall'attacco dell'unit\u00e0 (se l'unit\u00e0 non pu\u00f2\\neseguire un attacco doppio, questo effetto\\nsi attiva quando l'attacco doppio avrebbe\\navuto luogo; questo effetto viene considerato\\nun attacco doppio, quindi si applicano gli effetti\\ncome \"riduce di X% i danni\", ma non gli effetti\\nche impediscono gli attacchi doppi o gli effetti\\n\"esegue due attacchi\"; non cumulabile;\\nsi applica solo il valore pi\u00f9 alto)."
+	},
+	{
 		"key": "MSID_H_\u53ef\u6190\u306a\u308b\u591c\u306e\u6756",
 		"value": "$aDanni da bastone calcolati come le altre armi.\\nAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1; il valore del contatore dopo\\nla riduzione non pu\u00f2 essere inferiore a 1).\\n\\nInfligge Att/Vel/Dif/Res -5 ai nemici in un'area\\ndi 3 righe o 3 colonne con al centro l'unit\u00e0,\\nriduce del 50% la percentuale delle abilit\u00e0 non\\nspeciali di quei nemici con \"riduce di X% i danni\"\\n(escluse le abilit\u00e0 speciali con area d'effetto)\\ne annulla gli effetti \"l'unit\u00e0 sopravvive a\\nun attacco letale e rimane con 1 PS\" delle abilit\u00e0\\nnon speciali del nemico durante lo scontro.\\n\\nConferisce Att/Vel/Dif/Res +10 all'unit\u00e0, l'unit\u00e0\\ninfligge +25 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto) e riduce di 15 il danno da\\nattacchi del nemico durante lo scontro (escluse\\nle abilit\u00e0 speciali con area d'effetto).\\n\\nL'unit\u00e0 pu\u00f2 usare il seguente\u3010Stile\u3011:\\n\u2015\u2015\u2015\u2015\u2015 Stile Gelo \u2015\u2015\u2015\u2015\u2015\\nL'unit\u00e0 pu\u00f2 attaccare da qualunque distanza\\ni nemici entro 6 spazi dall'unit\u00e0 e in un'area\\ndi 3 righe o 3 colonne con al centro l'unit\u00e0.\\nIl danno inflitto dagli attacchi dell'unit\u00e0 e il danno\\ndegli attacchi nemici durante quello scontro sono\\nridotti a 0 e gli effetti Aiuto dei nemici non si\\nattivano (i r\u00f8kkr subiscono almeno 1 di danno).\\n\\nInfligge\u3010Gravit\u00e0\u3011,\u3010Isolamento\u3011e lo stato\\nche impedisce ai nemici di contrattaccare al\\nnemico durante la sua prossima azione dopo\\nlo scontro e conferisce un'ulteriore azione\\nall'unit\u00e0.\\n\\nL'unit\u00e0 non pu\u00f2 spostarsi o attaccare strutture,\\ngli effetti sul movimento dopo lo scontro non si\\nverificano e il movimento restante conferito da\\nMobilit\u00e0 viene considerato pari a 0. Se una\\ndelle seguenti condizioni si verifica, l'unit\u00e0\\nsubisce un contrattacco: il nemico \u00e8 corazzato\\ne ha 2 di Rgg, il nemico pu\u00f2 contrattaccare da\\nqualsiasi distanza, o il nemico ha Rgg pari alla\\ndistanza tra l'unit\u00e0 e il nemico. Il Rgg degli effetti\\ndelle abilit\u00e0 viene considerato pari a 2.\\nQuesto Stile pu\u00f2 essere usato una sola volta\\nper turno.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n\\n\u3010Stile\u3011\\nCambia Stile usando il pulsante Stile in basso\\nsullo schermo.\\n\\nLo Stile di un'unit\u00e0 si attiva solo quando questa\\nagisce. L'uso di Stile viene disattivato quando\\nl'unit\u00e0 viene schierata usando l'abilit\u00e0 Duo o\\nquando \u00e8 dotata di molteplici abilit\u00e0 con\\nuno Stile.\\n\\n\u3010Gravit\u00e0\u3011\\nIl bersaglio pu\u00f2 muoversi solo di 1 spazio\\ndurante la sua prossima azione.\\n\\n\u3010Isolamento\u3011\\nIl bersaglio non pu\u00f2 usare n\u00e9 beneficiare di\\nabilit\u00e0 di aiuto durante la sua prossima azione.\\n(Il bersaglio non pu\u00f2 usare n\u00e9 beneficiare di\\nabilit\u00e0 come Danza e Canto, abilit\u00e0 che rimuovono\\npenalit\u00e0 come Ripristino e Ordine perentorio+,\\necc.)"
 	},
 	{
 		"key": "MSID_H_\u53ef\u6190\u306a\u308b\u591c\u306e\u6756_NOSKW",
 		"value": "$aDanni da bastone calcolati come le altre armi.\\nAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1; il valore del contatore dopo\\nla riduzione non pu\u00f2 essere inferiore a 1).\\n\\nInfligge Att/Vel/Dif/Res -5 ai nemici in un'area\\ndi 3 righe o 3 colonne con al centro l'unit\u00e0,\\nriduce del 50% la percentuale delle abilit\u00e0 non\\nspeciali di quei nemici con \"riduce di X% i danni\"\\n(escluse le abilit\u00e0 speciali con area d'effetto)\\ne annulla gli effetti \"l'unit\u00e0 sopravvive a\\nun attacco letale e rimane con 1 PS\" delle abilit\u00e0\\nnon speciali del nemico durante lo scontro.\\n\\nConferisce Att/Vel/Dif/Res +10 all'unit\u00e0, l'unit\u00e0\\ninfligge +25 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto) e riduce di 15 il danno da\\nattacchi del nemico durante lo scontro (escluse\\nle abilit\u00e0 speciali con area d'effetto).\\n\\nL'unit\u00e0 pu\u00f2 usare il seguente\u3010Stile\u3011:\\n\u2015\u2015\u2015\u2015\u2015 Stile Gelo \u2015\u2015\u2015\u2015\u2015\\nL'unit\u00e0 pu\u00f2 attaccare da qualunque distanza\\ni nemici entro 6 spazi dall'unit\u00e0 e in un'area\\ndi 3 righe o 3 colonne con al centro l'unit\u00e0.\\nIl danno inflitto dagli attacchi dell'unit\u00e0 e il danno\\ndegli attacchi nemici durante quello scontro sono\\nridotti a 0 e gli effetti Aiuto dei nemici non si\\nattivano (i r\u00f8kkr subiscono almeno 1 di danno).\\n\\nInfligge\u3010Gravit\u00e0\u3011,\u3010Isolamento\u3011e lo stato\\nche impedisce ai nemici di contrattaccare al\\nnemico durante la sua prossima azione dopo\\nlo scontro e conferisce un'ulteriore azione\\nall'unit\u00e0.\\n\\nL'unit\u00e0 non pu\u00f2 spostarsi o attaccare strutture,\\ngli effetti sul movimento dopo lo scontro non si\\nverificano e il movimento restante conferito da\\nMobilit\u00e0 viene considerato pari a 0. Se una\\ndelle seguenti condizioni si verifica, l'unit\u00e0\\nsubisce un contrattacco: il nemico \u00e8 corazzato\\ne ha 2 di Rgg, il nemico pu\u00f2 contrattaccare da\\nqualsiasi distanza, o il nemico ha Rgg pari alla\\ndistanza tra l'unit\u00e0 e il nemico. Il Rgg degli effetti\\ndelle abilit\u00e0 viene considerato pari a 2.\\nQuesto Stile pu\u00f2 essere usato una sola volta\\nper turno.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
+	},
+	{
+		"key": "MSID_H_\u53ef\u6190\u306a\u308b\u591c\u306e\u6756_SKWINFO",
+		"value": "\u3010Stile\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1001c_legend\\n\u3010Gravit\u00e0\u3011\\nMSKW_\u30b0\u30e9\u30d3\u30c6\u30a3_Data_v1001c_legend\\n\u3010Isolamento\u3011\\nMSKW_\u88dc\u52a9\u4e0d\u53ef_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1001c_legend",
+		"value": "Cambia Stile usando il pulsante Stile in basso\\nsullo schermo.\\n\\nLo Stile di un'unit\u00e0 si attiva solo quando questa\\nagisce. L'uso di Stile viene disattivato quando\\nl'unit\u00e0 viene schierata usando l'abilit\u00e0 Duo o\\nquando \u00e8 dotata di molteplici abilit\u00e0 con\\nuno Stile."
+	},
+	{
+		"key": "MSKW_\u30b0\u30e9\u30d3\u30c6\u30a3_Data_v1001c_legend",
+		"value": "Il bersaglio pu\u00f2 muoversi solo di 1 spazio\\ndurante la sua prossima azione."
+	},
+	{
+		"key": "MSKW_\u88dc\u52a9\u4e0d\u53ef_Data_v1001c_legend",
+		"value": "Il bersaglio non pu\u00f2 usare n\u00e9 beneficiare di\\nabilit\u00e0 di aiuto durante la sua prossima azione.\\n(Il bersaglio non pu\u00f2 usare n\u00e9 beneficiare di\\nabilit\u00e0 come Danza e Canto, abilit\u00e0 che rimuovono\\npenalit\u00e0 come Ripristino e Ordine perentorio+,\\necc.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u5973\u795e\u306e\u821e",
@@ -1004,12 +1036,56 @@
 		"value": "$aSe viene usata un'abilit\u00e0 di aiuto, il contatore\\ndell'unit\u00e0 non aumenta.\\n\\nAumenta i danni del 70% dell'Att dell'unit\u00e0 o\\ndel nemico (il valore pi\u00f9 alto) all'attivazione\\ndell'abilit\u00e0 speciale (i danni da bastone sono\\ncalcolati dopo quelli da combattimento).\\n\\nRiduce del 40% il danno del primo attacco del\\nnemico durante lo scontro (con \"primo attacco\"\\nsi intende normalmente il primo colpo, mentre\\nper gli effetti che conferiscono \"esegue due\\nattacchi\", si intende il primo e il secondo colpo).\\n\\nConferisce\u3010Liberazione Att\u3011\\ne\u3010Liberazione Vel\u3011all'unit\u00e0 e agli alleati\\nentro 2 spazi dall'unit\u00e0 per un turno\\nall'inizio della fase del giocatore o\\ndi quella nemica."
 	},
 	{
+		"key": "MSID_H_\u696d\u706b\u75be\u98a8\u306e\u62db\u798f_SKWINFO",
+		"value": "\u3010Liberazione Att\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1001c_legend\\n\u3010Liberazione Vel\u3011\\nMSKW_\u901f\u3055\u306e\u89e3\u653e_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1001c_legend_SKWINFO",
+		"value": "\u3010Bonus\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u89e3\u653e_Data_v1001c_legend_SKWINFO",
+		"value": "\u3010Bonus\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1001c_legend",
+		"value": "L'Att aumenta durante lo scontro di un valore\\npari al numero di\u3010Bonus\u3011attivi sull'unit\u00e0,\\nesclusi i bonus ai parametri, +4 (massimo 8)."
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u89e3\u653e_Data_v1001c_legend",
+		"value": "La Vel aumenta durante lo scontro di un valore\\npari al numero di\u3010Bonus\u3011attivi sull'unit\u00e0,\\nesclusi i bonus ai parametri, pi\u00f9 4 (massimo 8)."
+	},
+	{
+		"key": "MSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1001c_legend",
+		"value": "Tutti gli effetti che durano \"per 1 turno\" o \"solo\\nper 1 turno\". Compresi i bonus conferiti da\\nabilit\u00e0 come Sprone o Incita ed effetti di\\nstato positivi (movimenti extra o effetti\\ntipo Dominio)."
+	},
+	{
 		"key": "MSID_H_\u53ef\u6190\u306a\u82b1",
 		"value": "$aPermette l'uso di\u3010Mobilit\u00e0 (dist.; max \uff13, min \uff11)\u3011.\\n\\nSe l'unit\u00e0 attacca per prima, infligge\u3010Discordia\u3011\\ne\u3010Vulnerabilit\u00e0\u3011al bersaglio e ai nemici entro\\n2 spazi dal bersaglio durante le loro prossime\\nazioni dopo lo scontro, e applica\\nla condizione\u3010Vena div. (nebbia)\u3011allo spazio\\ndel bersaglio e a ogni spazio entro 2 spazi\\ndallo spazio del bersaglio per 1 turno.\\n\\nConferisce Att/Vel/Dif/Res +5 all'unit\u00e0, l'unit\u00e0\\ninfligge +7 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto), riduce di 7 il danno da\\nattacchi del nemico (escluse le abilit\u00e0 speciali con\\narea d'effetto) e annulla gli effetti che infliggono\\n\"contatore +X\" all'unit\u00e0 durante lo scontro.\\nInoltre, se l'unit\u00e0 pu\u00f2 eseguire un attacco\\ndoppio riducendo di 10 la differenza\\ndi Vel necessaria all'unit\u00e0 per eseguirlo\\n(esclusi quelli garantiti o annullati),\\nattiva\u3010Doppio potente 100%\u3011durante\\nlo scontro.\\n\\n\u3010Mobilit\u00e0 (dist.; max \uff13, min \uff11)\u3011\\nDopo un attacco, abilit\u00e0 di aiuto o distruzione\\ndi una struttura, l'unit\u00e0 pu\u00f2 spostarsi di\\nun numero di spazi pari al numero di spazi\\ntra la posizione di partenza e quella di arrivo\\ndell'unit\u00e0 prima di eseguire l'azione (massimo\\n\uff13; minimo \uff11; se l'unit\u00e0 ha\\nusato un'abilit\u00e0 di movimento che l'ha fatta\\ntrasferire, pu\u00f2 spostarsi di \uff11 spazio/i.)\\n\\n\u3010Discordia\u3011\\nInfligge Att/Vel/Dif/Res -X all'unit\u00e0 durante\\nlo scontro (il valore di X \u00e8 pari a 2 pi\u00f9 il numero\\ndi alleati entro 2 spazi dall'unit\u00e0; massimo 5).\\n\\n\u3010Vulnerabilit\u00e0\u3011\\nL'unit\u00e0 non pu\u00f2 essere protetta da Aiuto\\ndurante la sua prossima azione.\\n\\n\u3010Vena div. (nebbia)\u3011\\nApplica i seguenti effetti sullo spazio: infligge\\nAtt/Vel/Dif/Res -5 al nemico e i bonus del\\nnemico sono annullati durante lo scontro.\\n\\n\u3010Doppio potente 100%\u3011\\nAttiva un attacco doppio aggiuntivo subito\\ndopo l'attacco doppio dell'unit\u00e0 e infligge\\ndanni aggiuntivi pari al 100% del danno inflitto\\ndall'attacco dell'unit\u00e0 (se l'unit\u00e0 non pu\u00f2\\neseguire un attacco doppio, questo effetto\\nsi attiva quando l'attacco doppio avrebbe\\navuto luogo; questo effetto viene considerato\\nun attacco doppio, quindi si applicano gli effetti\\ncome \"riduce di X% i danni\", ma non gli effetti\\nche impediscono gli attacchi doppi o gli effetti\\n\"esegue due attacchi\"; non cumulabile;\\nsi applica solo il valore pi\u00f9 alto)."
 	},
 	{
 		"key": "MSID_H_\u53ef\u6190\u306a\u82b1_NOSKW",
 		"value": "$aPermette l'uso di\u3010Mobilit\u00e0 (dist.; max \uff13, min \uff11)\u3011.\\n\\nSe l'unit\u00e0 attacca per prima, infligge\u3010Discordia\u3011\\ne\u3010Vulnerabilit\u00e0\u3011al bersaglio e ai nemici entro\\n2 spazi dal bersaglio durante le loro prossime\\nazioni dopo lo scontro, e applica\\nla condizione\u3010Vena div. (nebbia)\u3011allo spazio\\ndel bersaglio e a ogni spazio entro 2 spazi\\ndallo spazio del bersaglio per 1 turno.\\n\\nConferisce Att/Vel/Dif/Res +5 all'unit\u00e0, l'unit\u00e0\\ninfligge +7 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto), riduce di 7 il danno da\\nattacchi del nemico (escluse le abilit\u00e0 speciali con\\narea d'effetto) e annulla gli effetti che infliggono\\n\"contatore +X\" all'unit\u00e0 durante lo scontro.\\nInoltre, se l'unit\u00e0 pu\u00f2 eseguire un attacco\\ndoppio riducendo di 10 la differenza\\ndi Vel necessaria all'unit\u00e0 per eseguirlo\\n(esclusi quelli garantiti o annullati),\\nattiva\u3010Doppio potente 100%\u3011durante\\nlo scontro."
+	},
+	{
+		"key": "MSID_H_\u53ef\u6190\u306a\u82b1_SKWINFO",
+		"value": "\u3010Mobilit\u00e0 (dist.; max \uff13, min \uff11)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1001c_legend\\n\u3010Discordia\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1001c_legend\\n\u3010Vulnerabilit\u00e0\u3011\\nMSKW_\u8b77\u3089\u308c\u4e0d\u53ef_Data_v1001c_legend\\n\u3010Vena div. (nebbia)\u3011\\nMSKW_\u5929\u8108\u30fb\u7634\u6c17_\u77ed_Data_v1001c_legend\\n\u3010Doppio potente 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1001c_legend",
+		"value": "Dopo un attacco, abilit\u00e0 di aiuto o distruzione\\ndi una struttura, l'unit\u00e0 pu\u00f2 spostarsi di\\nun numero di spazi pari al numero di spazi\\ntra la posizione di partenza e quella di arrivo\\ndell'unit\u00e0 prima di eseguire l'azione (massimo\\n\uff13; minimo \uff11; se l'unit\u00e0 ha\\nusato un'abilit\u00e0 di movimento che l'ha fatta\\ntrasferire, pu\u00f2 spostarsi di \uff11 spazio/i.)"
+	},
+	{
+		"key": "MSKW_\u4e0d\u548c_\u77ed_Data_v1001c_legend",
+		"value": "Infligge Att/Vel/Dif/Res -X all'unit\u00e0 durante\\nlo scontro (il valore di X \u00e8 pari a 2 pi\u00f9 il numero\\ndi alleati entro 2 spazi dall'unit\u00e0; massimo 5)."
+	},
+	{
+		"key": "MSKW_\u8b77\u3089\u308c\u4e0d\u53ef_Data_v1001c_legend",
+		"value": "L'unit\u00e0 non pu\u00f2 essere protetta da Aiuto\\ndurante la sua prossima azione."
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u7634\u6c17_\u77ed_Data_v1001c_legend",
+		"value": "Applica i seguenti effetti sullo spazio: infligge\\nAtt/Vel/Dif/Res -5 al nemico e i bonus del\\nnemico sono annullati durante lo scontro."
 	},
 	{
 		"key": "MSID_H_\u6307\u5c0e1",
@@ -1020,12 +1096,28 @@
 		"value": "$aSe il valore di Att, Vel, Dif o Res dell'unit\u00e0 \u00e8\\npari o superiore a quello degli stessi parametri\\ndegli alleati entro 2 spazi dall'unit\u00e0 meno 4\\nall'inizio del turno (esclusi gli effetti derivanti\\nda\u3010Fantasma\u3011), conferisce il valore\\ndi\u3010Grande talento\u3011+1 al parametro\\ncorrispondente dell'alleato.\\n\\nSe l'unit\u00e0 usa un'abilit\u00e0 Sprone o di aiuto\\nal movimento, se il valore di Att, Vel, Dif o Res\\ndell'unit\u00e0 \u00e8 pari o superiore a quello degli\\nstessi parametri dell'alleato meno 4 (esclusi\\ngli effetti derivanti da\u3010Fantasma\u3011), conferisce\\nil valore di\u3010Grande talento\u3011+1 al parametro\\ncorrispondente del bersaglio alleato (per\\nle abilit\u00e0 di aiuto bastone, il valore del\\nparametro viene determinato dopo l'uso\\ndell'abilit\u00e0 di aiuto).\\n\\n(Quest'abilit\u00e0 conferisce un massimo\\ndi\u3010Grande talento\u3011+3.)"
 	},
 	{
+		"key": "MSID_H_\u6307\u5c0e1_SKWINFO",
+		"value": "\u3010Fantasma\u3011\\nMSKW_\u865a\u52e2_Data_v1001c_legend\\n\u3010Grande talento\u3011\\nMSKW_\u5927\u5668_Data_v1001c_legend"
+	},
+	{
+		"key": "MSKW_\u865a\u52e2_Data_v1001c_legend",
+		"value": "Quando l'effetto di un'abilit\u00e0 compara\\ni parametri dell'unit\u00e0 con quelli di un'altra o del\\nnemico, durante l'analisi verr\u00e0 aggiunto +X ai\\nparametri reali dell'unit\u00e0."
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1001c_legend",
+		"value": "Aggiunge il valore di Grande talento (+X) ai\\nparametri specificati (fino alla fine dello scontro;\\nil valore massimo di X \u00e8 determinato dal\\nparametro che raggiunge il limite di 99, ogni\\nparametro \u00e8 calcolato separatamente e non\\npu\u00f2 superare il limite massimo di ogni abilit\u00e0;\\ngli aumenti ai parametri non si considerano\\ncome bonus)."
+	},
+	{
 		"key": "MSID_H_\u6307\u5c0e2",
 		"value": "$aSe il valore di Att, Vel, Dif o Res dell'unit\u00e0 \u00e8\\npari o superiore a quello degli stessi parametri\\ndegli alleati entro 2 spazi dall'unit\u00e0 meno 7\\nall'inizio del turno (esclusi gli effetti derivanti\\nda\u3010Fantasma\u3011), conferisce il valore\\ndi\u3010Grande talento\u3011+2 al parametro\\ncorrispondente dell'alleato.\\n\\nSe l'unit\u00e0 usa un'abilit\u00e0 Sprone o di aiuto\\nal movimento, se il valore di Att, Vel, Dif o Res\\ndell'unit\u00e0 \u00e8 pari o superiore a quello degli\\nstessi parametri dell'alleato meno 7 (esclusi\\ngli effetti derivanti da\u3010Fantasma\u3011), conferisce\\nil valore di\u3010Grande talento\u3011+2 al parametro\\ncorrispondente del bersaglio alleato (per\\nle abilit\u00e0 di aiuto bastone, il valore del\\nparametro viene determinato dopo l'uso\\ndell'abilit\u00e0 di aiuto).\\n\\n(Quest'abilit\u00e0 conferisce un massimo\\ndi\u3010Grande talento\u3011+6.)\\n\\n\u3010Fantasma\u3011\\nQuando l'effetto di un'abilit\u00e0 compara\\ni parametri dell'unit\u00e0 con quelli di un'altra o del\\nnemico, durante l'analisi verr\u00e0 aggiunto +X ai\\nparametri reali dell'unit\u00e0.\\n\\n\u3010Grande talento\u3011\\nAggiunge il valore di Grande talento (+X) ai\\nparametri specificati (fino alla fine dello scontro;\\nil valore massimo di X \u00e8 determinato dal\\nparametro che raggiunge il limite di 99, ogni\\nparametro \u00e8 calcolato separatamente e non\\npu\u00f2 superare il limite massimo di ogni abilit\u00e0;\\ngli aumenti ai parametri non si considerano\\ncome bonus)."
 	},
 	{
 		"key": "MSID_H_\u6307\u5c0e2_NOSKW",
 		"value": "$aSe il valore di Att, Vel, Dif o Res dell'unit\u00e0 \u00e8\\npari o superiore a quello degli stessi parametri\\ndegli alleati entro 2 spazi dall'unit\u00e0 meno 7\\nall'inizio del turno (esclusi gli effetti derivanti\\nda\u3010Fantasma\u3011), conferisce il valore\\ndi\u3010Grande talento\u3011+2 al parametro\\ncorrispondente dell'alleato.\\n\\nSe l'unit\u00e0 usa un'abilit\u00e0 Sprone o di aiuto\\nal movimento, se il valore di Att, Vel, Dif o Res\\ndell'unit\u00e0 \u00e8 pari o superiore a quello degli\\nstessi parametri dell'alleato meno 7 (esclusi\\ngli effetti derivanti da\u3010Fantasma\u3011), conferisce\\nil valore di\u3010Grande talento\u3011+2 al parametro\\ncorrispondente del bersaglio alleato (per\\nle abilit\u00e0 di aiuto bastone, il valore del\\nparametro viene determinato dopo l'uso\\ndell'abilit\u00e0 di aiuto).\\n\\n(Quest'abilit\u00e0 conferisce un massimo\\ndi\u3010Grande talento\u3011+6.)"
+	},
+	{
+		"key": "MSID_H_\u6307\u5c0e2_SKWINFO",
+		"value": "\u3010Fantasma\u3011\\nMSKW_\u865a\u52e2_Data_v1001c_legend\\n\u3010Grande talento\u3011\\nMSKW_\u5927\u5668_Data_v1001c_legend"
 	},
 	{
 		"key": "MSID_H_\u6307\u5c0e3",
@@ -1036,12 +1128,20 @@
 		"value": "$aSe il valore di Att, Vel, Dif o Res dell'unit\u00e0 \u00e8\\npari o superiore a quello degli stessi parametri\\ndegli alleati entro 2 spazi dall'unit\u00e0 meno 10\\nall'inizio del turno (esclusi gli effetti derivanti\\nda\u3010Fantasma\u3011), conferisce il valore\\ndi\u3010Grande talento\u3011+3 al parametro\\ncorrispondente dell'alleato.\\n\\nSe l'unit\u00e0 usa un'abilit\u00e0 Sprone o di aiuto\\nal movimento, se il valore di Att, Vel, Dif o Res\\ndell'unit\u00e0 \u00e8 pari o superiore a quello degli\\nstessi parametri dell'alleato meno 10 (esclusi\\ngli effetti derivanti da\u3010Fantasma\u3011), conferisce\\nil valore di\u3010Grande talento\u3011+3 al parametro\\ncorrispondente del bersaglio alleato (per\\nle abilit\u00e0 di aiuto bastone, il valore del\\nparametro viene determinato dopo l'uso\\ndell'abilit\u00e0 di aiuto).\\n\\n(Quest'abilit\u00e0 conferisce un massimo\\ndi\u3010Grande talento\u3011+9.)"
 	},
 	{
+		"key": "MSID_H_\u6307\u5c0e3_SKWINFO",
+		"value": "\u3010Fantasma\u3011\\nMSKW_\u865a\u52e2_Data_v1001c_legend\\n\u3010Grande talento\u3011\\nMSKW_\u5927\u5668_Data_v1001c_legend"
+	},
+	{
 		"key": "MSID_H_\u6307\u5c0e4",
 		"value": "$aSe il valore di Att, Vel, Dif o Res dell'unit\u00e0 \u00e8\\npari o superiore a quello degli stessi parametri\\ndegli alleati entro 2 spazi dall'unit\u00e0 meno 10\\nall'inizio del turno (esclusi gli effetti derivanti\\nda\u3010Fantasma\u3011), conferisce il valore\\ndi\u3010Grande talento\u3011+3 al parametro\\ncorrispondente dell'alleato.\\n\\nSe l'unit\u00e0 usa un'abilit\u00e0 Sprone o di aiuto\\nal movimento, se il valore di Att, Vel, Dif o Res\\ndell'unit\u00e0 \u00e8 pari o superiore a quello degli\\nstessi parametri dell'alleato meno 10 (esclusi\\ngli effetti derivanti da\u3010Fantasma\u3011), conferisce\\nil valore di\u3010Grande talento\u3011+3 al parametro\\ncorrispondente del bersaglio alleato (per\\nle abilit\u00e0 di aiuto bastone, il valore del\\nparametro viene determinato dopo l'uso\\ndell'abilit\u00e0 di aiuto).\\n\\nConferisce Att/Vel/Dif/Res +X all'unit\u00e0 (il valore\\ndi X \u00e8 pari al valore massimo di\u3010Grande talento\u3011\\ndegli alleati sulla mappa; massimo 9; ogni\\nparametro \u00e8 calcolato singolarmente), l'unit\u00e0\\ninfligge +5 di danno (escluse le abilit\u00e0 speciali con\\narea d'effetto) e riduce di 5 il danno del primo\\nattacco del nemico durante lo scontro (con\\n\"primo attacco\" si intende normalmente il primo\\ncolpo, mentre per gli effetti che conferiscono\\n\"esegue due attacchi\", si intende il primo e\\nil secondo colpo).\\n\\n(Quest'abilit\u00e0 conferisce un massimo\\ndi\u3010Grande talento\u3011+9.)\\n\\n\u3010Fantasma\u3011\\nQuando l'effetto di un'abilit\u00e0 compara\\ni parametri dell'unit\u00e0 con quelli di un'altra o del\\nnemico, durante l'analisi verr\u00e0 aggiunto +X ai\\nparametri reali dell'unit\u00e0.\\n\\n\u3010Grande talento\u3011\\nAggiunge il valore di Grande talento (+X) ai\\nparametri specificati (fino alla fine dello scontro;\\nil valore massimo di X \u00e8 determinato dal\\nparametro che raggiunge il limite di 99, ogni\\nparametro \u00e8 calcolato separatamente e non\\npu\u00f2 superare il limite massimo di ogni abilit\u00e0;\\ngli aumenti ai parametri non si considerano\\ncome bonus)."
 	},
 	{
 		"key": "MSID_H_\u6307\u5c0e4_NOSKW",
 		"value": "$aSe il valore di Att, Vel, Dif o Res dell'unit\u00e0 \u00e8\\npari o superiore a quello degli stessi parametri\\ndegli alleati entro 2 spazi dall'unit\u00e0 meno 10\\nall'inizio del turno (esclusi gli effetti derivanti\\nda\u3010Fantasma\u3011), conferisce il valore\\ndi\u3010Grande talento\u3011+3 al parametro\\ncorrispondente dell'alleato.\\n\\nSe l'unit\u00e0 usa un'abilit\u00e0 Sprone o di aiuto\\nal movimento, se il valore di Att, Vel, Dif o Res\\ndell'unit\u00e0 \u00e8 pari o superiore a quello degli\\nstessi parametri dell'alleato meno 10 (esclusi\\ngli effetti derivanti da\u3010Fantasma\u3011), conferisce\\nil valore di\u3010Grande talento\u3011+3 al parametro\\ncorrispondente del bersaglio alleato (per\\nle abilit\u00e0 di aiuto bastone, il valore del\\nparametro viene determinato dopo l'uso\\ndell'abilit\u00e0 di aiuto).\\n\\nConferisce Att/Vel/Dif/Res +X all'unit\u00e0 (il valore\\ndi X \u00e8 pari al valore massimo di\u3010Grande talento\u3011\\ndegli alleati sulla mappa; massimo 9; ogni\\nparametro \u00e8 calcolato singolarmente), l'unit\u00e0\\ninfligge +5 di danno (escluse le abilit\u00e0 speciali con\\narea d'effetto) e riduce di 5 il danno del primo\\nattacco del nemico durante lo scontro (con\\n\"primo attacco\" si intende normalmente il primo\\ncolpo, mentre per gli effetti che conferiscono\\n\"esegue due attacchi\", si intende il primo e\\nil secondo colpo).\\n\\n(Quest'abilit\u00e0 conferisce un massimo\\ndi\u3010Grande talento\u3011+9.)"
+	},
+	{
+		"key": "MSID_H_\u6307\u5c0e4_SKWINFO",
+		"value": "\u3010Fantasma\u3011\\nMSKW_\u865a\u52e2_Data_v1001c_legend\\n\u3010Grande talento\u3011\\nMSKW_\u5927\u5668_Data_v1001c_legend"
 	},
 	{
 		"key": "MSID_H_\u7d0b\u7ae0\u30d9\u30ec\u30c8",

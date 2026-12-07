@@ -632,12 +632,36 @@
 		"value": "$aAt start of turn and after unit acts (if Canto\\ntriggers, after Canto), inflicts Spd/Def-7,\\n\u3010Exposure\u3011, and\u3010Discord\u3011on closest foes and\\nfoes within 2 spaces of those foes through their\\nnext actions.\\n\\nGrants Atk/Spd/Def/Res+5 to unit, inflicts\\npenalty on foe's Spd/Def = highest penalty on\\neach stat between target and foes within 2\\nspaces of target (calculates each stat penalty\\nindependently), reduces damage from foe's\\nattacks by 7 (excluding area-of-effect\\nSpecials), and neutralizes effects that inflict\\n\"Special cooldown charge -X\" on unit during\\ncombat.\\n\\nEffect:\u3010Dagger \uff17\u3011"
 	},
 	{
+		"key": "MSID_H_\u30e9\u30af\u306e\u6751\u306e\u6697\u5668_SKWINFO",
+		"value": "\u3010Exposure\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1008a_yukata\\n\u3010Discord\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1008a_yukata\\n\u3010Dagger \uff17\u3011\\nMSKW_\u6697\u5668_\uff17_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1008a_yukata",
+		"value": "Foe's attacks deal +10 damage."
+	},
+	{
+		"key": "MSKW_\u4e0d\u548c_\u77ed_Data_v1008a_yukata",
+		"value": "Inflicts Atk/Spd/Def/Res-X on unit during\\ncombat (X = 2 + number of allies within\\n2 spaces of unit; max 5)."
+	},
+	{
+		"key": "MSKW_\u6697\u5668_\uff17_Data_v1008a_yukata",
+		"value": "After combat, if unit attacked, inflicts\\nDef/Res-\uff17 on target and foes within\\n2 spaces of target through their next actions."
+	},
+	{
 		"key": "MSID_H_\u6f01\u795e\u306e\u6075\u69cdR",
 		"value": "$aEnables\u3010Canto (Rem. +1; Min \uff12)\u3011.\\nAccelerates Special trigger (cooldown count-1).\\n\\nDuring combat, grants Atk/Spd/Def/Res+10 to\\nunit and disables skills of all foes, excluding foe\\nin combat.\\n\\n\u3010Canto (Rem. +1; Min \uff12)\u3011\\nAfter an attack, Assist skill, or structure\\ndestruction, unit can move spaces = any\\nmovement not already used that turn +1\\n(min \uff12; if unit used a movement\\nskill that warped them, unit can move\\n\uff12 space(s)). (Once per turn. Only\\nhighest value applied. Does not stack.)"
 	},
 	{
 		"key": "MSID_H_\u6f01\u795e\u306e\u6075\u69cdR_NOSKW",
 		"value": "$aEnables\u3010Canto (Rem. +1; Min \uff12)\u3011.\\nAccelerates Special trigger (cooldown count-1).\\n\\nDuring combat, grants Atk/Spd/Def/Res+10 to\\nunit and disables skills of all foes, excluding foe\\nin combat."
+	},
+	{
+		"key": "MSID_H_\u6f01\u795e\u306e\u6075\u69cdR_SKWINFO",
+		"value": "\u3010Canto (Rem. +1; Min \uff12)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u6b8b\u308a\uff0b\uff11\u3001\u6700\u4f4e\uff09_\u88dc\u8db3\u77ed_\uff12_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u6b8b\u308a\uff0b\uff11\u3001\u6700\u4f4e\uff09_\u88dc\u8db3\u77ed_\uff12_Data_v1008a_yukata",
+		"value": "After an attack, Assist skill, or structure\\ndestruction, unit can move spaces = any\\nmovement not already used that turn +1\\n(min \uff12; if unit used a movement\\nskill that warped them, unit can move\\n\uff12 space(s)). (Once per turn. Only\\nhighest value applied. Does not stack.)"
 	},
 	{
 		"key": "MSID_H_\u82b1\u958b\u304f\u5fc3\u6280\u306e\u5263R",
@@ -648,6 +672,14 @@
 		"value": "$aGrants Atk/Spd/Def/Res+10 to unit and unit\\ndeals +20 damage during combat (excluding\\narea-of-effect Specials). If decreasing the Spd\\ndifference necessary to make a follow-up\\nattack by 10 would allow unit to trigger a\\nfollow-up attack (excluding guaranteed or\\nprevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011during combat."
 	},
 	{
+		"key": "MSID_H_\u82b1\u958b\u304f\u5fc3\u6280\u306e\u5263R_SKWINFO",
+		"value": "\u3010Potent Follow 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1008a_yukata",
+		"value": "Triggers an additional follow-up attack\\nimmediately after unit's standard follow-up\\nattack and deals damage = 100% of\\nunit's normal attack damage (if unit cannot\\nmake a follow-up attack, this effect triggers\\nwhen the standard follow-up attack would\\noccur; this effect is treated like a follow-up\\nattack, so effects like \"reduce damage by\\nX%\" still apply, but this effect is not affected\\nby effects that prevent follow-ups or\\n\"attacks twice\" effects; only highest\\nvalue applied; does not stack)."
+	},
+	{
 		"key": "MSID_H_\u6012\u96f7\u306e\u7d2b\u66f8R",
 		"value": "$aAt start of player phase or enemy phase, grants\\n\u3010Desperation\u3011,\u3010Atk Liberate\u3011, and\\n\u3010Spd Liberate\u3011to unit and allies within\\n2 spaces of unit for 1 turn.\\n\\nGrants Atk/Spd/Def/Res+10 to unit and unit\\ndeals +20 damage during combat (excluding\\narea-of-effect Specials).\\n\\n\u3010Desperation\u3011\\nGrants the following effect for 1 turn: \"If unit\\ninitiates combat, unit can make a follow-up\\nattack before foe can counterattack.\"\\n\\n\u3010Atk Liberate\u3011\\nGrants bonus to Atk during combat = number\\nof Bonus effects active on unit, excluding\\nstat bonuses, + 4 (max 8).\\n\\n\u3010Spd Liberate\u3011\\nGrants bonus to Spd during combat = number\\nof Bonus effects active on unit, excluding\\nstat bonuses, + 4 (max 8)."
 	},
@@ -656,12 +688,32 @@
 		"value": "$aAt start of player phase or enemy phase, grants\\n\u3010Desperation\u3011,\u3010Atk Liberate\u3011, and\\n\u3010Spd Liberate\u3011to unit and allies within\\n2 spaces of unit for 1 turn.\\n\\nGrants Atk/Spd/Def/Res+10 to unit and unit\\ndeals +20 damage during combat (excluding\\narea-of-effect Specials)."
 	},
 	{
+		"key": "MSID_H_\u6012\u96f7\u306e\u7d2b\u66f8R_SKWINFO",
+		"value": "\u3010Desperation\u3011\\nMSKW_\u653b\u3081\u7acb\u3066_Data_v1008a_yukata\\n\u3010Atk Liberate\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1008a_yukata\\n\u3010Spd Liberate\u3011\\nMSKW_\u901f\u3055\u306e\u89e3\u653e_\u77ed_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u653b\u3081\u7acb\u3066_Data_v1008a_yukata",
+		"value": "Grants the following effect for 1 turn: \"If unit\\ninitiates combat, unit can make a follow-up\\nattack before foe can counterattack.\""
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1008a_yukata",
+		"value": "Grants bonus to Atk during combat = number\\nof Bonus effects active on unit, excluding\\nstat bonuses, + 4 (max 8)."
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u89e3\u653e_\u77ed_Data_v1008a_yukata",
+		"value": "Grants bonus to Spd during combat = number\\nof Bonus effects active on unit, excluding\\nstat bonuses, + 4 (max 8)."
+	},
+	{
 		"key": "MSID_H_\u58ca\u5203\u306e\u6226\u69cdR",
 		"value": "$aEnables\u3010Canto (Rem. +1; Min \uff12)\u3011.\\n\\nGrants Atk/Spd/Def/Res+5 to unit, unit\\ndeals +20 damage (excluding area-of-effect\\nSpecials), and inflicts Special cooldown\\ncharge -1 on foe per attack during combat\\n(only highest value applied; does not stack).\\nIf unit initiates combat and foe's attack can\\ntrigger foe's Special, inflicts Special cooldown\\ncount+1 on foe before foe's first attack during\\ncombat (cannot exceed the foe's maximum\\nSpecial cooldown).\\n\\n\u3010Canto (Rem. +1; Min \uff12)\u3011\\nAfter an attack, Assist skill, or structure\\ndestruction, unit can move spaces = any\\nmovement not already used that turn +1\\n(min \uff12; if unit used a movement\\nskill that warped them, unit can move\\n\uff12 space(s)). (Once per turn. Only\\nhighest value applied. Does not stack.)"
 	},
 	{
 		"key": "MSID_H_\u58ca\u5203\u306e\u6226\u69cdR_NOSKW",
 		"value": "$aEnables\u3010Canto (Rem. +1; Min \uff12)\u3011.\\n\\nGrants Atk/Spd/Def/Res+5 to unit, unit\\ndeals +20 damage (excluding area-of-effect\\nSpecials), and inflicts Special cooldown\\ncharge -1 on foe per attack during combat\\n(only highest value applied; does not stack).\\nIf unit initiates combat and foe's attack can\\ntrigger foe's Special, inflicts Special cooldown\\ncount+1 on foe before foe's first attack during\\ncombat (cannot exceed the foe's maximum\\nSpecial cooldown)."
+	},
+	{
+		"key": "MSID_H_\u58ca\u5203\u306e\u6226\u69cdR_SKWINFO",
+		"value": "\u3010Canto (Rem. +1; Min \uff12)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u6b8b\u308a\uff0b\uff11\u3001\u6700\u4f4e\uff09_\u88dc\u8db3\u77ed_\uff12_Data_v1008a_yukata"
 	},
 	{
 		"key": "MSID_H_\u30e9\u30af\u306e\u6751\u306e\u6697\u5668R",
@@ -676,12 +728,40 @@
 		"value": "$aAccelerates Special trigger (cooldown count-1).\\nEffective against dragon foes.\\n\\nAt start of player phase or enemy phase,\\ngrants\u3010Future Witness\u3011and \"unit can\\nmove to a space adjacent to any ally within\\n2 spaces\" to unit and allies within 3\\nspaces of unit for 1 turn.\\n\\nFor allies with Fire Emblem active, when Canto\\ntriggers, if ally is within 6 spaces of unit, ally\\ncan move to a space within 2 spaces of unit,\\neven if that movement exceeds the Canto\\ndistance limit.\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit\\ndeals +25 damage (excluding area-of-effect\\nSpecials), reduces damage from foe's attacks\\nby 15 (excluding area-of-effect Specials),\\nreduces damage from foe's Specials by an\\nadditional 15 (excluding area-of-effect\\nSpecials), and reduces the percentage of foe's\\nnon-Special \"reduce damage by X%\" skills by\\n50% during combat (excluding area-of-effect\\nSpecials)."
 	},
 	{
+		"key": "MSID_H_\u4e8c\u4eba\u306e\u30de\u30eb\u30b9\u306e\u63d0\u706f_SKWINFO",
+		"value": "\u3010Future Witness\u3011\\nMSKW_\u672a\u6765\u3092\u77e5\u308b\u8005_\u77ed_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u672a\u6765\u3092\u77e5\u308b\u8005_\u77ed_Data_v1008a_yukata_SKWINFO",
+		"value": "\u3010Canto (\uff12)\u3011\\nMSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff12_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u672a\u6765\u3092\u77e5\u308b\u8005_\u77ed_Data_v1008a_yukata",
+		"value": "Enables\u3010Canto (\uff12)\u3011.\\n\\nGrants Atk/Spd/Def/Res+5 to unit and reduces\\ndamage from foe's first attack by 7 during\\ncombat (\"first attack\" normally means only\\nthe first strike; for effects that grant \"unit\\nattacks twice,\" it means the first and second\\nstrikes), and also, if unit initiates combat and\\nfoe's attack can trigger foe's Special, inflicts\\nSpecial cooldown count+1 on foe before\\nfoe's first attack during combat (cannot\\nexceed the foe's maximum Special cooldown)."
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff12_Data_v1008a_yukata",
+		"value": "After an attack, Assist skill, or structure\\ndestruction, unit can move \uff12 space(s).\\n(Once per turn. Only highest value applied.\\nDoes not stack.)"
+	},
+	{
 		"key": "MSID_H_\u6e29\u6cc9\u306e\u770b\u677f",
 		"value": "$aAccelerates Special trigger (cooldown count-1).\\n\\nAt start of turn, if unit's Special cooldown\\ncount is at its maximum value, grants Special\\ncooldown count-2 to unit; if unit's Special\\ncooldown count is at its maximum value - 1,\\ngrants Special cooldown count-1 to unit.\\n\\nAt start of turn or after unit acts or triggers\\nCanto, inflicts Spd/Def-7,\u3010Exposure\u3011,\\n\u3010Spd Shackle\u3011, and\u3010Def Shackle\u3011on closest\\nfoes and foes within 2 spaces of those foes\\nthrough their next actions.\\n\\nGrants Atk/Spd/Def/Res+X to unit (X = number\\nof Bonus effects and Penalty effects active on\\nunit \u00d7 2, excluding stat bonuses and stat\\npenalties, + 10), unit deals +25 damage (excluding\\narea-of-effect Specials), reduces damage from\\nfoe's attacks by 15 (excluding area-of-effect\\nSpecials), and reduces damage from foe's\\nSpecials by an additional 15 during combat\\n(excluding area-of-effect Specials).\\n\\n\u3010Exposure\u3011\\nFoe's attacks deal +10 damage.\\n\\n\u3010Spd Shackle\u3011\\nInflicts penalty on unit's Spd during combat =\\nnumber of Penalty effects active on unit + 4,\\nexcluding stat penalties (max 8).\\n\\n\u3010Def Shackle\u3011\\nInflicts penalty on unit's Def during combat =\\nnumber of Penalty effects active on unit + 4,\\nexcluding stat penalties (max 8)."
 	},
 	{
 		"key": "MSID_H_\u6e29\u6cc9\u306e\u770b\u677f_NOSKW",
 		"value": "$aAccelerates Special trigger (cooldown count-1).\\n\\nAt start of turn, if unit's Special cooldown\\ncount is at its maximum value, grants Special\\ncooldown count-2 to unit; if unit's Special\\ncooldown count is at its maximum value - 1,\\ngrants Special cooldown count-1 to unit.\\n\\nAt start of turn or after unit acts or triggers\\nCanto, inflicts Spd/Def-7,\u3010Exposure\u3011,\\n\u3010Spd Shackle\u3011, and\u3010Def Shackle\u3011on closest\\nfoes and foes within 2 spaces of those foes\\nthrough their next actions.\\n\\nGrants Atk/Spd/Def/Res+X to unit (X = number\\nof Bonus effects and Penalty effects active on\\nunit \u00d7 2, excluding stat bonuses and stat\\npenalties, + 10), unit deals +25 damage (excluding\\narea-of-effect Specials), reduces damage from\\nfoe's attacks by 15 (excluding area-of-effect\\nSpecials), and reduces damage from foe's\\nSpecials by an additional 15 during combat\\n(excluding area-of-effect Specials)."
+	},
+	{
+		"key": "MSID_H_\u6e29\u6cc9\u306e\u770b\u677f_SKWINFO",
+		"value": "\u3010Exposure\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1008a_yukata\\n\u3010Spd Shackle\u3011\\nMSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1008a_yukata\\n\u3010Def Shackle\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1008a_yukata",
+		"value": "Inflicts penalty on unit's Spd during combat =\\nnumber of Penalty effects active on unit + 4,\\nexcluding stat penalties (max 8)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1008a_yukata",
+		"value": "Inflicts penalty on unit's Def during combat =\\nnumber of Penalty effects active on unit + 4,\\nexcluding stat penalties (max 8)."
 	},
 	{
 		"key": "MSID_H_\u6e29\u6cc9\u306e\u6e6f\u6876",
@@ -692,12 +772,28 @@
 		"value": "$aAccelerates Special trigger (cooldown count-1).\\nEffective against sword, lance, axe, colorless\\nbow, and armored foes.\\n\\nAt start of player phase or enemy phase, grants\\nAtk/Spd+6,\u3010Empathy\u3011, and\u3010Null Follow-Up\u3011to\\nunit and allies within 2 spaces of unit for 1 turn.\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit\\ndeals +25 damage (excluding area-of-effect\\nSpecials), and reduces damage from foe's\\nattacks by 15 during combat (excluding\\narea-of-effect Specials). If decreasing the Spd\\ndifference necessary to make a follow-up\\nattack by 10 would allow unit to trigger a\\nfollow-up attack (excluding guaranteed or\\nprevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011during combat.\\n\\nIf it is unit's first combat initiated by unit\\nagainst a foe that is armored or uses a sword,\\nlance, axe, or colorless bow this turn, or it is\\nunit's first combat initiated by such a foe this\\nturn, reduces damage from foe's first attack to\\na maximum of 1 during combat (\"first attack\"\\nnormally means only the first strike; for effects\\nthat grant \"unit attacks twice,\" it means the first\\nand second strikes)."
 	},
 	{
+		"key": "MSID_H_\u6e29\u6cc9\u306e\u6e6f\u6876_SKWINFO",
+		"value": "\u3010Empathy\u3011\\nMSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1008a_yukata\\n\u3010Null Follow-Up\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u8ffd\u6483\u52b9\u679c_\u77ed_Data_v1008a_yukata\\n\u3010Potent Follow 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1008a_yukata",
+		"value": "Grants bonus to unit's Atk/Spd/Def/Res =\\nnumber of types of Bonus effects, excluding\\nstat bonuses, and Penalty effects, excluding\\nstat penalties, active on player team and\\nenemy team during combat (max 7)."
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u8ffd\u6483\u52b9\u679c_\u77ed_Data_v1008a_yukata",
+		"value": "If unit's Spd > foe's Spd, neutralizes effects\\nthat guarantee foe's follow-up attacks and\\neffects that prevent unit's follow-up\\nattacks during combat."
+	},
+	{
 		"key": "MSID_H_\u9b54\u5668\u30fb\u30a2\u30d2\u30eb\u306e\u6e6f\u6876",
 		"value": "$aAccelerates Special trigger (cooldown count-1).\\n\\nAt start of turn or after unit acts or triggers\\nCanto, inflicts Spd/Res-7,\u3010Exposure\u3011, and\\n\u3010Discord\u3011on closest foes and foes within 2\\nspaces of those foes through their next actions.\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit\\ndeals +25 damage (excluding area-of-effect\\nSpecials), reduces damage from foe's attacks\\nby 15 (excluding area-of-effect Specials), and\\nreduces the percentage of foe's non-Special\\n\"reduce damage by X%\" skills by 50% during\\ncombat (excluding area-of-effect Specials).\\n\\n\u3010Exposure\u3011\\nFoe's attacks deal +10 damage.\\n\\n\u3010Discord\u3011\\nInflicts Atk/Spd/Def/Res-X on unit during\\ncombat (X = 2 + number of allies within\\n2 spaces of unit; max 5)."
 	},
 	{
 		"key": "MSID_H_\u9b54\u5668\u30fb\u30a2\u30d2\u30eb\u306e\u6e6f\u6876_NOSKW",
 		"value": "$aAccelerates Special trigger (cooldown count-1).\\n\\nAt start of turn or after unit acts or triggers\\nCanto, inflicts Spd/Res-7,\u3010Exposure\u3011, and\\n\u3010Discord\u3011on closest foes and foes within 2\\nspaces of those foes through their next actions.\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit\\ndeals +25 damage (excluding area-of-effect\\nSpecials), reduces damage from foe's attacks\\nby 15 (excluding area-of-effect Specials), and\\nreduces the percentage of foe's non-Special\\n\"reduce damage by X%\" skills by 50% during\\ncombat (excluding area-of-effect Specials)."
+	},
+	{
+		"key": "MSID_H_\u9b54\u5668\u30fb\u30a2\u30d2\u30eb\u306e\u6e6f\u6876_SKWINFO",
+		"value": "\u3010Exposure\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1008a_yukata\\n\u3010Discord\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1008a_yukata"
 	},
 	{
 		"key": "MSID_H_\u771f\u904b\u547d\u3092\u5909\u3048\u308b\uff01",
@@ -708,12 +804,40 @@
 		"value": "$aMoves target ally to opposite side of unit.\\nGrants\u3010Change of Fate\u3011and\u3010Dual Strike\u3011to\\nunit and target ally for 1 turn, grants Special\\ncooldown count-1 to unit and target ally, and\\ngrants any Bonus active on unit to target ally,\\nand any active on target ally to unit (once per\\nturn; granted bonuses exclude stat bonuses\\ninverted by Panic).\\n\\nAfter Canto, if unit has used an Assist skill on\\nthe current turn, grants another action to unit,\\nand re-enables Canto (once per turn; does not\\ntrigger when affected by effects of traps\\nin Aether Raids during Canto).\\n\\nRegarding\u3010Dual Strike\u3011granted to\\nplayer army, the effect will now trigger\\neven if the following condition is met:\\n\"if unit initiates combat and is within 2 spaces\\nof an ally with Dual Strike (excluding unit).\""
 	},
 	{
+		"key": "MSID_H_\u771f\u904b\u547d\u3092\u5909\u3048\u308b\uff01_SKWINFO",
+		"value": "\u3010Change of Fate\u3011\\nMSKW_\u904b\u547d\u3092\u5909\u3048\u308b\uff01_Data_v1008a_yukata\\n\u3010Dual Strike\u3011\\nMSKW_\u30c7\u30e5\u30a2\u30eb\u30a2\u30bf\u30c3\u30af_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u904b\u547d\u3092\u5909\u3048\u308b\uff01_Data_v1008a_yukata_SKWINFO",
+		"value": "\u3010Canto (\uff12)\u3011\\nMSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff12_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u904b\u547d\u3092\u5909\u3048\u308b\uff01_Data_v1008a_yukata",
+		"value": "Enables\u3010Canto (\uff12)\u3011.\\n\\nGrants Atk/Spd/Def/Res+5 to unit and unit\\ndeals damage = 3 \u00d7 the total of the number of\\nBonus and Penalty effects active on unit,\\nexcluding stat bonuses and stat penalties,\\nduring combat (max 15; including area-of-\\neffect Specials)."
+	},
+	{
+		"key": "MSKW_\u30c7\u30e5\u30a2\u30eb\u30a2\u30bf\u30c3\u30af_Data_v1008a_yukata",
+		"value": "If unit initiates combat and is adjacent to an\\nally with Dual Strike (excluding unit), unit\\nattacks twice. (That turn only. Does not stack.)"
+	},
+	{
 		"key": "MSID_H_\u6b63\u771f\u708e\u306e\u7d0b\u7ae0",
 		"value": "$aWhen Special triggers, boosts damage by unit's\\nSpd.\\n\\nFoes with Range = 1 cannot move through\\nspaces adjacent to unit (does not affect foes\\nwith Pass skills).\\n\\nFoes with Range = 2 cannot move through\\nspaces within 2 spaces of unit (does not\\naffect foes with Pass skills).\\n\\nAt start of player phase or enemy phase, grants\\nAtk/Spd/Def/Res+7,\u3010Fire Emblem\u3011,\\n\u3010Spd Liberate\u3011, and\u3010Null Panic\u3011to unit and\\nallies within 3 spaces of unit for 1 turn.\\n\\nReduces damage from foe's attacks by 40%\\n(excluding area-of-effect Specials) and\\nneutralizes effects that grant \"Special cooldown\\ncharge +X\" to foe or inflict \"Special cooldown\\ncharge -X\" on unit during combat.\\n\\n\u3010Fire Emblem\u3011\\nNeutralizes \"effective against\" bonuses for all\\nmovement types.\\n\\nGrants bonus to unit's Atk/Spd/Def/Res =\\nhighest bonus on each stat between unit and\\nallies within 2 spaces of unit (calculates each\\nstat bonus independently) and reduces damage\\nfrom foe's first attack by 10 during combat\\n(\"first attack\" normally means only the first\\nstrike; for effects that grant \"unit attacks\\ntwice,\" it means the first and second strikes).\\n\\n\u3010Spd Liberate\u3011\\nGrants bonus to Spd during combat = number\\nof Bonus effects active on unit, excluding\\nstat bonuses, + 4 (max 8).\\n\\n\u3010Null Panic\u3011\\nIf unit is inflicted with Panic (bonuses converted\\ninto penalties), neutralizes the \"converts\\nbonuses on target into penalties\" effect for\\n1 turn."
 	},
 	{
 		"key": "MSID_H_\u6b63\u771f\u708e\u306e\u7d0b\u7ae0_NOSKW",
 		"value": "$aWhen Special triggers, boosts damage by unit's\\nSpd.\\n\\nFoes with Range = 1 cannot move through\\nspaces adjacent to unit (does not affect foes\\nwith Pass skills).\\n\\nFoes with Range = 2 cannot move through\\nspaces within 2 spaces of unit (does not\\naffect foes with Pass skills).\\n\\nAt start of player phase or enemy phase, grants\\nAtk/Spd/Def/Res+7,\u3010Fire Emblem\u3011,\\n\u3010Spd Liberate\u3011, and\u3010Null Panic\u3011to unit and\\nallies within 3 spaces of unit for 1 turn.\\n\\nReduces damage from foe's attacks by 40%\\n(excluding area-of-effect Specials) and\\nneutralizes effects that grant \"Special cooldown\\ncharge +X\" to foe or inflict \"Special cooldown\\ncharge -X\" on unit during combat."
+	},
+	{
+		"key": "MSID_H_\u6b63\u771f\u708e\u306e\u7d0b\u7ae0_SKWINFO",
+		"value": "\u3010Fire Emblem\u3011\\nMSKW_\u708e\u306e\u7d0b\u7ae0_Data_v1008a_yukata\\n\u3010Spd Liberate\u3011\\nMSKW_\u901f\u3055\u306e\u89e3\u653e_\u77ed_Data_v1008a_yukata\\n\u3010Null Panic\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u30d1\u30cb\u30c3\u30af_\u88dc\u8db3\u77ed_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u708e\u306e\u7d0b\u7ae0_Data_v1008a_yukata",
+		"value": "Neutralizes \"effective against\" bonuses for all\\nmovement types.\\n\\nGrants bonus to unit's Atk/Spd/Def/Res =\\nhighest bonus on each stat between unit and\\nallies within 2 spaces of unit (calculates each\\nstat bonus independently) and reduces damage\\nfrom foe's first attack by 10 during combat\\n(\"first attack\" normally means only the first\\nstrike; for effects that grant \"unit attacks\\ntwice,\" it means the first and second strikes)."
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u30d1\u30cb\u30c3\u30af_\u88dc\u8db3\u77ed_Data_v1008a_yukata",
+		"value": "If unit is inflicted with Panic (bonuses converted\\ninto penalties), neutralizes the \"converts\\nbonuses on target into penalties\" effect for\\n1 turn."
 	},
 	{
 		"key": "MSID_H_\u9060\u53cd\u30fb\u653b\u901f\u5b88\u306e\u7d46",
@@ -728,12 +852,32 @@
 		"value": "$aAt start of turn, grants\u3010Null Foresight Snare\u3011\\nto unit for 1 turn.\\n\\nIf a Rally or movement Assist skill is used by\\nunit or targets unit, grants\u3010Null Foresight Snare\u3011\\nto allies within 3 spaces of both unit and target\\nally or unit and targeting ally (including unit and\\nthat ally) after movement for 1 turn.\\n\\nIf unit initiates combat or is within 3 spaces of\\nan ally, grants bonus to unit's Atk/Spd = number\\nof Bonus effects active on foe + 10 (max 14;\\nexcluding stat bonuses), unit deals +X damage\\n(excluding area-of-effect Specials), reduces\\ndamage from foe's first attack by X (\"first\\nattack\" normally means only the first strike; for\\neffects that grant \"unit attacks twice,\" it means\\nthe first and second strikes; if Foresight Snare\\nis active on foe, X = 15; otherwise, X = 7), and\\nreduces the percentage of foe's non-Special\\n\"reduce damage by X%\" skills by 50% during\\ncombat (excluding area-of-effect Specials)."
 	},
 	{
+		"key": "MSID_H_\u653b\u6483\u901f\u3055\u306e\u4e88\u77e5\u9006\u7528_SKWINFO",
+		"value": "\u3010Null Foresight Snare\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u4e88\u77e5\u306e\u7f60_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u4e88\u77e5\u306e\u7f60_Data_v1008a_yukata_SKWINFO",
+		"value": "\u3010Foresight Snare\u3011\\nMSKW_\u4e88\u77e5\u306e\u7f60_\u77ed_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u4e88\u77e5\u306e\u7f60_Data_v1008a_yukata",
+		"value": "Neutralizes effects of foe's\u3010Foresight Snare\u3011."
+	},
+	{
+		"key": "MSKW_\u4e88\u77e5\u306e\u7f60_\u77ed_Data_v1008a_yukata",
+		"value": "If foe initiates combat and there were no\\ncombat instances on the current turn yet\\n(player phase and enemy phase are counted\\nseparately), triggers the following effects:\\n- Cancels foe's attack, completing their action.\\n- Inflicts Isolation and status preventing\\ncounterattacks on foe through foe's next\\naction.\\n- Cancels Foresight Snare granted to your army.\\n\\n(These effects trigger after Aether Raids traps\\nbut before Savior; does not trigger in Pawns\\nof Loki)."
+	},
+	{
 		"key": "MSID_H_\u653b\u6483\u5b88\u5099\u306e\u4e88\u77e5\u9006\u7528",
 		"value": "$aAt start of turn, grants\u3010Null Foresight Snare\u3011\\nto unit for 1 turn.\\n\\nIf a Rally or movement Assist skill is used by\\nunit or targets unit, grants\u3010Null Foresight Snare\u3011\\nto allies within 3 spaces of both unit and target\\nally or unit and targeting ally (including unit and\\nthat ally) after movement for 1 turn.\\n\\nIf unit initiates combat or is within 3 spaces of\\nan ally, grants bonus to unit's Atk/Def = number\\nof Bonus effects active on foe + 10 (max 14;\\nexcluding stat bonuses), unit deals +X damage\\n(excluding area-of-effect Specials), reduces\\ndamage from foe's first attack by X (\"first\\nattack\" normally means only the first strike; for\\neffects that grant \"unit attacks twice,\" it means\\nthe first and second strikes; if Foresight Snare\\nis active on foe, X = 15; otherwise, X = 7), and\\nreduces the percentage of foe's non-Special\\n\"reduce damage by X%\" skills by 50% during\\ncombat (excluding area-of-effect Specials).\\n\\n\u3010Null Foresight Snare\u3011\\nNeutralizes effects of foe's\u3010Foresight Snare\u3011.\\n\\n\u3010Foresight Snare\u3011\\nIf foe initiates combat and there were no\\ncombat instances on the current turn yet\\n(player phase and enemy phase are counted\\nseparately), triggers the following effects:\\n- Cancels foe's attack, completing their action.\\n- Inflicts Isolation and status preventing\\ncounterattacks on foe through foe's next\\naction.\\n- Cancels Foresight Snare granted to your army.\\n\\n(These effects trigger after Aether Raids traps\\nbut before Savior; does not trigger in Pawns\\nof Loki)."
 	},
 	{
 		"key": "MSID_H_\u653b\u6483\u5b88\u5099\u306e\u4e88\u77e5\u9006\u7528_NOSKW",
 		"value": "$aAt start of turn, grants\u3010Null Foresight Snare\u3011\\nto unit for 1 turn.\\n\\nIf a Rally or movement Assist skill is used by\\nunit or targets unit, grants\u3010Null Foresight Snare\u3011\\nto allies within 3 spaces of both unit and target\\nally or unit and targeting ally (including unit and\\nthat ally) after movement for 1 turn.\\n\\nIf unit initiates combat or is within 3 spaces of\\nan ally, grants bonus to unit's Atk/Def = number\\nof Bonus effects active on foe + 10 (max 14;\\nexcluding stat bonuses), unit deals +X damage\\n(excluding area-of-effect Specials), reduces\\ndamage from foe's first attack by X (\"first\\nattack\" normally means only the first strike; for\\neffects that grant \"unit attacks twice,\" it means\\nthe first and second strikes; if Foresight Snare\\nis active on foe, X = 15; otherwise, X = 7), and\\nreduces the percentage of foe's non-Special\\n\"reduce damage by X%\" skills by 50% during\\ncombat (excluding area-of-effect Specials)."
+	},
+	{
+		"key": "MSID_H_\u653b\u6483\u5b88\u5099\u306e\u4e88\u77e5\u9006\u7528_SKWINFO",
+		"value": "\u3010Null Foresight Snare\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u4e88\u77e5\u306e\u7f60_Data_v1008a_yukata"
 	},
 	{
 		"key": "MSID_H_\u771f\u5c01\u5370\u306e\u76fe",
@@ -744,12 +888,28 @@
 		"value": "$aInflicts Atk/Spd/Def-5 on foe, deals damage =\\n20% of unit's Spd (excluding area-of-effect\\nSpecials), reduces damage from foe's attacks\\nby 20% of unit's Spd (excluding area-of-effect\\nSpecials), restores 7 HP to unit when unit\\ndeals damage to foe, and grants effects based\\non the total value of bonuses on the 3 allies\\nwith the highest bonus totals (excluding unit)\\nduring combat: If value \u2265 20, if decreasing the\\nSpd difference necessary to make a follow-up\\nattack by 10 would allow unit to trigger a\\nfollow-up attack (excluding guaranteed or\\nprevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011; if value \u2265 40,\\nif foe initiates combat, unit can counterattack\\nbefore foe's first attack; and if value \u2265 60,\\nneutralizes effects that prevent unit's\\ncounterattacks, and also, if it is unit's first\\ncombat initiated by foe that turn, unit can make\\na follow-up attack before foe's next attack."
 	},
 	{
+		"key": "MSID_H_\u771f\u5c01\u5370\u306e\u76fe_SKWINFO",
+		"value": "\u3010Potent Follow 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1008a_yukata"
+	},
+	{
 		"key": "MSID_H_\u771f\u8aad\u307f\u901a\u308a\u3067\u3059\uff01",
 		"value": "$aEnables Canto (2).\\n\\nAt start of turn or after unit acts or triggers\\nCanto, grants\u3010Rally Spectrum\u3011to unit and\\nallies within 2 spaces of unit and inflicts\\n\u3010Hush Spectrum\u3011on closest foes and foes\\nwithin 2 spaces of those foes through their\\nnext actions. After Canto (including cases\\nwhere action is ended due to Canto Control),\\nif unit used an Assist skill on the current turn,\\ngrants another action to unit, and re-enables\\nCanto (once per turn; does not trigger when\\naffected by effects of traps in Aether Raids\\nduring Canto).\\n\\nFor unit and allies on the map with\\n\u3010Rally Spectrum\u3011active, if it is unit's or ally's\\nfirst combat they initiate this turn and target\\nfoe's first combat initiated against them this\\nturn, if foe has\u3010Hush Spectrum\u3011active,\\nreduces damage from foe's first attack to a\\nmaximum of 1 during combat (\"first attack\"\\nnormally means only the first strike; for effects\\nthat grant \"unit attacks twice,\" it means the first\\nand second strikes).\\n\\nInflicts Atk/Spd/Res-5 on foe and unit deals +X\\n\u00d7 5 damage (max 25; excluding area-of-effect\\nSpecials), and reduces damage from foe's\\nattacks by X \u00d7 3 during combat (max 15;\\nexcluding area-of-effect Specials; X = number\\nof Bonus effects active on unit, excluding stat\\nbonuses + number of Penalty effects active on\\nfoe, excluding stat penalties). If decreasing the\\nSpd difference necessary to make a follow-up\\nattack by 10 would allow unit to trigger a\\nfollow-up attack (excluding guaranteed or\\nprevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011during combat.\\n\\n\u3010Rally Spectrum\u3011\\nGrants Atk/Spd/Def/Res+5 to unit during\\ncombat and if unit's attack can trigger unit's\\nSpecial, grants Special cooldown count-X to\\nunit before unit's first attack during combat\\n(X = 1 if unit can trigger the \"unit attacks twice\"\\neffect or if unit's maximum Special cooldown\\ncount is reduced (Special trigger is accelerated);\\notherwise, X = 2). (That turn only.)\\n\\n\u3010Hush Spectrum\u3011\\nInflicts Atk/Spd/Def/Res-5 on unit during\\ncombat. If unit's attack can trigger unit's\\nSpecial, inflicts Special cooldown count+1 on\\nunit before unit's first attack during combat\\n(cannot exceed the unit's maximum Special\\ncooldown). If unit's maximum Special cooldown\\ncount is reduced (Special trigger is accelerated)\\nand if foe's attack can trigger foe's Special,\\ngrants Special cooldown count-1 to foe before\\nunit's first attack during combat.\\n\\n\u3010Potent Follow 100%\u3011\\nTriggers an additional follow-up attack\\nimmediately after unit's standard follow-up\\nattack and deals damage = 100% of\\nunit's normal attack damage (if unit cannot\\nmake a follow-up attack, this effect triggers\\nwhen the standard follow-up attack would\\noccur; this effect is treated like a follow-up\\nattack, so effects like \"reduce damage by\\nX%\" still apply, but this effect is not affected\\nby effects that prevent follow-ups or\\n\"attacks twice\" effects; only highest\\nvalue applied; does not stack)."
 	},
 	{
 		"key": "MSID_H_\u771f\u8aad\u307f\u901a\u308a\u3067\u3059\uff01_NOSKW",
 		"value": "$aEnables Canto (2).\\n\\nAt start of turn or after unit acts or triggers\\nCanto, grants\u3010Rally Spectrum\u3011to unit and\\nallies within 2 spaces of unit and inflicts\\n\u3010Hush Spectrum\u3011on closest foes and foes\\nwithin 2 spaces of those foes through their\\nnext actions. After Canto (including cases\\nwhere action is ended due to Canto Control),\\nif unit used an Assist skill on the current turn,\\ngrants another action to unit, and re-enables\\nCanto (once per turn; does not trigger when\\naffected by effects of traps in Aether Raids\\nduring Canto).\\n\\nFor unit and allies on the map with\\n\u3010Rally Spectrum\u3011active, if it is unit's or ally's\\nfirst combat they initiate this turn and target\\nfoe's first combat initiated against them this\\nturn, if foe has\u3010Hush Spectrum\u3011active,\\nreduces damage from foe's first attack to a\\nmaximum of 1 during combat (\"first attack\"\\nnormally means only the first strike; for effects\\nthat grant \"unit attacks twice,\" it means the first\\nand second strikes).\\n\\nInflicts Atk/Spd/Res-5 on foe and unit deals +X\\n\u00d7 5 damage (max 25; excluding area-of-effect\\nSpecials), and reduces damage from foe's\\nattacks by X \u00d7 3 during combat (max 15;\\nexcluding area-of-effect Specials; X = number\\nof Bonus effects active on unit, excluding stat\\nbonuses + number of Penalty effects active on\\nfoe, excluding stat penalties). If decreasing the\\nSpd difference necessary to make a follow-up\\nattack by 10 would allow unit to trigger a\\nfollow-up attack (excluding guaranteed or\\nprevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011during combat."
+	},
+	{
+		"key": "MSID_H_\u771f\u8aad\u307f\u901a\u308a\u3067\u3059\uff01_SKWINFO",
+		"value": "\u3010Rally Spectrum\u3011\\nMSKW_\u4e03\u8272\u306e\u53eb\u3073_Data_v1008a_yukata\\n\u3010Hush Spectrum\u3011\\nMSKW_\u4e03\u8272\u306e\u56c1\u304d_Data_v1008a_yukata\\n\u3010Potent Follow 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u4e03\u8272\u306e\u53eb\u3073_Data_v1008a_yukata",
+		"value": "Grants Atk/Spd/Def/Res+5 to unit during\\ncombat and if unit's attack can trigger unit's\\nSpecial, grants Special cooldown count-X to\\nunit before unit's first attack during combat\\n(X = 1 if unit can trigger the \"unit attacks twice\"\\neffect or if unit's maximum Special cooldown\\ncount is reduced (Special trigger is accelerated);\\notherwise, X = 2). (That turn only.)"
+	},
+	{
+		"key": "MSKW_\u4e03\u8272\u306e\u56c1\u304d_Data_v1008a_yukata",
+		"value": "Inflicts Atk/Spd/Def/Res-5 on unit during\\ncombat. If unit's attack can trigger unit's\\nSpecial, inflicts Special cooldown count+1 on\\nunit before unit's first attack during combat\\n(cannot exceed the unit's maximum Special\\ncooldown). If unit's maximum Special cooldown\\ncount is reduced (Special trigger is accelerated)\\nand if foe's attack can trigger foe's Special,\\ngrants Special cooldown count-1 to foe before\\nunit's first attack during combat."
 	},
 	{
 		"key": "MSID_H_\u771f\u611b\u3092\u4fe1\u3058\u307e\u3059\u304b\uff1f",
@@ -766,6 +926,18 @@
 	{
 		"key": "MSID_H_\u53cc\u754c\u30de\u30eb\u30b9_NOSKW",
 		"value": "$aGrants\u3010Resonance: Blades\u3011,\u3010Fringe Bonus\u3011,\\nand\u3010Atk Liberate\u3011to unit and allies from the\\nsame titles as unit for 1 turn.\\n\\nOnce used, Harmonized Skill cannot be\\nactivated again right away. At start of every\\nthird turn, if Harmonized Skill has already been\\nused, unit can use Harmonized Skill again."
+	},
+	{
+		"key": "MSID_H_\u53cc\u754c\u30de\u30eb\u30b9_SKWINFO",
+		"value": "\u3010Resonance: Blades\u3011\\nMSKW_\u53cc\u754c\u52b9\u679c\u30fb\u5203_Data_v1008a_yukata\\n\u3010Fringe Bonus\u3011\\nMSKW_\u771f\u5f37\u5316\u5897\u5e45_Data_v1008a_yukata\\n\u3010Atk Liberate\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u53cc\u754c\u52b9\u679c\u30fb\u5203_Data_v1008a_yukata",
+		"value": "Grants Atk/Spd+4 during combat for 1 turn."
+	},
+	{
+		"key": "MSKW_\u771f\u5f37\u5316\u5897\u5e45_Data_v1008a_yukata",
+		"value": "Grants bonus to Atk/Spd/Def/Res during\\ncombat = highest bonus on each stat between\\nunit and allies within 2 spaces of unit for 1 turn.\\nCalculates each stat bonus independently."
 	},
 	{
 		"key": "MSID_H_\u6f01\u795e\u306e\u6075\u69cd\u6539",
@@ -786,6 +958,18 @@
 	{
 		"key": "MSID_H_\u58ca\u5203\u306e\u6226\u69cd\u6539_NOSKW",
 		"value": "$aGrants Atk+3.\\n\\nAt start of turn and after unit acts (if Canto\\ntriggers, after Canto), inflicts Atk/Spd/Def-7,\\n\u3010Panic\u3011, and\u3010Sabotage\u3011on foes on the enemy\\nteam with the highest Atk, Spd, and Def and\\nfoes within 2 spaces of those foes through their\\nnext actions.\\n\\nInflicts Atk/Def-6 and Spd-5 on foe, reduces\\ndamage from foe's attacks by 15 (excluding\\narea-of-effect Specials), and unit makes a\\nguaranteed follow-up attack during combat."
+	},
+	{
+		"key": "MSID_H_\u58ca\u5203\u306e\u6226\u69cd\u6539_SKWINFO",
+		"value": "\u3010Panic\u3011\\nMSKW_\u30d1\u30cb\u30c3\u30af_\u77ed_Data_v1008a_yukata\\n\u3010Sabotage\u3011\\nMSKW_\u6df7\u4e71_\u77ed_Data_v1008a_yukata"
+	},
+	{
+		"key": "MSKW_\u30d1\u30cb\u30c3\u30af_\u77ed_Data_v1008a_yukata",
+		"value": "Converts bonuses on unit into penalties."
+	},
+	{
+		"key": "MSKW_\u6df7\u4e71_\u77ed_Data_v1008a_yukata",
+		"value": "Inflicts penalty on unit's Atk/Spd/Def/Res\\nduring combat = highest penalty on each\\nstat between unit and allies within 2 spaces\\nof unit. Calculates each stat penalty\\nindependently."
 	},
 	{
 		"key": "MID_CHAPTER_TITLE_CX126",

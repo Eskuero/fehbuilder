@@ -388,6 +388,22 @@
 		"value": "$aAcelera a execu\u00e7\u00e3o de habilidades especiais\\n(contagem regressiva -1).\\n\\nNo in\u00edcio da rodada e ap\u00f3s a unidade agir\\n(se Mobilidade for ativada, ap\u00f3s us\u00e1-la),\\ninflige\u3010Exposi\u00e7\u00e3o\u3011,\u3010Congelamento\u3011e\\n\u3010Def. cativa\u3011aos inimigos mais pr\u00f3ximos\\ne aos inimigos em um raio de 2 espa\u00e7os desses\\ninimigos nas pr\u00f3ximas a\u00e7\u00f5es deles.\\n\\nConcede Atq./Vel./Def./Res. +15 \u00e0 unidade,\\nneutraliza b\u00f4nus de Atq./Def. do inimigo,\\na unidade inflige +25 pontos de dano (exclui\\nhabilidades especiais com \u00e1rea de efeito),\\nreduz o dano de ataques do inimigo em\\n15 pontos (exclui habilidades especiais com\\n\u00e1rea de efeito), reduz o dano em mais 15\\nquando o ataque do inimigo ativa a habilidade\\nespecial dele (exclui habilidades especiais com\\n\u00e1rea de efeito) e reduz em 50% a percentagem\\nde habilidades n\u00e3o especiais do inimigo que\\n\"reduzem uma percentagem do dano\" durante\\no combate (exclui habilidades especiais com\\n\u00e1rea de efeito)."
 	},
 	{
+		"key": "MSID_H_\u9ed2\u9df2\u306e\u65a7_SKWINFO",
+		"value": "\u3010Exposi\u00e7\u00e3o\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1000c_legend\\n\u3010Congelamento\u3011\\nMSKW_\u51cd\u7d50_\u77ed_Data_v1000c_legend\\n\u3010Def. cativa\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1000c_legend"
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1000c_legend",
+		"value": "Ataques do inimigo infligem 10 pontos de dano."
+	},
+	{
+		"key": "MSKW_\u51cd\u7d50_\u77ed_Data_v1000c_legend",
+		"value": "Aumenta a diferen\u00e7a de Vel. necess\u00e1ria para a\\nunidade realizar um ataque duplo em X e reduz\\na diferen\u00e7a de Vel. necess\u00e1ria para o inimigo\\nrealizar um ataque duplo em X durante o combate\\nat\u00e9 a pr\u00f3xima a\u00e7\u00e3o do inimigo (se Def. (ini.)\\n> Def. (uni.), X = 10 + diferen\u00e7a de atributos de\\nDef. \u00d7 2; caso contr\u00e1rio, X = 10)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1000c_legend",
+		"value": "Inflige uma penalidade de Def. \u00e0 unidade\\ndurante o combate = n\u00famero de efeitos\\nde penalidade ativos na unidade + 4,\\nexcluindo penalidades de atributos (m\u00e1x.: 8)."
+	},
+	{
 		"key": "MSID_H_\u9023\u82b1\u6708\u98a8\u9583\u30fb\u72c2\u5d50",
 		"value": "Quando a habilidade especial \u00e9 ativada,\\naumenta o dano com base no valor da\\nDef. (uni.) ou Def. (ini.), o que for mais alto.\\n\\nReduz o dano de ataques do inimigo em 40%\\ndurante o combate (exclui habilidades especiais\\ncom \u00e1rea de efeito).\\n\\nSe a unidade inicia o combate, concede outra\\na\u00e7\u00e3o \u00e0 unidade ap\u00f3s o combate (at\u00e9 duas\\nvezes por rodada)."
 	},
@@ -400,12 +416,24 @@
 		"value": "$aSe a unidade inicia o combate ou est\u00e1 em um\\nraio de 2 espa\u00e7os de um aliado, concede\\nAtq./Def. +3 \u00e0 unidade e a unidade inflige\\n+1 ponto de dano durante o combate (exclui\\nhabilidades especiais com \u00e1rea de efeito).\\n\\nSe a unidade inicia o combate, inflige 7 pontos\\nde dano ao inimigo quando o combate come\u00e7a\\n(n\u00e3o se aplica a efeitos que reduzem dano\\ndurante o combate; n\u00e3o reduz os PV do inimigo\\na menos do que 1) e aplica\u3010Veia divina (F)\u3011\\na 5 espa\u00e7os em uma linha centrada no espa\u00e7o\\ndo inimigo (da esquerda para a direita de\\nacordo com a dire\u00e7\u00e3o que est\u00e1 \u00e0 frente da\\nunidade) por uma rodada ap\u00f3s o combate."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a081_SKWINFO",
+		"value": "\u3010Veia divina (F)\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend",
+		"value": "Aplica os seguintes efeitos em um espa\u00e7o:\\nage como um terreno dif\u00edcil para inimigos com\\nalcance = 2 (passar por este espa\u00e7o custa +1\\nmovimento; n\u00e3o se aplica a efeitos de \"a unidade\\nn\u00e3o ser\u00e1 desacelerada pelo terreno\"; o custo do\\nmovimento n\u00e3o pode exceder o movimento\\npermitido para a unidade). No in\u00edcio da fase do\\ninimigo, inflige 7 pontos de dano ao inimigo e\\ntamb\u00e9m, quando o combate come\u00e7a, inflige mais\\n7 pontos de dano ao inimigo (n\u00e3o se aplica a\\nefeitos que reduzem dano durante o combate;\\nn\u00e3o reduz os PV do inimigo a menos do que 1).\\n(Efeitos de Veia divina n\u00e3o s\u00e3o cumulativos;\\nsubstitui qualquer outro efeito de Veia divina;\\nefeitos de Veia divina aplicados simultaneamente\\nser\u00e3o mutuamente cancelados.)"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a082",
 		"value": "$aSe a unidade inicia o combate ou est\u00e1 em\\num raio de 2 espa\u00e7os de um aliado, concede\\nAtq./Def. +5 \u00e0 unidade e a unidade inflige +3\\npontos de dano durante o combate (exclui\\nhabilidades especiais com \u00e1rea de efeito).\\n\\nSe a unidade inicia o combate, inflige 7 pontos\\nde dano ao inimigo quando o combate come\u00e7a\\n(n\u00e3o se aplica a efeitos que reduzem dano\\ndurante o combate; n\u00e3o reduz os PV do inimigo\\na menos do que 1) e aplica\u3010Veia divina (F)\u3011\\na 5 espa\u00e7os em uma linha centrada no espa\u00e7o\\ndo inimigo (da esquerda para a direita de\\nacordo com a dire\u00e7\u00e3o que est\u00e1 \u00e0 frente da\\nunidade) por uma rodada ap\u00f3s o combate.\\n\\n\u3010Veia divina (F)\u3011\\nAplica os seguintes efeitos em um espa\u00e7o:\\nage como um terreno dif\u00edcil para inimigos com\\nalcance = 2 (passar por este espa\u00e7o custa +1\\nmovimento; n\u00e3o se aplica a efeitos de \"a unidade\\nn\u00e3o ser\u00e1 desacelerada pelo terreno\"; o custo do\\nmovimento n\u00e3o pode exceder o movimento\\npermitido para a unidade). No in\u00edcio da fase do\\ninimigo, inflige 7 pontos de dano ao inimigo e\\ntamb\u00e9m, quando o combate come\u00e7a, inflige mais\\n7 pontos de dano ao inimigo (n\u00e3o se aplica a\\nefeitos que reduzem dano durante o combate;\\nn\u00e3o reduz os PV do inimigo a menos do que 1).\\n(Efeitos de Veia divina n\u00e3o s\u00e3o cumulativos;\\nsubstitui qualquer outro efeito de Veia divina;\\nefeitos de Veia divina aplicados simultaneamente\\nser\u00e3o mutuamente cancelados.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a082_NOSKW",
 		"value": "$aSe a unidade inicia o combate ou est\u00e1 em\\num raio de 2 espa\u00e7os de um aliado, concede\\nAtq./Def. +5 \u00e0 unidade e a unidade inflige +3\\npontos de dano durante o combate (exclui\\nhabilidades especiais com \u00e1rea de efeito).\\n\\nSe a unidade inicia o combate, inflige 7 pontos\\nde dano ao inimigo quando o combate come\u00e7a\\n(n\u00e3o se aplica a efeitos que reduzem dano\\ndurante o combate; n\u00e3o reduz os PV do inimigo\\na menos do que 1) e aplica\u3010Veia divina (F)\u3011\\na 5 espa\u00e7os em uma linha centrada no espa\u00e7o\\ndo inimigo (da esquerda para a direita de\\nacordo com a dire\u00e7\u00e3o que est\u00e1 \u00e0 frente da\\nunidade) por uma rodada ap\u00f3s o combate."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a082_SKWINFO",
+		"value": "\u3010Veia divina (F)\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a083",
@@ -416,12 +444,20 @@
 		"value": "$aSe a unidade inicia o combate ou est\u00e1 em\\num raio de 2 espa\u00e7os de um aliado, concede\\nAtq./Def. +7 \u00e0 unidade e a unidade inflige +5\\npontos de dano durante o combate (exclui\\nhabilidades especiais com \u00e1rea de efeito).\\n\\nSe a unidade inicia o combate, inflige 7 pontos\\nde dano ao inimigo quando o combate come\u00e7a\\n(n\u00e3o se aplica a efeitos que reduzem dano\\ndurante o combate; n\u00e3o reduz os PV do inimigo\\na menos do que 1) e aplica\u3010Veia divina (F)\u3011\\na 5 espa\u00e7os em uma linha centrada no espa\u00e7o\\ndo inimigo e a 5 espa\u00e7os atr\u00e1s desses espa\u00e7os\\n(da esquerda para a direita de acordo com a\\ndire\u00e7\u00e3o que est\u00e1 \u00e0 frente da unidade) por uma\\nrodada ap\u00f3s o combate."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a083_SKWINFO",
+		"value": "\u3010Veia divina (F)\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a084",
 		"value": "$aSe a unidade inicia o combate ou est\u00e1 em\\num raio de 2 espa\u00e7os de um aliado, concede\\nAtq./Def. +10 \u00e0 unidade e a unidade inflige +5\\npontos de dano durante o combate (exclui\\nhabilidades especiais com \u00e1rea de efeito),\\nreduz o dano do primeiro ataque do inimigo\\nem 5 pontos (\"primeiro ataque\" normalmente\\nsignifica apenas o primeiro golpe; para efeitos\\nque concedem \"unidade ataca duas vezes\",\\nsignifica o primeiro e o segundo golpes) e\\nconcede -1 \u00e0 contagem regressiva da\\nhabilidade especial da unidade por cada\\nataque durante o combate (s\u00f3 o valor mais\\nalto se aplica; n\u00e3o cumulativo).\\n\\nSe a unidade inicia o combate, inflige 7 pontos\\nde dano ao inimigo quando o combate come\u00e7a\\n(n\u00e3o se aplica a efeitos que reduzem dano\\ndurante o combate; n\u00e3o reduz os PV do inimigo\\na menos do que 1) e aplica\u3010Veia divina (F)\u3011\\na 5 espa\u00e7os em uma linha centrada no espa\u00e7o\\ndo inimigo e a 5 espa\u00e7os atr\u00e1s desses espa\u00e7os\\n(da esquerda para a direita de acordo com a\\ndire\u00e7\u00e3o que est\u00e1 \u00e0 frente da unidade) por uma\\nrodada ap\u00f3s o combate.\\n\\n\u3010Veia divina (F)\u3011\\nAplica os seguintes efeitos em um espa\u00e7o:\\nage como um terreno dif\u00edcil para inimigos com\\nalcance = 2 (passar por este espa\u00e7o custa +1\\nmovimento; n\u00e3o se aplica a efeitos de \"a unidade\\nn\u00e3o ser\u00e1 desacelerada pelo terreno\"; o custo do\\nmovimento n\u00e3o pode exceder o movimento\\npermitido para a unidade). No in\u00edcio da fase do\\ninimigo, inflige 7 pontos de dano ao inimigo e\\ntamb\u00e9m, quando o combate come\u00e7a, inflige mais\\n7 pontos de dano ao inimigo (n\u00e3o se aplica a\\nefeitos que reduzem dano durante o combate;\\nn\u00e3o reduz os PV do inimigo a menos do que 1).\\n(Efeitos de Veia divina n\u00e3o s\u00e3o cumulativos;\\nsubstitui qualquer outro efeito de Veia divina;\\nefeitos de Veia divina aplicados simultaneamente\\nser\u00e3o mutuamente cancelados.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a084_NOSKW",
 		"value": "$aSe a unidade inicia o combate ou est\u00e1 em\\num raio de 2 espa\u00e7os de um aliado, concede\\nAtq./Def. +10 \u00e0 unidade e a unidade inflige +5\\npontos de dano durante o combate (exclui\\nhabilidades especiais com \u00e1rea de efeito),\\nreduz o dano do primeiro ataque do inimigo\\nem 5 pontos (\"primeiro ataque\" normalmente\\nsignifica apenas o primeiro golpe; para efeitos\\nque concedem \"unidade ataca duas vezes\",\\nsignifica o primeiro e o segundo golpes) e\\nconcede -1 \u00e0 contagem regressiva da\\nhabilidade especial da unidade por cada\\nataque durante o combate (s\u00f3 o valor mais\\nalto se aplica; n\u00e3o cumulativo).\\n\\nSe a unidade inicia o combate, inflige 7 pontos\\nde dano ao inimigo quando o combate come\u00e7a\\n(n\u00e3o se aplica a efeitos que reduzem dano\\ndurante o combate; n\u00e3o reduz os PV do inimigo\\na menos do que 1) e aplica\u3010Veia divina (F)\u3011\\na 5 espa\u00e7os em uma linha centrada no espa\u00e7o\\ndo inimigo e a 5 espa\u00e7os atr\u00e1s desses espa\u00e7os\\n(da esquerda para a direita de acordo com a\\ndire\u00e7\u00e3o que est\u00e1 \u00e0 frente da unidade) por uma\\nrodada ap\u00f3s o combate."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a084_SKWINFO",
+		"value": "\u3010Veia divina (F)\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64831",
@@ -432,12 +468,24 @@
 		"value": "$aNo in\u00edcio da rodada, se um inimigo est\u00e1 em\\num raio de 3 colunas ou 3 linhas centradas\\nna unidade, concede\u3010Avan\u00e7o veraz\u3011\u00e0\\nunidade e aos aliados em um raio de 2\\nespa\u00e7os da unidade por uma rodada.\\n\\nInflige Atq./Def./Res. -2 aos inimigos em um raio\\nde 3 linhas ou 3 colunas centradas na unidade,\\ne esses inimigos recebem +1 ponto de dano\\ndurante o combate (exclui habilidades especiais\\ncom \u00e1rea de efeito)."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64831_SKWINFO",
+		"value": "\u3010Avan\u00e7o veraz\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
+	},
+	{
+		"key": "MSKW_\u771f\u7a81\u6483_Data_v1000c_legend",
+		"value": "A unidade pode se mover 3 espa\u00e7os em\\nqualquer dire\u00e7\u00e3o cardeal imune a efeitos\\nde obstru\u00e7\u00e3o de movimento causados por\\nhabilidades. (N\u00e3o pode se mover atrav\u00e9s de\\ninimigos ou terreno que bloqueia movimentos.\\nO movimento concedido \u00e9 tratado como\\nteletransporte.)"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64832",
 		"value": "$aNo in\u00edcio da rodada, se um inimigo est\u00e1 em\\num raio de 3 colunas ou 3 linhas centradas\\nna unidade, concede\u3010Avan\u00e7o veraz\u3011\u00e0\\nunidade e aos aliados em um raio de 2\\nespa\u00e7os da unidade por uma rodada.\\n\\nInflige Atq./Def./Res. -3 aos inimigos em um raio\\nde 3 linhas ou 3 colunas centradas na unidade,\\ne esses inimigos recebem +2 ponto de dano\\ndurante o combate (exclui habilidades especiais\\ncom \u00e1rea de efeito).\\n\\n\u3010Avan\u00e7o veraz\u3011\\nA unidade pode se mover 3 espa\u00e7os em\\nqualquer dire\u00e7\u00e3o cardeal imune a efeitos\\nde obstru\u00e7\u00e3o de movimento causados por\\nhabilidades. (N\u00e3o pode se mover atrav\u00e9s de\\ninimigos ou terreno que bloqueia movimentos.\\nO movimento concedido \u00e9 tratado como\\nteletransporte.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64832_NOSKW",
 		"value": "$aNo in\u00edcio da rodada, se um inimigo est\u00e1 em\\num raio de 3 colunas ou 3 linhas centradas\\nna unidade, concede\u3010Avan\u00e7o veraz\u3011\u00e0\\nunidade e aos aliados em um raio de 2\\nespa\u00e7os da unidade por uma rodada.\\n\\nInflige Atq./Def./Res. -3 aos inimigos em um raio\\nde 3 linhas ou 3 colunas centradas na unidade,\\ne esses inimigos recebem +2 ponto de dano\\ndurante o combate (exclui habilidades especiais\\ncom \u00e1rea de efeito)."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64832_SKWINFO",
+		"value": "\u3010Avan\u00e7o veraz\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64833",
@@ -448,12 +496,20 @@
 		"value": "$aNo in\u00edcio da rodada, se um inimigo est\u00e1 em\\num raio de 3 colunas ou 3 linhas centradas\\nna unidade ou se PV (uni.) = 100%, concede\\n\u3010Avan\u00e7o veraz\u3011\u00e0 unidade e aos aliados em um\\nraio de 2 espa\u00e7os da unidade por uma rodada.\\n\\nInflige Atq./Def./Res. -4 aos inimigos em um raio\\nde 3 linhas ou 3 colunas centradas na unidade,\\ne esses inimigos recebem +3 pontos de dano\\ndurante o combate (exclui habilidades especiais\\ncom \u00e1rea de efeito)."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64833_SKWINFO",
+		"value": "\u3010Avan\u00e7o veraz\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64834",
 		"value": "$aNo in\u00edcio da rodada, se um inimigo est\u00e1 em\\num raio de 3 colunas ou 3 linhas centradas\\nna unidade ou se PV (uni.) = 100%, concede\\n\u3010Avan\u00e7o veraz\u3011\u00e0 unidade e aos aliados em um\\nraio de 2 espa\u00e7os da unidade por uma rodada\\ne concede \"a unidade pode se mover um espa\u00e7o\\nextra\" \u00e0 unidade (apenas naquela rodada;\\nn\u00e3o cumulativo).\\n\\nInflige Atq./Def./Res. -4 aos inimigos em um raio\\nde 3 linhas ou 3 colunas centradas na unidade,\\ne esses inimigos recebem +5 pontos de dano\\ndurante o combate (exclui habilidades especiais\\ncom \u00e1rea de efeito).\\n\\n\u3010Avan\u00e7o veraz\u3011\\nA unidade pode se mover 3 espa\u00e7os em\\nqualquer dire\u00e7\u00e3o cardeal imune a efeitos\\nde obstru\u00e7\u00e3o de movimento causados por\\nhabilidades. (N\u00e3o pode se mover atrav\u00e9s de\\ninimigos ou terreno que bloqueia movimentos.\\nO movimento concedido \u00e9 tratado como\\nteletransporte.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64834_NOSKW",
 		"value": "$aNo in\u00edcio da rodada, se um inimigo est\u00e1 em\\num raio de 3 colunas ou 3 linhas centradas\\nna unidade ou se PV (uni.) = 100%, concede\\n\u3010Avan\u00e7o veraz\u3011\u00e0 unidade e aos aliados em um\\nraio de 2 espa\u00e7os da unidade por uma rodada\\ne concede \"a unidade pode se mover um espa\u00e7o\\nextra\" \u00e0 unidade (apenas naquela rodada;\\nn\u00e3o cumulativo).\\n\\nInflige Atq./Def./Res. -4 aos inimigos em um raio\\nde 3 linhas ou 3 colunas centradas na unidade,\\ne esses inimigos recebem +5 pontos de dano\\ndurante o combate (exclui habilidades especiais\\ncom \u00e1rea de efeito)."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64834_SKWINFO",
+		"value": "\u3010Avan\u00e7o veraz\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u7d0b\u7ae0\u30a8\u30fc\u30c7\u30eb",

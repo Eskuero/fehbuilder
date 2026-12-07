@@ -16,6 +16,14 @@
 		"value": "$aGew\u00e4hrt im Kampf Bonus auf Ver. in H\u00f6he der\\nAnzahl an\u3010Auftrieb\u3011-Effekten, die auf die\\nEinheit wirken, ausgenommen Werteboni, +4\\n(max. 8).\\n(F\u00fcr 1 Zug.)"
 	},
 	{
+		"key": "MID_ENHANCE_FORMAL_HELP_111_SKWINFO",
+		"value": "\u3010Auftrieb\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1006b_summer",
+		"value": "Alle Effekte, die \"f\u00fcr 1 Zug\" oder \"nur in diesem\\nZug\" gelten. Beinhaltet Boni durch F\u00e4higkeiten\\nwie Sammeln/Verbessern und positive\\nStatuseffekte (zus\u00e4tzliche Bewegung oder\\nEffekte wie \"Dominanz\")."
+	},
+	{
 		"key": "MID_ENHANCE_HELP_111",
 		"value": "Gew\u00e4hrt Bonus auf Ver. in H\u00f6he der Anzahl\\n  an Auftrieb-Effekten der Einheit +4 (max. 8)"
 	},
@@ -572,6 +580,14 @@
 		"value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +15, sie\\nf\u00fcgt +25 Schaden zu (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung), der Schaden durch\\ngegnerische Angriffe wird um 15 verringert (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung),\\nder Schaden durch gegnerische Spezialangriffe\\nwird erneut um 15 verringert (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung) und die\\nReduzierung des Schadens bei Gegnern mit der\\nNicht-Spezialf\u00e4higkeit \"der erlittene Schaden\\nwird um X % verringert\" ist im Kampf um 50 %\\ngeringer (ausgenommen Spezialangriffe mit\\nFl\u00e4chenwirkung). K\u00f6nnte die Einheit zudem durch\\ndie Verringerung des f\u00fcr die Ausf\u00fchrung eines\\nFolgeangriffs n\u00f6tigen Ges.-Wertunterschieds\\num 10 einen Folgeangriff ausf\u00fchren (garantierte\\noder verhinderte Folgeangriffe ausgenommen),\\nwird im Kampf\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nausgel\u00f6st.\\n\\nInitiiert der Unterst\u00fctzungspartner der Einheit\\noder ein Verb\u00fcndeter im Umkreis von 3 Feldern\\nder Einheit den Kampf, erh\u00e4lt dieser Verb\u00fcndete\\nnach dem Kampf eine weitere Aktion (wurde zur\\ngleichen Zeit ein weiterer Effekt durch eine F\u00e4-\\nhigkeit dieses Verb\u00fcndeten aktiviert, der ihm eine\\nweitere Aktion gew\u00e4hrt, wie etwa Wirbelwind,\\nwird dieser Effekt als nicht ausgel\u00f6st gewertet;\\nwurde zur gleichen Zeit ein weiterer Effekt an-\\nderweitig aktiviert, der diesem Verb\u00fcndeten eine\\nweitere Aktion gew\u00e4hrt, wird dieser Effekt als\\nausgel\u00f6st gewertet; 1-mal pro Zug; \"im Umkreis\\nvon 3 Feldern\" wird basierend auf der Position\\nder Einheit nach dem Ausl\u00f6sen jeglicher posi-\\ntionsver\u00e4ndernder F\u00e4higkeitseffekte nach dem\\nKampf berechnet)."
 	},
 	{
+		"key": "MSID_H_\u7279\u88fd\u30d0\u30fc\u30d9\u30ad\u30e5\u30fc_SKWINFO",
+		"value": "\u3010Kr\u00e4ftiger Folgeangriff 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1006b_summer",
+		"value": "L\u00f6st umgehend nach dem Standard-Folgeangriff\\nder Einheit einen zus\u00e4tzl. Folgeangriff aus und\\ndie Einheit f\u00fcgt zus\u00e4tzl. Schaden in H\u00f6he von\\n100 % ihres normalen Angriffsschadens zu.\\n(Kann die Einheit keinen Folgeangriff ausf\u00fchren,\\nwird dieser Effekt ausgel\u00f6st, wenn der Standard-\\nFolgeangr. ausgel\u00f6st werden w\u00fcrde. Dieser Effekt\\nwird als Folgeangr. gewertet, wodurch Effekte\\nwie \"der Schaden wird um X % verringert\" weiter-\\nhin gelten. Effekte, die Folgeangr. verhindern\\noder \"Einh. greift 2-mal an\" gew\u00e4hren, haben\\njedoch keine Wirkung. Bei mehreren \u00e4hnlichen\\nEffekten wird nur der h\u00f6chste angewandt.)"
+	},
+	{
 		"key": "MSID_H_\u30d3\u30fc\u30c1\u30d1\u30e9\u30bd\u30eb",
 		"value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\\n\\nZu Beginn der Spieler- oder Gegnerphase er-\\nhalten die Einheit und Verb\u00fcndete im Umkreis\\nvon 2 Feldern der Einheit\u3010Vorsorge-Puls\u3011,\\n\u3010Angr.-Befreiung\u3011und\u3010Ver.-Befreiung\u3011f\u00fcr\\n1 Zug.\\n\\nDie Einheit erh\u00e4lt Angr./Ver./Res. +16, sie f\u00fcgt\\n+25 Schaden zu (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung), der Schaden durch gegne-\\nrische Angriffe wird um 15 verringert (einschlie\u00df-\\nlich Spezialangriffe mit Fl\u00e4chenwirkung; au\u00dfer\\nSpezialangriffe mit Fl\u00e4chenwirkung von R\u00f8kkr),\\nder Schaden durch gegnerische Spezialangriffe\\nwird erneut um 15 verringert (einschlie\u00dflich Spe-\\nzialangriffe mit Fl\u00e4chenwirkung; au\u00dfer Spezial-\\nangriffe mit Fl\u00e4chenwirkung von R\u00f8kkr) und die\\nEinheit f\u00fchrt im Kampf einen garantierten Folge-\\nangriff aus. Ist zudem Ver. der Einheit > Ver. des\\nGegners oder ist die Anzahl an Verb\u00fcndeten\\ninnerhalb von 3 Spalten oder 3 Reihen um die\\nEinheit \u2265 2, greift die Einheit im Kampf 2-mal an.\\n\\n\u3010Vorsorge-Puls\u3011\\nDie Erholungszeit der Einheit wird vor ihrem\\nersten Angriff im Kampf um 1 beschleunigt.\\n\\n\u3010Angr.-Befreiung\u3011\\nGew\u00e4hrt im Kampf Bonus auf Angr. in H\u00f6he der\\nAnzahl an\u3010Auftrieb\u3011-Effekten, die auf die\\nEinheit wirken, ausgenommen Werteboni, +4\\n(max. 8).\\n\\n\u3010Ver.-Befreiung\u3011\\nGew\u00e4hrt im Kampf Bonus auf Ver. in H\u00f6he der\\nAnzahl an\u3010Auftrieb\u3011-Effekten, die auf die\\nEinheit wirken, ausgenommen Werteboni, +4\\n(max. 8).\\n\\n\u3010Auftrieb\u3011\\nAlle Effekte, die \"f\u00fcr 1 Zug\" oder \"nur in diesem\\nZug\" gelten. Beinhaltet Boni durch F\u00e4higkeiten\\nwie Sammeln/Verbessern und positive\\nStatuseffekte (zus\u00e4tzliche Bewegung oder\\nEffekte wie \"Dominanz\")."
 	},
@@ -580,12 +596,48 @@
 		"value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\\n\\nZu Beginn der Spieler- oder Gegnerphase er-\\nhalten die Einheit und Verb\u00fcndete im Umkreis\\nvon 2 Feldern der Einheit\u3010Vorsorge-Puls\u3011,\\n\u3010Angr.-Befreiung\u3011und\u3010Ver.-Befreiung\u3011f\u00fcr\\n1 Zug.\\n\\nDie Einheit erh\u00e4lt Angr./Ver./Res. +16, sie f\u00fcgt\\n+25 Schaden zu (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung), der Schaden durch gegne-\\nrische Angriffe wird um 15 verringert (einschlie\u00df-\\nlich Spezialangriffe mit Fl\u00e4chenwirkung; au\u00dfer\\nSpezialangriffe mit Fl\u00e4chenwirkung von R\u00f8kkr),\\nder Schaden durch gegnerische Spezialangriffe\\nwird erneut um 15 verringert (einschlie\u00dflich Spe-\\nzialangriffe mit Fl\u00e4chenwirkung; au\u00dfer Spezial-\\nangriffe mit Fl\u00e4chenwirkung von R\u00f8kkr) und die\\nEinheit f\u00fchrt im Kampf einen garantierten Folge-\\nangriff aus. Ist zudem Ver. der Einheit > Ver. des\\nGegners oder ist die Anzahl an Verb\u00fcndeten\\ninnerhalb von 3 Spalten oder 3 Reihen um die\\nEinheit \u2265 2, greift die Einheit im Kampf 2-mal an."
 	},
 	{
+		"key": "MSID_H_\u30d3\u30fc\u30c1\u30d1\u30e9\u30bd\u30eb_SKWINFO",
+		"value": "\u3010Vorsorge-Puls\u3011\\nMSKW_\u521d\u6483\u306e\u9f13\u52d5_Data_v1006b_summer\\n\u3010Angr.-Befreiung\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1006b_summer\\n\u3010Ver.-Befreiung\u3011\\nMSKW_\u5b88\u5099\u306e\u89e3\u653e_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1006b_summer_SKWINFO",
+		"value": "\u3010Auftrieb\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u89e3\u653e_Data_v1006b_summer_SKWINFO",
+		"value": "\u3010Auftrieb\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u521d\u6483\u306e\u9f13\u52d5_Data_v1006b_summer",
+		"value": "Die Erholungszeit der Einheit wird vor ihrem\\nersten Angriff im Kampf um 1 beschleunigt."
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1006b_summer",
+		"value": "Gew\u00e4hrt im Kampf Bonus auf Angr. in H\u00f6he der\\nAnzahl an\u3010Auftrieb\u3011-Effekten, die auf die\\nEinheit wirken, ausgenommen Werteboni, +4\\n(max. 8)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u89e3\u653e_Data_v1006b_summer",
+		"value": "Gew\u00e4hrt im Kampf Bonus auf Ver. in H\u00f6he der\\nAnzahl an\u3010Auftrieb\u3011-Effekten, die auf die\\nEinheit wirken, ausgenommen Werteboni, +4\\n(max. 8)."
+	},
+	{
 		"key": "MSID_H_\u5929\u306e\u9577\u59c9\u672b\u59b9\u306e\u796d\u5668",
 		"value": "$aHebt \"Effektiv gegen Flugeinheiten\"-Boni auf.\\nBeschleunigt Spezialangriffe (Erholungszeit -1).\\n\\nDie Einheit und Verb\u00fcndete innerhalb von 3 Rei-\\nhen oder 3 Spalten um die Einheit erhalten Angr./\\nGes./Ver./Res. +X (Einheit: X = 15; Verb\u00fcndete:\\nX = 5). Ist zudem Ges. der Einheit oder des Ver-\\nb\u00fcndeten > Ges. des Gegners, werden Effekte,\\ndie dem Gegner Folgeangriffe garantieren oder\\nFolgeangriffe der Einheit oder des Verb\u00fcndeten\\nverhindern, im Kampf aufgehoben.\\n\\nF\u00fcr die Einheit und Verb\u00fcndete im Umkreis von\\n3 Feldern der Einheit gilt: Die Einheit oder der\\nVerb\u00fcndete \u00fcberleben einen ansonsten t\u00f6dlichen\\nAngriff mit 1 KP, wenn die KP der Einheit oder\\ndes Verb\u00fcndeten > 1 sind, nach dem Kampf wer-\\nden bei der Einheit oder dem Verb\u00fcndeten 40 KP\\nwiederhergestellt und die Einheit oder der Ver-\\nb\u00fcndete erhalten Angr./Ges.\u3010Gro\u00dfes Talent\u3011+10\\n(Einheit: die obigen Effekte k\u00f6nnen erst nach\\n2 Z\u00fcgen erneut ausgel\u00f6st werden; Verb\u00fcndete:\\ndie obigen Effekte werden nur 1-mal pro Karte\\nbeim Team des Spielers ausgel\u00f6st; nicht mit\\nEffekten kombinierbar, die nicht als Effekte eines\\nSpezialangriffs z\u00e4hlen und der Einheit erm\u00f6gli-\\nchen, einen ansonsten t\u00f6dlichen Angriff mit 1 KP\\nzu \u00fcberleben; wird ein vergleichbarer Effekt akti-\\nviert, dann wird dieser Effekt ebenfalls ausgel\u00f6st).\\n\\nDie Einheit f\u00fcgt +25 Schaden zu (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung), der Scha-\\nden durch gegnerische Angriffe wird um Y ver-\\nringert (ausgenommen Spezialangriffe mit Fl\u00e4-\\nchenwirkung), der Schaden durch gegnerische\\nSpezialangriffe wird erneut um Y verringert (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung;\\nhat die Einheit einen Waffen-Dreieck-Nachteil,\\ngilt: Y = 20 % ihres Ges.-Werts, ansonsten gilt:\\nY = 50 % ihres Ges.-Werts) und Effekte, die der\\nEinheit \"Erholungszeit wird um X zur\u00fcckgesetzt\"\\nzuf\u00fcgen, werden im Kampf aufgehoben.\\n\\nDie Einheit kann den folgenden\u3010Stil\u3011verwenden:\\n\u2015\u2015\u2015\u2015\u2015\u2015 Stil: Waffen-Dreieck - Rot \u2015\u2015\u2015\u2015\u2015\u2015\\nBei der Bestimmung der Waffen-Dreieck-Zuge-\\nh\u00f6rigkeit wird die Farbe der Einheit als rot ge-\\nwertet (hat keinen Einfluss auf Effekte, die ba-\\nsierend auf Farben ausgel\u00f6st werden, wie etwa\\n\"im Kampf gegen einen roten Gegner\"). Dieser\\nStil kann nur 1-mal pro Zug angewendet werden.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n(Diese F\u00e4higkeit gew\u00e4hrt max.\\n\u3010Gro\u00dfes Talent\u3011+10.)\\n\\n\u3010Gro\u00dfes Talent\u3011\\nWendet den Effekt von Gro\u00dfes Talent (+X) auf\\nbestimmte Statuswerte an (bis zum Ende des\\nKampfes; der max. Wert von X wird durch die\\nStatuswert-Obergrenze von 99 bestimmt; jeder\\nStatuswert wird einzeln berechnet und kann\\nden H\u00f6chstwert der jeweiligen F\u00e4higkeit nicht\\n\u00fcberschreiten; Werteerh\u00f6hungen werden nicht\\nals Bonuseffekte behandelt).\\n\\n\u3010Stil\u3011\\nWechsle den Stil, indem du unten auf dem Bild-\\nschirm auf das Stil-Symbol tippst.\\n\\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\\nAktion ausf\u00fchrt. Es ist nicht m\u00f6glich, einen Stil\\nzu verwenden, wenn die Einheit \u00fcber \"Kombi\"\\nentsandt wird oder wenn die Einheit \u00fcber meh-\\nrere F\u00e4higkeiten verf\u00fcgt, die einen Stil haben."
 	},
 	{
 		"key": "MSID_H_\u5929\u306e\u9577\u59c9\u672b\u59b9\u306e\u796d\u5668_NOSKW",
 		"value": "$aHebt \"Effektiv gegen Flugeinheiten\"-Boni auf.\\nBeschleunigt Spezialangriffe (Erholungszeit -1).\\n\\nDie Einheit und Verb\u00fcndete innerhalb von 3 Rei-\\nhen oder 3 Spalten um die Einheit erhalten Angr./\\nGes./Ver./Res. +X (Einheit: X = 15; Verb\u00fcndete:\\nX = 5). Ist zudem Ges. der Einheit oder des Ver-\\nb\u00fcndeten > Ges. des Gegners, werden Effekte,\\ndie dem Gegner Folgeangriffe garantieren oder\\nFolgeangriffe der Einheit oder des Verb\u00fcndeten\\nverhindern, im Kampf aufgehoben.\\n\\nF\u00fcr die Einheit und Verb\u00fcndete im Umkreis von\\n3 Feldern der Einheit gilt: Die Einheit oder der\\nVerb\u00fcndete \u00fcberleben einen ansonsten t\u00f6dlichen\\nAngriff mit 1 KP, wenn die KP der Einheit oder\\ndes Verb\u00fcndeten > 1 sind, nach dem Kampf wer-\\nden bei der Einheit oder dem Verb\u00fcndeten 40 KP\\nwiederhergestellt und die Einheit oder der Ver-\\nb\u00fcndete erhalten Angr./Ges.\u3010Gro\u00dfes Talent\u3011+10\\n(Einheit: die obigen Effekte k\u00f6nnen erst nach\\n2 Z\u00fcgen erneut ausgel\u00f6st werden; Verb\u00fcndete:\\ndie obigen Effekte werden nur 1-mal pro Karte\\nbeim Team des Spielers ausgel\u00f6st; nicht mit\\nEffekten kombinierbar, die nicht als Effekte eines\\nSpezialangriffs z\u00e4hlen und der Einheit erm\u00f6gli-\\nchen, einen ansonsten t\u00f6dlichen Angriff mit 1 KP\\nzu \u00fcberleben; wird ein vergleichbarer Effekt akti-\\nviert, dann wird dieser Effekt ebenfalls ausgel\u00f6st).\\n\\nDie Einheit f\u00fcgt +25 Schaden zu (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung), der Scha-\\nden durch gegnerische Angriffe wird um Y ver-\\nringert (ausgenommen Spezialangriffe mit Fl\u00e4-\\nchenwirkung), der Schaden durch gegnerische\\nSpezialangriffe wird erneut um Y verringert (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung;\\nhat die Einheit einen Waffen-Dreieck-Nachteil,\\ngilt: Y = 20 % ihres Ges.-Werts, ansonsten gilt:\\nY = 50 % ihres Ges.-Werts) und Effekte, die der\\nEinheit \"Erholungszeit wird um X zur\u00fcckgesetzt\"\\nzuf\u00fcgen, werden im Kampf aufgehoben.\\n\\nDie Einheit kann den folgenden\u3010Stil\u3011verwenden:\\n\u2015\u2015\u2015\u2015\u2015\u2015 Stil: Waffen-Dreieck - Rot \u2015\u2015\u2015\u2015\u2015\u2015\\nBei der Bestimmung der Waffen-Dreieck-Zuge-\\nh\u00f6rigkeit wird die Farbe der Einheit als rot ge-\\nwertet (hat keinen Einfluss auf Effekte, die ba-\\nsierend auf Farben ausgel\u00f6st werden, wie etwa\\n\"im Kampf gegen einen roten Gegner\"). Dieser\\nStil kann nur 1-mal pro Zug angewendet werden.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n(Diese F\u00e4higkeit gew\u00e4hrt max.\\n\u3010Gro\u00dfes Talent\u3011+10.)"
+	},
+	{
+		"key": "MSID_H_\u5929\u306e\u9577\u59c9\u672b\u59b9\u306e\u796d\u5668_SKWINFO",
+		"value": "\u3010Gro\u00dfes Talent\u3011\\nMSKW_\u5927\u5668_Data_v1006b_summer\\n\u3010Stil\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1006b_summer",
+		"value": "Wendet den Effekt von Gro\u00dfes Talent (+X) auf\\nbestimmte Statuswerte an (bis zum Ende des\\nKampfes; der max. Wert von X wird durch die\\nStatuswert-Obergrenze von 99 bestimmt; jeder\\nStatuswert wird einzeln berechnet und kann\\nden H\u00f6chstwert der jeweiligen F\u00e4higkeit nicht\\n\u00fcberschreiten; Werteerh\u00f6hungen werden nicht\\nals Bonuseffekte behandelt)."
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1006b_summer",
+		"value": "Wechsle den Stil, indem du unten auf dem Bild-\\nschirm auf das Stil-Symbol tippst.\\n\\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\\nAktion ausf\u00fchrt. Es ist nicht m\u00f6glich, einen Stil\\nzu verwenden, wenn die Einheit \u00fcber \"Kombi\"\\nentsandt wird oder wenn die Einheit \u00fcber meh-\\nrere F\u00e4higkeiten verf\u00fcgt, die einen Stil haben."
 	},
 	{
 		"key": "MSID_H_\u9b54\u5668\u30fb\u5929\u5973\u306e\u65e5\u5098",
@@ -604,6 +656,22 @@
 		"value": "$aGew\u00e4hrt\u30102. Schritt (Entf.; Max. \uff13, min. \uff11)\u3011.\\n\\nGegner mit der geringsten Entfernung sowie\\nGegner im Umkreis von 2 Feldern dieser Geg-\\nner erleiden zu Beginn des Zuges und nach der\\nAktion der Einheit (wird 2. Schritt ausgel\u00f6st, nach\\n2. Schritt)\u3010Dreiecksadept\u3011und\u3010Schutzlos\u3011bis\\nnach ihren n\u00e4chsten Aktionen.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +9 sowie\\nzus\u00e4tzlich Angr./Ges./Ver./Res. +X (X = h\u00f6chster\\nBonus auf den jeweiligen Wert des Ziels oder von\\nGegnern im Umkreis von 2 Feldern des Ziels; je-\\nder Wertebonus wird einzeln berechnet), die Ein-\\nheit f\u00fcgt +7 Schaden zu (ausgenommen Spezial-\\nangriffe mit Fl\u00e4chenwirkung) und der Schaden\\ndurch gegnerische Angriffe wird im Kampf um 7\\nverringert (ausgenommen Spezialangriffe mit\\nFl\u00e4chenwirkung). Wirkt zudem\u3010Schutzlos\u3011auf\\nden Gegner oder hat die Einheit einen Waffen-\\nDreieck-Vorteil, greift die Einheit 2-mal an."
 	},
 	{
+		"key": "MSID_H_\u771f\u5929\u306b\u4ee3\u308f\u308a\u3066_SKWINFO",
+		"value": "\u30102. Schritt (Entf.; Max. \uff13, min. \uff11)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1006b_summer\\n\u3010Dreiecksadept\u3011\\nMSKW_\u76f8\u6027\u6fc0\u5316_Data_v1006b_summer\\n\u3010Schutzlos\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1006b_summer",
+		"value": "Nach einem Angriff, einer Beistehf\u00e4higkeit oder\\nnach der Zerst\u00f6rung eines Objektes kann sich\\ndie Einheit X Felder weit bewegen (X = Anzahl\\nan Feldern zwischen Anfangs- und Endposition\\nder Einheit vor ihrer Aktion; max. \uff13,\\nmin. \uff11; hat sich die Einheit mit\\neiner Bewegungsf\u00e4higkeit teleportiert, kann\\nsie sich \uff11 Feld(er) weit bewegen)."
+	},
+	{
+		"key": "MSKW_\u76f8\u6027\u6fc0\u5316_Data_v1006b_summer",
+		"value": "Hat die Einheit einen Waffen-Dreieck-Vorteil,\\nerh\u00e4lt sie Angr. +20 % bis nach ihrer n\u00e4chsten\\nAktion; hat die Einheit einen Waffen-Dreieck-\\nNachteil, erleidet sie Angr. -20 % bis nach\\nihrer n\u00e4chsten Aktion."
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1006b_summer",
+		"value": "Gegnerische Angriffe f\u00fcgen +10 Schaden zu."
+	},
+	{
 		"key": "MSID_H_\u653b\u5b88\u306e\u770b\u7834\u30fb\u4fef\u77b0",
 		"value": "Zu Beginn des Kampfes erleiden Gegner auf\\nder Karte, deren Res. < Res. der Einheit ist,\\nAngr./Ver. -5, ihre Boni auf Angr./Ver. werden\\naufgehoben und sie erleiden im Kampf +10\\nSchaden (ausgenommen Spezialangriffe mit\\nFl\u00e4chenwirkung).\\n\\nDer Gegner erleidet Angr./Ver. -4 und die Ein-\\nheit f\u00fcgt im Kampf +8 Schaden zu (ausgenom-\\nmen Spezialangriffe mit Fl\u00e4chenwirkung)."
 	},
@@ -616,12 +684,24 @@
 		"value": "$aGew\u00e4hrt der Einheit zu Beginn des Zuges Angr./\\nGes.\u3010Gro\u00dfes Talent\u3011+1.\\n\\nHat die Einheit angegriffen, erh\u00e4lt sie nach dem\\nKampf Angr./Ges.\u3010Gro\u00dfes Talent\u3011+4.\\n\\nDer Gegner erleidet Ges./Ver. -4, die Wertever-\\nringerungen der Einheit auf Angr./Ges. werden\\naufgehoben, sie f\u00fcgt zus\u00e4tzlichen Schaden in\\nH\u00f6he von 20 % ihres Ges.-Werts zu (ausgenom-\\nmen Spezialangriffe mit Fl\u00e4chenwirkung), der\\nSchaden durch gegnerische Angriffe wird um\\n20 % des Ges.-Werts der Einheit verringert (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung),\\nEffekte, die der Einheit \"Erholungszeit wird um X\\nzur\u00fcckgesetzt\" zuf\u00fcgen, werden aufgehoben und\\ndie Erholungszeit der Einheit wird vor ihrem ers-\\nten Angriff im Kampf um 1 beschleunigt.\\n\\n(Diese F\u00e4higkeit gew\u00e4hrt max.\\n\u3010Gro\u00dfes Talent\u3011+20.)"
 	},
 	{
+		"key": "MSID_H_\u653b\u901f\u5438\u53ce\u30fb\u521d\u6483\u9f13\u52d5_SKWINFO",
+		"value": "\u3010Gro\u00dfes Talent\u3011\\nMSKW_\u5927\u5668_Data_v1006b_summer"
+	},
+	{
 		"key": "MSID_H_\u771f\u30fb\u771f\u5b9f\u306e\u5f01\u8b77\u8005",
 		"value": "$aBeim Verteidigen in \u00c4therraubz\u00fcgen wird nach\\ndem Kampf im Falle der Einheit oder der Verb\u00fcn-\\ndeten auf der Karte das Objekt Schutzzaun (A)\\ndes Gegners zerst\u00f6rt (wird auch dann ausgel\u00f6st,\\nwenn die Einheit oder der Verb\u00fcndete im Kampf\\nbesiegt wird).\\n\\nInitiiert der Gegner den Kampf, gilt f\u00fcr Verb\u00fcn-\\ndete innerhalb von 3 Reihen oder 3 Spalten um\\ndie Einheit Folgendes: Sind die KP des Verb\u00fcn-\\ndeten > 1, \u00fcberlebt er einen ansonsten t\u00f6dlichen\\nAngriff mit 1 KP (1-mal pro Zug; nicht mit Effek-\\nten kombinierbar, die nicht als Effekte eines Spe-\\nzialangriffs z\u00e4hlen und der Einheit erm\u00f6glichen,\\neinen ansonsten t\u00f6dlichen Angriff mit 1 KP zu\\n\u00fcberleben; wird ein vergleichbarer Effekt akti-\\nviert, dann wird dieser Effekt ebenfalls ausgel\u00f6st).\\n\\nBei der Einheit und bei Verb\u00fcndeten innerhalb\\nvon 3 Reihen oder 3 Spalten um die Einheit wer-\\nden, sobald der Kampf beginnt, 40 % der max. KP\\nwiederhergestellt (wird nach Effekten ausgel\u00f6st,\\ndie Schaden zuf\u00fcgen, sobald der Kampf beginnt;\\nbei mehreren \u00e4hnlichen Effekten wird nur der\\nh\u00f6chste angewandt), sie erhalten Angr./Ges./\\nVer./Res. +5, der Schaden durch gegnerische\\nAngriffe wird um 7 verringert (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung) und der\\nEffekt von\u3010Tiefe Wunden\u3011wird im Kampf um\\n50 % reduziert.\\n\\nDie Werteverringerungen der Einheit werden\\naufgehoben, sie f\u00fcgt +X x5 Schaden zu (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung)\\nund die Erholungszeit der Einheit wird vor ihrem\\nersten Angriff im Kampf um X beschleunigt\\n(X = Anzahl an Verb\u00fcndeten innerhalb von 3\\nReihen oder 3 Spalten um die Einheit; max. 3).\\nSind zudem die KP der Einheit > 1, \u00fcberlebt sie\\neinen ansonsten t\u00f6dlichen Angriff mit 1 KP (ein-\\nmal pro Kampf; nicht mit Effekten kombinierbar,\\ndie nicht als Effekte eines Spezialangriffs z\u00e4hlen\\nund der Einheit erm\u00f6glichen, einen ansonsten\\nt\u00f6dlichen Angriff mit 1 KP zu \u00fcberleben).\\n\\n\u3010Tiefe Wunden\u3011\\nDie KP der Einheit k\u00f6nnen bis nach ihrer\\nn\u00e4chsten Aktion nicht geheilt werden."
 	},
 	{
 		"key": "MSID_H_\u771f\u30fb\u771f\u5b9f\u306e\u5f01\u8b77\u8005_NOSKW",
 		"value": "$aBeim Verteidigen in \u00c4therraubz\u00fcgen wird nach\\ndem Kampf im Falle der Einheit oder der Verb\u00fcn-\\ndeten auf der Karte das Objekt Schutzzaun (A)\\ndes Gegners zerst\u00f6rt (wird auch dann ausgel\u00f6st,\\nwenn die Einheit oder der Verb\u00fcndete im Kampf\\nbesiegt wird).\\n\\nInitiiert der Gegner den Kampf, gilt f\u00fcr Verb\u00fcn-\\ndete innerhalb von 3 Reihen oder 3 Spalten um\\ndie Einheit Folgendes: Sind die KP des Verb\u00fcn-\\ndeten > 1, \u00fcberlebt er einen ansonsten t\u00f6dlichen\\nAngriff mit 1 KP (1-mal pro Zug; nicht mit Effek-\\nten kombinierbar, die nicht als Effekte eines Spe-\\nzialangriffs z\u00e4hlen und der Einheit erm\u00f6glichen,\\neinen ansonsten t\u00f6dlichen Angriff mit 1 KP zu\\n\u00fcberleben; wird ein vergleichbarer Effekt akti-\\nviert, dann wird dieser Effekt ebenfalls ausgel\u00f6st).\\n\\nBei der Einheit und bei Verb\u00fcndeten innerhalb\\nvon 3 Reihen oder 3 Spalten um die Einheit wer-\\nden, sobald der Kampf beginnt, 40 % der max. KP\\nwiederhergestellt (wird nach Effekten ausgel\u00f6st,\\ndie Schaden zuf\u00fcgen, sobald der Kampf beginnt;\\nbei mehreren \u00e4hnlichen Effekten wird nur der\\nh\u00f6chste angewandt), sie erhalten Angr./Ges./\\nVer./Res. +5, der Schaden durch gegnerische\\nAngriffe wird um 7 verringert (ausgenommen\\nSpezialangriffe mit Fl\u00e4chenwirkung) und der\\nEffekt von\u3010Tiefe Wunden\u3011wird im Kampf um\\n50 % reduziert.\\n\\nDie Werteverringerungen der Einheit werden\\naufgehoben, sie f\u00fcgt +X x5 Schaden zu (aus-\\ngenommen Spezialangriffe mit Fl\u00e4chenwirkung)\\nund die Erholungszeit der Einheit wird vor ihrem\\nersten Angriff im Kampf um X beschleunigt\\n(X = Anzahl an Verb\u00fcndeten innerhalb von 3\\nReihen oder 3 Spalten um die Einheit; max. 3).\\nSind zudem die KP der Einheit > 1, \u00fcberlebt sie\\neinen ansonsten t\u00f6dlichen Angriff mit 1 KP (ein-\\nmal pro Kampf; nicht mit Effekten kombinierbar,\\ndie nicht als Effekte eines Spezialangriffs z\u00e4hlen\\nund der Einheit erm\u00f6glichen, einen ansonsten\\nt\u00f6dlichen Angriff mit 1 KP zu \u00fcberleben)."
+	},
+	{
+		"key": "MSID_H_\u771f\u30fb\u771f\u5b9f\u306e\u5f01\u8b77\u8005_SKWINFO",
+		"value": "\u3010Tiefe Wunden\u3011\\nMSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1006b_summer",
+		"value": "Die KP der Einheit k\u00f6nnen bis nach ihrer\\nn\u00e4chsten Aktion nicht geheilt werden."
 	},
 	{
 		"key": "MSID_H_\u771f\u3042\u306a\u305f\u306e\u30b7\u30e3\u30ed\u30f3",
@@ -632,12 +712,40 @@
 		"value": "$aDie Einheit erh\u00e4lt zu Beginn des Zuges \"Einheit\\nkann sich 1 zus\u00e4tzliches Feld bewegen\" (nur in\\ndiesem Zug, nicht kombinierbar) und die Einheit\\nund Verb\u00fcndete im Umkreis von 3 Feldern der\\nEinheit erhalten Angr./Ges.\u3010Gro\u00dfes Talent\u3011+3.\\n\\nZu Beginn der Spieler- oder Gegnerphase erhal-\\nten die Einheit und Verb\u00fcndete im Umkreis von\\n3 Feldern der Einheit\u3010Empathie\u3011und\\n\u3010Ausweichen\u3011f\u00fcr 1 Zug.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +5, sie\\nf\u00fcgt zus\u00e4tzlichen Schaden in H\u00f6he der Summe\\naus Angr./Ges.\u3010Gro\u00dfes Talent\u3011zu (ausgenom-\\nmen Spezialangriffe mit Fl\u00e4chenwirkung), der\\nSchaden durch gegnerische Angriffe wird im\\nKampf um 7 verringert (ausgenommen Spezialan-\\ngriffe mit Fl\u00e4chenwirkung) und nach dem Kampf\\nwerden bei der Einheit 7 KP wiederhergestellt.\\n\\nInitiiert nach der Aktion der Einheit der Unterst\u00fct-\\nzungspartner oder ein Verb\u00fcndeter im Umkreis\\nvon 3 Feldern der Einheit den Kampf, erh\u00e4lt die\\nEinheit nach dem Kampf des Verb\u00fcndeten eine\\nweitere Aktion. Wurde 2. Schritt bereits ausge-\\nl\u00f6st, wird es erneut gew\u00e4hrt (1-mal pro Zug; wur-\\nde zeitgleich ein weiterer Effekt ausgel\u00f6st, wel-\\ncher der Einheit eine weitere Aktion gew\u00e4hrt, gilt\\ndieser Effekt ebenfalls als ausgel\u00f6st; \"im Umkreis\\nvon 3 Feldern\" wird basierend auf der Position\\nder Einheit nach dem Ausl\u00f6sen jeglicher posi-\\ntionsver\u00e4ndernder F\u00e4higkeitseffekte nach dem\\nKampf berechnet).\\n\\n(Diese F\u00e4higkeit gew\u00e4hrt der Einheit max.\\n\u3010Gro\u00dfes Talent\u3011+20 und Verb\u00fcndeten max.\\n\u3010Gro\u00dfes Talent\u3011+9.)"
 	},
 	{
+		"key": "MSID_H_\u771f\u3042\u306a\u305f\u306e\u30b7\u30e3\u30ed\u30f3_SKWINFO",
+		"value": "\u3010Gro\u00dfes Talent\u3011\\nMSKW_\u5927\u5668_Data_v1006b_summer\\n\u3010Empathie\u3011\\nMSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1006b_summer\\n\u3010Ausweichen\u3011\\nMSKW_\u56de\u907f_\u77ed_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1006b_summer",
+		"value": "Die Einheit erh\u00e4lt im Kampf Angr./Ges./Ver./\\nRes + X (X = Anzahl an verschiedenen Arten\\nvon Auftrieb-Effekten, ausgenommen Werte-\\nboni, und Strafe-Effekten, ausgenommen Wer-\\nteverringerungen, die auf das Team des Spielers\\nund das gegnerische Team wirken; max. 7)."
+	},
+	{
+		"key": "MSKW_\u56de\u907f_\u77ed_Data_v1006b_summer",
+		"value": "Ist Ges. der Einheit h\u00f6her als Ges. des Gegners,\\nwird der erlittene Schaden durch Angriffe im\\nKampf und Spezialangriffe mit Fl\u00e4chenwirkung\\n(au\u00dfer Spezialangriffe mit Fl\u00e4chenwirkung von\\nR\u00f8kkr) um X % verringert (X = Wertunter-\\nschied x 4, max. 40)."
+	},
+	{
 		"key": "MSID_H_\u6bd4\u7ffc\u30d0\u30eb\u30c9\u30eb2",
 		"value": "$aDie Einheit und Verb\u00fcndete im Umkreis von 3\\nFeldern der Einheit erhalten\u3010Raubl\u00f6sen\u3011und\\n\u3010Bindung l\u00f6sen\u3011f\u00fcr 1 Zug.\\n\\nVerf\u00fcgt die Einheit \u00fcber ihre charakterspezifische\\nWaffenf\u00e4higkeit, werden die folgenden Waffen-\\neffekte, die schon ausgel\u00f6st wurden, erneut ge-\\nw\u00e4hrt: Effekte der Einheit, die erst nach 2 Z\u00fcgen\\nerneut ausgel\u00f6st werden k\u00f6nnen und Effekte f\u00fcr\\nVerb\u00fcndete, die nur 1-mal pro Karte beim Team\\ndes Spielers ausgel\u00f6st werden.\\n\\n\u3010Raubl\u00f6sen\u3011\\nDie Einheit erh\u00e4lt im Kampf Angr./Ges./Ver./\\nRes. +4.\\n\\nL\u00f6st ein Gegner durch F\u00e4higkeiten wie Essenz-\\nraub die Effekte \"erh\u00e4lt die\u3010Auftrieb\u3011-Effekte,\\ndie auf den Gegner wirken\" und \"s\u00e4mtliche auf\\nden Gegner wirkenden\u3010Auftrieb\u3011-Effekte wer-\\nden aufgehoben\" im Kampf gegen eine Einheit\\naus, bei der dieser Status aktiv ist, werden diese\\nEffekte bei der Einheit und anderen Zielen verhin-\\ndert und jegliche\u3010Auftrieb\u3011-Effekte, die auf die-\\nsen Gegner wirken, werden aufgehoben (ausge-\\nnommen\u3010Auftrieb\u3011-Effekte, die zur gleichen Zeit\\ngew\u00e4hrt wurden).\\n\\n\u3010Bindung l\u00f6sen\u3011\\nHat die Einheit einen Waffen-Dreieck-Nachteil,\\nwird beim Gegner der Waffen-Dreieck-Vorteil\\nf\u00fcr 1 Zug ins Gegenteil umgekehrt.\\n\\n\u3010Auftrieb\u3011\\nAlle Effekte, die \"f\u00fcr 1 Zug\" oder \"nur in diesem\\nZug\" gelten. Beinhaltet Boni durch F\u00e4higkeiten\\nwie Sammeln/Verbessern und positive\\nStatuseffekte (zus\u00e4tzliche Bewegung oder\\nEffekte wie \"Dominanz\")."
 	},
 	{
 		"key": "MSID_H_\u6bd4\u7ffc\u30d0\u30eb\u30c9\u30eb2_NOSKW",
 		"value": "$aDie Einheit und Verb\u00fcndete im Umkreis von 3\\nFeldern der Einheit erhalten\u3010Raubl\u00f6sen\u3011und\\n\u3010Bindung l\u00f6sen\u3011f\u00fcr 1 Zug.\\n\\nVerf\u00fcgt die Einheit \u00fcber ihre charakterspezifische\\nWaffenf\u00e4higkeit, werden die folgenden Waffen-\\neffekte, die schon ausgel\u00f6st wurden, erneut ge-\\nw\u00e4hrt: Effekte der Einheit, die erst nach 2 Z\u00fcgen\\nerneut ausgel\u00f6st werden k\u00f6nnen und Effekte f\u00fcr\\nVerb\u00fcndete, die nur 1-mal pro Karte beim Team\\ndes Spielers ausgel\u00f6st werden."
+	},
+	{
+		"key": "MSID_H_\u6bd4\u7ffc\u30d0\u30eb\u30c9\u30eb2_SKWINFO",
+		"value": "\u3010Raubl\u00f6sen\u3011\\nMSKW_\u72b6\u614b\u596a\u53d6\u7121\u52b9_Data_v1006b_summer\\n\u3010Bindung l\u00f6sen\u3011\\nMSKW_\u76f8\u6027\u76f8\u6bba_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u72b6\u614b\u596a\u53d6\u7121\u52b9_Data_v1006b_summer_SKWINFO",
+		"value": "\u3010Auftrieb\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1006b_summer"
+	},
+	{
+		"key": "MSKW_\u72b6\u614b\u596a\u53d6\u7121\u52b9_Data_v1006b_summer",
+		"value": "Die Einheit erh\u00e4lt im Kampf Angr./Ges./Ver./\\nRes. +4.\\n\\nL\u00f6st ein Gegner durch F\u00e4higkeiten wie Essenz-\\nraub die Effekte \"erh\u00e4lt die\u3010Auftrieb\u3011-Effekte,\\ndie auf den Gegner wirken\" und \"s\u00e4mtliche auf\\nden Gegner wirkenden\u3010Auftrieb\u3011-Effekte wer-\\nden aufgehoben\" im Kampf gegen eine Einheit\\naus, bei der dieser Status aktiv ist, werden diese\\nEffekte bei der Einheit und anderen Zielen verhin-\\ndert und jegliche\u3010Auftrieb\u3011-Effekte, die auf die-\\nsen Gegner wirken, werden aufgehoben (ausge-\\nnommen\u3010Auftrieb\u3011-Effekte, die zur gleichen Zeit\\ngew\u00e4hrt wurden)."
+	},
+	{
+		"key": "MSKW_\u76f8\u6027\u76f8\u6bba_Data_v1006b_summer",
+		"value": "Hat die Einheit einen Waffen-Dreieck-Nachteil,\\nwird beim Gegner der Waffen-Dreieck-Vorteil\\nf\u00fcr 1 Zug ins Gegenteil umgekehrt."
 	},
 	{
 		"key": "MID_CHAPTER_TITLE_CX124",

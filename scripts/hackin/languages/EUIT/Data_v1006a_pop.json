@@ -748,6 +748,22 @@
 		"value": "$aConferisce Att/Vel +6,\u3010Slealt\u00e0\u3011e \"contatore -1\\na ogni attacco durante lo scontro (non cumulabile;\\nsi applica solo il valore pi\u00f9 alto)\" e\u3010Mobilit\u00e0 (\uff11)\u3011\\nall'unit\u00e0 e agli alleati entro 2 spazi dall'unit\u00e0 per\\n1 turno all'inizio della fase del giocatore o di\\nquella nemica.\\n\\nConferisce Att/Vel/Dif/Res +5 all'unit\u00e0 e riduce\\ndi 7 il danno da attacchi del nemico durante\\nlo scontro (escluse le abilit\u00e0 speciali con area\\nd'effetto). Inoltre, se l'unit\u00e0 pu\u00f2 eseguire\\nun attacco doppio riducendo di 10 la differenza\\ndi Vel necessaria all'unit\u00e0 per eseguirlo (esclusi\\nquelli garantiti o annullati),\\nattiva\u3010Doppio potente 100%\u3011durante lo scontro."
 	},
 	{
+		"key": "MSID_H_\u7d76\u708e\u30e0\u30b9\u30da\u30ebR_SKWINFO",
+		"value": "\u3010Slealt\u00e0\u3011\\nMSKW_\u5f37\u5316\u30c0\u30e1\u30fc\u30b8\uff0b_\u77ed_Data_v1006a_pop\\n\u3010Mobilit\u00e0 (\uff11)\u3011\\nMSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff11_Data_v1006a_pop\\n\u3010Doppio potente 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1006a_pop"
+	},
+	{
+		"key": "MSKW_\u5f37\u5316\u30c0\u30e1\u30fc\u30b8\uff0b_\u77ed_Data_v1006a_pop",
+		"value": "L'unit\u00e0 infligge danni aggiuntivi pari alla somma\\ndei bonus dell'unit\u00e0."
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff11_Data_v1006a_pop",
+		"value": "Dopo un attacco, un'abilit\u00e0 di aiuto o\\nla distruzione di una struttura, l'unit\u00e0 pu\u00f2\\nspostarsi di \uff11 spazio/i.\\n\\n(Una volta per turno e non cumulabile.\\nSi applica solo il valore pi\u00f9 alto.)"
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1006a_pop",
+		"value": "Attiva un attacco doppio aggiuntivo subito\\ndopo l'attacco doppio dell'unit\u00e0 e infligge\\ndanni aggiuntivi pari al 100% del danno inflitto\\ndall'attacco dell'unit\u00e0 (se l'unit\u00e0 non pu\u00f2\\neseguire un attacco doppio, questo effetto\\nsi attiva quando l'attacco doppio avrebbe\\navuto luogo; questo effetto viene considerato\\nun attacco doppio, quindi si applicano gli effetti\\ncome \"riduce di X% i danni\", ma non gli effetti\\nche impediscono gli attacchi doppi o gli effetti\\n\"esegue due attacchi\"; non cumulabile;\\nsi applica solo il valore pi\u00f9 alto)."
+	},
+	{
 		"key": "MSID_H_\u6d99\u76ee\u306e\u901f\u5c04\u5f13R",
 		"value": "Conferisce Att/Vel/Dif/Res +10 all'unit\u00e0, l'unit\u00e0\\ninfligge +20 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto) e riduce del 50%\\nla percentuale delle abilit\u00e0 non speciali del\\nnemico con \"riduce di X% i danni\" durante\\nlo scontro (escluse le abilit\u00e0 speciali con\\narea d'effetto)."
 	},
@@ -760,12 +776,36 @@
 		"value": "$aConferisce\u3010Ruba essenza\u3011, \"i bonus del nemico\\nsono annullati durante lo scontro\" e \"riduce del\\n50% la percentuale delle abilit\u00e0 non speciali del\\nnemico con 'riduce di X% i danni' durante\\nlo scontro (escluse le abilit\u00e0 speciali con area\\nd'effetto)\" all'unit\u00e0 e a un certo bersaglio alleato\\nper 1 turno all'inizio della fase del giocatore o di\\nquella nemica. (Se l'alleato sostenuto \u00e8 nella\\nsquadra del giocatore, il bersaglio sar\u00e0 qualsiasi\\nalleato sostenuto; altrimenti, sar\u00e0 quello con\\nla Res pi\u00f9 alta all'inizio dello scontro, esclusa\\nl'unit\u00e0; con \"all'inizio dello scontro\" si escludono\\ngli aumenti alla Res conferiti dopo che l'alleato\\n\u00e8 stato schierato, come effetti leggendari, mitici,\\neroi bonus, Grande talento ecc.)\\n\\nInfligge Att/Res -6 al nemico, l'unit\u00e0 infligge\\n+20 di danno (escluse le abilit\u00e0 speciali con\\narea d'effetto) e riduce di 7 il danno da\\nattacchi del nemico durante lo scontro\\n(escluse le abilit\u00e0 speciali con area d'effetto)."
 	},
 	{
+		"key": "MSID_H_\u88ab\u9020\u30d5\u30a3\u30f3\u30d6\u30ebR_SKWINFO",
+		"value": "\u3010Ruba essenza\u3011\\nMSKW_\u30a8\u30fc\u30ae\u30eb\u596a\u53d6_\u77ed_Data_v1006a_pop"
+	},
+	{
+		"key": "MSKW_\u30a8\u30fc\u30ae\u30eb\u596a\u53d6_\u77ed_Data_v1006a_pop",
+		"value": "Se l'unit\u00e0 ha attaccato, conferisce i bonus\\nattivi sul bersaglio e sui nemici entro 2 spazi\\ndal bersaglio all'unit\u00e0 e agli alleati con Ruba\\nessenza e annulla i bonus attivi sul bersaglio\\ne sui nemici entro 2 spazi dal bersaglio dopo\\nlo scontro (tranne i bonus conferiti allo stesso\\ntempo). Se il nemico \u00e8 stato sconfitto durante\\nlo scontro, ripristina 10 PS all'unit\u00e0 e agli alleati\\ncon l'effetto Ruba essenza dopo lo scontro."
+	},
+	{
 		"key": "MSID_H_\u77e5\u7684\u8208\u5473\u306e\u624b\u8a18R",
 		"value": "$aInfligge\u3010Fragilit\u00e0\u3011,\u3010Frena Vel\u3011e\u3010Frena Res\u3011\\nai nemici pi\u00f9 vicini e ai nemici entro 2 spazi da\\nquei nemici durante le loro prossime azioni\\nall'inizio del turno e dopo l'azione dell'unit\u00e0 (se\\nMobilit\u00e0 si attiva, dopo Mobilit\u00e0).\\n\\nConferisce Att/Vel/Dif/Res +5 all'unit\u00e0, riduce\\ndi 7 il danno da attacchi del nemico (escluse\\nle abilit\u00e0 speciali con area d'effetto) e annulla\\ngli effetti che garantiscono attacchi doppi al\\nnemico e quelli che impediscono attacchi\\ndoppi all'unit\u00e0 durante lo scontro.\\n\\n\u3010Fragilit\u00e0\u3011\\nGli attacchi del nemico infliggono +10 danni.\\n\\n\u3010Frena Vel\u3011\\nLa Vel dell'unit\u00e0 diminuisce durante lo scontro\\ndi un valore pari al numero di Penalit\u00e0 attive\\nsull'unit\u00e0 pi\u00f9 4, escluse le penalit\u00e0 ai parametri\\n(massimo 8).\\n\\n\u3010Frena Res\u3011\\nLa Res dell'unit\u00e0 diminuisce durante lo scontro\\ndi un valore pari al numero di penalit\u00e0 attive\\nsull'unit\u00e0 pi\u00f9 4, escluse le penalit\u00e0 ai parametri\\n(massimo 8)."
 	},
 	{
 		"key": "MSID_H_\u77e5\u7684\u8208\u5473\u306e\u624b\u8a18R_NOSKW",
 		"value": "$aInfligge\u3010Fragilit\u00e0\u3011,\u3010Frena Vel\u3011e\u3010Frena Res\u3011\\nai nemici pi\u00f9 vicini e ai nemici entro 2 spazi da\\nquei nemici durante le loro prossime azioni\\nall'inizio del turno e dopo l'azione dell'unit\u00e0 (se\\nMobilit\u00e0 si attiva, dopo Mobilit\u00e0).\\n\\nConferisce Att/Vel/Dif/Res +5 all'unit\u00e0, riduce\\ndi 7 il danno da attacchi del nemico (escluse\\nle abilit\u00e0 speciali con area d'effetto) e annulla\\ngli effetti che garantiscono attacchi doppi al\\nnemico e quelli che impediscono attacchi\\ndoppi all'unit\u00e0 durante lo scontro."
+	},
+	{
+		"key": "MSID_H_\u77e5\u7684\u8208\u5473\u306e\u624b\u8a18R_SKWINFO",
+		"value": "\u3010Fragilit\u00e0\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1006a_pop\\n\u3010Frena Vel\u3011\\nMSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1006a_pop\\n\u3010Frena Res\u3011\\nMSKW_\u9b54\u9632\u306e\u67b7_\u77ed_Data_v1006a_pop"
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1006a_pop",
+		"value": "Gli attacchi del nemico infliggono +10 danni."
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1006a_pop",
+		"value": "La Vel dell'unit\u00e0 diminuisce durante lo scontro\\ndi un valore pari al numero di Penalit\u00e0 attive\\nsull'unit\u00e0 pi\u00f9 4, escluse le penalit\u00e0 ai parametri\\n(massimo 8)."
+	},
+	{
+		"key": "MSKW_\u9b54\u9632\u306e\u67b7_\u77ed_Data_v1006a_pop",
+		"value": "La Res dell'unit\u00e0 diminuisce durante lo scontro\\ndi un valore pari al numero di penalit\u00e0 attive\\nsull'unit\u00e0 pi\u00f9 4, escluse le penalit\u00e0 ai parametri\\n(massimo 8)."
 	},
 	{
 		"key": "MSID_H_\u7adc\u6c37\u30d5\u30a1\u30eb\u30b7\u30aa\u30f3",
@@ -776,6 +816,18 @@
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1). Efficace contro i draghi.\\n\\nSe l'unit\u00e0 usa un'abilit\u00e0 Sprone o di aiuto al\\nmovimento, conferisce un'ulteriore azione\\nall'unit\u00e0 (una volta per turno; se viene attivato\\nun altro effetto che concede un'ulteriore azione\\nall'unit\u00e0 allo stesso tempo, anche questo effetto\\nsi considera come attivato).\\n\\nSe l'unit\u00e0 usa un'abilit\u00e0 Sprone o di aiuto al\\nmovimento su un alleato o viceversa,\\ninfligge Att/Vel/Dif -7,\u3010Sabotaggio\u3011\\ne\u3010Discordia\u3011ai nemici pi\u00f9 vicini all'unit\u00e0 e\\nall'alleato dopo lo spostamento e ai nemici\\nentro 2 spazi da quei nemici durante le loro\\nprossime azioni.\\n\\nConferisce Att/Vel/Dif/Res +15 all'unit\u00e0, i bonus\\ndel nemico sono annullati, l'unit\u00e0 infligge +25\\ndi danno (escluse le abilit\u00e0 speciali con area\\nd'effetto), riduce di 15 il danno da attacchi del\\nnemico (escluse le abilit\u00e0 speciali con area\\nd'effetto) e riduce ulteriormente di 15 il danno\\nda abilit\u00e0 speciali del nemico durante lo scontro\\n(escluse le abilit\u00e0 speciali con area d'effetto).\\nInoltre, se l'unit\u00e0 pu\u00f2 eseguire un attacco doppio\\nriducendo di 10 la differenza di Vel necessaria\\nall'unit\u00e0 per eseguirlo (esclusi quelli garantiti o\\nannullati), attiva\u3010Doppio potente 100%\u3011\\ndurante lo scontro."
 	},
 	{
+		"key": "MSID_H_\u7adc\u6c37\u30d5\u30a1\u30eb\u30b7\u30aa\u30f3_SKWINFO",
+		"value": "\u3010Sabotaggio\u3011\\nMSKW_\u6df7\u4e71_\u77ed_Data_v1006a_pop\\n\u3010Discordia\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1006a_pop\\n\u3010Doppio potente 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1006a_pop"
+	},
+	{
+		"key": "MSKW_\u6df7\u4e71_\u77ed_Data_v1006a_pop",
+		"value": "Att/Vel/Dif/Res dell'unit\u00e0 diminuiscono durante\\nlo scontro di un valore pari alla pi\u00f9 alta tra\\nle penalit\u00e0 attive su ognuno di quei parametri\\ndell'unit\u00e0 e degli alleati entro 2 spazi dall'unit\u00e0.\\nOgni parametro \u00e8 calcolato singolarmente."
+	},
+	{
+		"key": "MSKW_\u4e0d\u548c_\u77ed_Data_v1006a_pop",
+		"value": "Infligge Att/Vel/Dif/Res -X all'unit\u00e0 durante\\nlo scontro (il valore di X \u00e8 pari a 2 pi\u00f9 il numero\\ndi alleati entro 2 spazi dall'unit\u00e0; massimo 5)."
+	},
+	{
 		"key": "MSID_H_\u708e\u306e\u6551\u4e16\u306e\u65a7",
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1). Annulla i bonus derivanti\\ndall'effetto \"efficace contro le unit\u00e0 volanti\".\\n\\nConferisce \"l'unit\u00e0 ha 1 spazio di movimento\\nextra\" all'unit\u00e0 all'inizio del turno (solo per\\n1 turno e non cumulabile) e se\u3010Stallo\u3011\u00e8 attivo\\nsull'unit\u00e0 dopo l'attivazione di abilit\u00e0 all'inizio\\ndel turno, annulla l'effetto \"l'unit\u00e0 ha 1 spazio\\ndi movimento extra\" di quest'abilit\u00e0.\\n\\nConferisce\u3010Vera carica\u3011,\u3010Vera ispirazione\u3011\\ne\u3010Nega Panico\u3011e Vel/Dif +6 all'unit\u00e0 e agli\\nalleati entro 2 spazi dall'unit\u00e0 per 1 turno\\nall'inizio della fase del giocatore o di\\nquella nemica.\\n\\nSe l'unit\u00e0 o gli alleati entro 2 spazi dall'unit\u00e0\\nhanno bonus ad Att/Vel/Dif/Res dopo\\nl'attivazione di abilit\u00e0 all'inizio del turno o, se\\nin difesa in Blitz eterei, all'inizio del turno 1\\nnella fase nemica dopo l'attivazione di abilit\u00e0\\nall'inizio del turno, conferisce un ulteriore +3 a\\nognuno di quei parametri dell'unit\u00e0 e di quegli\\nalleati per 1 turno (ogni parametro \u00e8 calcolato\\nsingolarmente; massimo 10).\\n\\nConferisce Att/Vel/Dif/Res +15, l'unit\u00e0 infligge\\n+25 di danno (escluse le abilit\u00e0 speciali con\\narea d'effetto), riduce di 15 il danno da attacchi\\ndel nemico (escluse le abilit\u00e0 speciali con area\\nd'effetto), riduce ulteriormente di 15 il danno\\nda abilit\u00e0 speciali del nemico (escluse le abilit\u00e0\\nspeciali con area d'effetto) e riduce del 50%\\nla percentuale delle abilit\u00e0 non speciali del\\nnemico con \"riduce di X% i danni\" durante\\nlo scontro (escluse le abilit\u00e0 speciali con\\narea d'effetto).\\n\\n\u3010Stallo\u3011\\nSe l'unit\u00e0 ha \"l'unit\u00e0 ha 1 spazio di movimento\\nextra,\" quell'effetto diventa \"pu\u00f2 muoversi solo\\ndi 1 spazio\".\\n\\n\u3010Vera carica\u3011\\nL'unit\u00e0 pu\u00f2 muoversi fino a 3 spazi nei punti\\ncardinali senza subire gli effetti di ostruzione\\nal movimento dalle abilit\u00e0. (Non pu\u00f2 passare su\\nnemici o terreni che bloccano il movimento.\\nIl movimento conferito \u00e8 considerato come\\nun movimento di trasferimento.)\\n\\n\u3010Vera ispirazione\u3011\\nAtt/Vel/Dif/Res aumentano durante lo scontro\\ndi un valore pari al numero di spazi tra\\nla posizione di partenza e quella di arrivo\\ndi chi ha attaccato per primo moltiplicato\\nper 2 (massimo 8).\\n\\n\u3010Nega Panico\u3011\\nSe l'unit\u00e0 subisce Panico (i bonus diventano\\npenalit\u00e0), annulla l'effetto \"i bonus del bersaglio\\ndiventano penalit\u00e0\" per 1 turno."
 	},
@@ -784,12 +836,48 @@
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1). Annulla i bonus derivanti\\ndall'effetto \"efficace contro le unit\u00e0 volanti\".\\n\\nConferisce \"l'unit\u00e0 ha 1 spazio di movimento\\nextra\" all'unit\u00e0 all'inizio del turno (solo per\\n1 turno e non cumulabile) e se\u3010Stallo\u3011\u00e8 attivo\\nsull'unit\u00e0 dopo l'attivazione di abilit\u00e0 all'inizio\\ndel turno, annulla l'effetto \"l'unit\u00e0 ha 1 spazio\\ndi movimento extra\" di quest'abilit\u00e0.\\n\\nConferisce\u3010Vera carica\u3011,\u3010Vera ispirazione\u3011\\ne\u3010Nega Panico\u3011e Vel/Dif +6 all'unit\u00e0 e agli\\nalleati entro 2 spazi dall'unit\u00e0 per 1 turno\\nall'inizio della fase del giocatore o di\\nquella nemica.\\n\\nSe l'unit\u00e0 o gli alleati entro 2 spazi dall'unit\u00e0\\nhanno bonus ad Att/Vel/Dif/Res dopo\\nl'attivazione di abilit\u00e0 all'inizio del turno o, se\\nin difesa in Blitz eterei, all'inizio del turno 1\\nnella fase nemica dopo l'attivazione di abilit\u00e0\\nall'inizio del turno, conferisce un ulteriore +3 a\\nognuno di quei parametri dell'unit\u00e0 e di quegli\\nalleati per 1 turno (ogni parametro \u00e8 calcolato\\nsingolarmente; massimo 10).\\n\\nConferisce Att/Vel/Dif/Res +15, l'unit\u00e0 infligge\\n+25 di danno (escluse le abilit\u00e0 speciali con\\narea d'effetto), riduce di 15 il danno da attacchi\\ndel nemico (escluse le abilit\u00e0 speciali con area\\nd'effetto), riduce ulteriormente di 15 il danno\\nda abilit\u00e0 speciali del nemico (escluse le abilit\u00e0\\nspeciali con area d'effetto) e riduce del 50%\\nla percentuale delle abilit\u00e0 non speciali del\\nnemico con \"riduce di X% i danni\" durante\\nlo scontro (escluse le abilit\u00e0 speciali con\\narea d'effetto)."
 	},
 	{
+		"key": "MSID_H_\u708e\u306e\u6551\u4e16\u306e\u65a7_SKWINFO",
+		"value": "\u3010Stallo\u3011\\nMSKW_\u7a7a\u8ee2_\u77ed_Data_v1006a_pop\\n\u3010Vera carica\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1006a_pop\\n\u3010Vera ispirazione\u3011\\nMSKW_\u771f\u596e\u6fc0_Data_v1006a_pop\\n\u3010Nega Panico\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u30d1\u30cb\u30c3\u30af_\u88dc\u8db3\u77ed_Data_v1006a_pop"
+	},
+	{
+		"key": "MSKW_\u7a7a\u8ee2_\u77ed_Data_v1006a_pop",
+		"value": "Se l'unit\u00e0 ha \"l'unit\u00e0 ha 1 spazio di movimento\\nextra,\" quell'effetto diventa \"pu\u00f2 muoversi solo\\ndi 1 spazio\"."
+	},
+	{
+		"key": "MSKW_\u771f\u7a81\u6483_Data_v1006a_pop",
+		"value": "L'unit\u00e0 pu\u00f2 muoversi fino a 3 spazi nei punti\\ncardinali senza subire gli effetti di ostruzione\\nal movimento dalle abilit\u00e0. (Non pu\u00f2 passare su\\nnemici o terreni che bloccano il movimento.\\nIl movimento conferito \u00e8 considerato come\\nun movimento di trasferimento.)"
+	},
+	{
+		"key": "MSKW_\u771f\u596e\u6fc0_Data_v1006a_pop",
+		"value": "Att/Vel/Dif/Res aumentano durante lo scontro\\ndi un valore pari al numero di spazi tra\\nla posizione di partenza e quella di arrivo\\ndi chi ha attaccato per primo moltiplicato\\nper 2 (massimo 8)."
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u30d1\u30cb\u30c3\u30af_\u88dc\u8db3\u77ed_Data_v1006a_pop",
+		"value": "Se l'unit\u00e0 subisce Panico (i bonus diventano\\npenalit\u00e0), annulla l'effetto \"i bonus del bersaglio\\ndiventano penalit\u00e0\" per 1 turno."
+	},
+	{
 		"key": "MSID_H_\u6681\u6697\u306e\u5149",
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1). Efficace contro le unit\u00e0\\ncorazzate e a cavallo.\\n\\nL'unit\u00e0 pu\u00f2 spostarsi attraverso gli spazi del\\nnemico. L'unit\u00e0 pu\u00f2 spostarsi in uno spazio\\nentro 2 spazi da un alleato che si trova entro\\n2 spazi dall'unit\u00e0.\\n\\nConferisce\u3010Doppio potente\u3011all'unit\u00e0 e agli\\nalleati entro 2 spazi dall'unit\u00e0 per 1 turno\\nall'inizio della fase del giocatore o di quella\\nnemica.\\n\\nDopo l'attivazione di effetti all'inizio del turno\\ndurante la fase del giocatore e quella nemica\\n(tranne che in Duelli Evocat.), trasforma\\nle penalit\u00e0 dell'unit\u00e0 e degli alleati entro 2 spazi\\ndall'unit\u00e0 in bonus e neutralizza due penalit\u00e0\\nsull'unit\u00e0 e quegli alleati (tranne le penalit\u00e0\\nattive allo stesso tempo; neutralizza le prime\\npenalit\u00e0 idonee dell'elenco di effetti attivi\\nsull'unit\u00e0 o sugli alleati).\\n\\nConferisce Att/Vel/Dif/Res +15 all'unit\u00e0, l'unit\u00e0\\ninfligge +25 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto) e riduce di 15 il danno da\\nattacchi del nemico durante lo scontro (escluse\\nle abilit\u00e0 speciali con area d'effetto) e il nemico\\nnon pu\u00f2 eseguire un attacco doppio.\\n\\n\u3010Doppio potente\u3011\\nSe l'unit\u00e0 pu\u00f2 eseguire un attacco doppio\\nriducendo di 25 la differenza di Vel necessaria\\nall'unit\u00e0 per eseguirlo (esclusi quelli garantiti o\\nannullati), attiva\u3010Doppio potente X%\u3011durante\\nlo scontro (se l'unit\u00e0 non pu\u00f2 eseguire\\nun attacco doppio e attaccare due volte,\\nil valore di X \u00e8 pari a 80; altrimenti, \u00e8 pari\\na 40).\\n\\n\u3010Doppio potente X%\u3011\\nAttiva un attacco doppio aggiuntivo subito\\ndopo l'attacco doppio dell'unit\u00e0 e infligge\\ndanni aggiuntivi pari all'X% del danno inflitto\\ndall'attacco dell'unit\u00e0 (se l'unit\u00e0 non pu\u00f2\\neseguire un attacco doppio, questo effetto\\nsi attiva quando l'attacco doppio avrebbe\\navuto luogo; questo effetto viene considerato\\nun attacco doppio, quindi si applicano gli effetti\\ncome \"riduce di X% i danni\", ma non gli effetti\\nche impediscono gli attacchi doppi o gli effetti\\n\"esegue due attacchi\"; non cumulabile;\\nsi applica solo il valore pi\u00f9 alto)."
 	},
 	{
 		"key": "MSID_H_\u6681\u6697\u306e\u5149_NOSKW",
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1). Efficace contro le unit\u00e0\\ncorazzate e a cavallo.\\n\\nL'unit\u00e0 pu\u00f2 spostarsi attraverso gli spazi del\\nnemico. L'unit\u00e0 pu\u00f2 spostarsi in uno spazio\\nentro 2 spazi da un alleato che si trova entro\\n2 spazi dall'unit\u00e0.\\n\\nConferisce\u3010Doppio potente\u3011all'unit\u00e0 e agli\\nalleati entro 2 spazi dall'unit\u00e0 per 1 turno\\nall'inizio della fase del giocatore o di quella\\nnemica.\\n\\nDopo l'attivazione di effetti all'inizio del turno\\ndurante la fase del giocatore e quella nemica\\n(tranne che in Duelli Evocat.), trasforma\\nle penalit\u00e0 dell'unit\u00e0 e degli alleati entro 2 spazi\\ndall'unit\u00e0 in bonus e neutralizza due penalit\u00e0\\nsull'unit\u00e0 e quegli alleati (tranne le penalit\u00e0\\nattive allo stesso tempo; neutralizza le prime\\npenalit\u00e0 idonee dell'elenco di effetti attivi\\nsull'unit\u00e0 o sugli alleati).\\n\\nConferisce Att/Vel/Dif/Res +15 all'unit\u00e0, l'unit\u00e0\\ninfligge +25 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto) e riduce di 15 il danno da\\nattacchi del nemico durante lo scontro (escluse\\nle abilit\u00e0 speciali con area d'effetto) e il nemico\\nnon pu\u00f2 eseguire un attacco doppio."
+	},
+	{
+		"key": "MSID_H_\u6681\u6697\u306e\u5149_SKWINFO",
+		"value": "\u3010Doppio potente\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483_Data_v1006a_pop"
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483_Data_v1006a_pop_SKWINFO",
+		"value": "\u3010Doppio potente X%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u25cb\uff05_Data_v1006a_pop"
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483_Data_v1006a_pop",
+		"value": "Se l'unit\u00e0 pu\u00f2 eseguire un attacco doppio\\nriducendo di 25 la differenza di Vel necessaria\\nall'unit\u00e0 per eseguirlo (esclusi quelli garantiti o\\nannullati), attiva\u3010Doppio potente X%\u3011durante\\nlo scontro (se l'unit\u00e0 non pu\u00f2 eseguire\\nun attacco doppio e attaccare due volte,\\nil valore di X \u00e8 pari a 80; altrimenti, \u00e8 pari\\na 40)."
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u25cb\uff05_Data_v1006a_pop",
+		"value": "Attiva un attacco doppio aggiuntivo subito\\ndopo l'attacco doppio dell'unit\u00e0 e infligge\\ndanni aggiuntivi pari all'X% del danno inflitto\\ndall'attacco dell'unit\u00e0 (se l'unit\u00e0 non pu\u00f2\\neseguire un attacco doppio, questo effetto\\nsi attiva quando l'attacco doppio avrebbe\\navuto luogo; questo effetto viene considerato\\nun attacco doppio, quindi si applicano gli effetti\\ncome \"riduce di X% i danni\", ma non gli effetti\\nche impediscono gli attacchi doppi o gli effetti\\n\"esegue due attacchi\"; non cumulabile;\\nsi applica solo il valore pi\u00f9 alto)."
 	},
 	{
 		"key": "MSID_H_\u4e16\u754c\u86c7\u306e\u795e\u7259",
@@ -808,12 +896,40 @@
 		"value": "$aConferisce\u3010Battito iniziale\u3011,\u3010Liberazione Att\u3011\\ne\u3010Liberazione Vel\u3011all'unit\u00e0 e agli alleati entro\\n2 spazi dall'unit\u00e0 per 1 turno all'inizio della fase\\ndel giocatore o di quella nemica.\\n\\nConferisce Att/Vel/Dif/Res +9 all'unit\u00e0, l'unit\u00e0\\ninfligge +7 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto), riduce di 7 il danno da\\nattacchi del nemico (escluse le abilit\u00e0 speciali\\ncon area d'effetto) e annulla gli effetti che\\nconferiscono \"contatore -X\" al nemico o che\\ninfliggono \"contatore +X\" all'unit\u00e0.\\n\\nL'unit\u00e0 pu\u00f2 usare il seguente\u3010Stile\u3011:\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015 Stile Arco benedetto \u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nL'unit\u00e0 pu\u00f2 attaccare da qualunque distanza\\ni nemici entro 5 spazi dall'unit\u00e0 e in un'area di 3\\nrighe o 3 colonne con al centro l'unit\u00e0.\\n\\nSe una delle seguenti condizioni si verifica,\\nl'unit\u00e0 subisce un contrattacco: il nemico \u00e8\\ncorazzato, il nemico pu\u00f2 contrattaccare da\\nqualsiasi distanza o il nemico ha Rgg pari alla\\ndistanza tra l'unit\u00e0 e il nemico.\\n\\nL'unit\u00e0 non pu\u00f2 spostarsi o attaccare strutture,\\ngli effetti sul movimento dopo lo scontro non si\\nverificano, le abilit\u00e0 speciali con area d'effetto\\ndell'unit\u00e0 non si attivano e il movimento restante\\nconferito da Mobilit\u00e0 viene considerato pari a 0.\\nIl Rgg degli effetti delle abilit\u00e0 viene considerato\\npari a 1. Questo Stile pu\u00f2 essere usato una sola\\nvolta per turno.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
 	},
 	{
+		"key": "MSID_H_\u8056\u306a\u308b\u5f13_SKWINFO",
+		"value": "\u3010Battito iniziale\u3011\\nMSKW_\u958b\u95e2\u306e\u9f13\u52d5_\u88dc\u8db3\u77ed_Data_v1006a_pop\\n\u3010Liberazione Att\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1006a_pop\\n\u3010Liberazione Vel\u3011\\nMSKW_\u901f\u3055\u306e\u89e3\u653e_\u77ed_Data_v1006a_pop\\n\u3010Stile\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1006a_pop"
+	},
+	{
+		"key": "MSKW_\u958b\u95e2\u306e\u9f13\u52d5_\u88dc\u8db3\u77ed_Data_v1006a_pop",
+		"value": "Se l'attacco dell'unit\u00e0 pu\u00f2 attivare la sua abilit\u00e0\\nspeciale, conferisce contatore -X prima del\\nprimo attacco dell'unit\u00e0 durante lo scontro\\n(il valore di X \u00e8 pari al numero di penalit\u00e0 attive\\nsul nemico, escluse le penalit\u00e0 ai parametri;\\nmassimo 2).\\n(Per 1 turno.)"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1006a_pop",
+		"value": "L'Att aumenta durante lo scontro di un valore\\npari al numero di bonus attivi sull'unit\u00e0,\\nesclusi i bonus ai parametri, +4 (massimo 8)."
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u89e3\u653e_\u77ed_Data_v1006a_pop",
+		"value": "La Vel aumenta durante lo scontro di un valore\\npari al numero di bonus attivi sull'unit\u00e0,\\nesclusi i bonus ai parametri, +4 (massimo 8)."
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1006a_pop",
+		"value": "Cambia Stile usando il pulsante Stile in basso\\nsullo schermo.\\n\\nLo Stile di un'unit\u00e0 si attiva solo quando questa\\nagisce. L'uso di Stile viene disattivato quando\\nl'unit\u00e0 viene schierata usando l'abilit\u00e0 Duo o\\nquando \u00e8 dotata di molteplici abilit\u00e0 con\\nuno Stile."
+	},
+	{
 		"key": "MSID_H_\u653b\u6483\u9b54\u9632\u306e\u9818\u7a7a",
 		"value": "$aPermette l'uso di\u3010Mobilit\u00e0 (\uff12)\u3011.\\n\\nSe l'unit\u00e0 attacca per prima o si trova entro 3\\nspazi da un alleato, conferisce Att/Res +10\\nall'unit\u00e0 e l'unit\u00e0 infligge +X di danno durante\\nlo scontro (escluse le abilit\u00e0 speciali con area\\nd'effetto; se su uno spazio entro 2 spazi\\ndall'unit\u00e0 o dal nemico \u00e8 applicato l'effetto Vena\\ndiv., \u00e8 un terreno difensivo, o costituisce\\nun terreno impervio o impraticabile per le unit\u00e0\\neccetto quelle volanti, il valore di X \u00e8 pari a 12;\\naltrimenti, \u00e8 pari a 7) e ripristina 7 PS all'unit\u00e0\\ndopo lo scontro.\\n\\n\u3010Mobilit\u00e0 (\uff12)\u3011\\nDopo un attacco, un'abilit\u00e0 di aiuto o\\nla distruzione di una struttura, l'unit\u00e0\\npu\u00f2 spostarsi di \uff12 spazio/i.\\n\\nL'unit\u00e0 si sposta in base al tipo di movimento.\\nUna volta per turno. Non pu\u00f2 attaccare n\u00e9\\naiutare. Non cumulabile; si applica solo il valore\\npi\u00f9 alto. Dopo lo spostamento, se un'abilit\u00e0 che\\nconferisce un'altra azione si dovesse attivare\\n(come Assalto impetuoso), Mobilit\u00e0 si attiver\u00e0\\ndopo l'azione conferita. Il movimento base\\ndell'unit\u00e0 non ha effetti su quello conferito.\\nNon pu\u00f2 trasferirsi (usando abilit\u00e0 come Ali di\\npiet\u00e0) a una distanza superiore al movimento\\nconcesso normalmente da Mobilit\u00e0."
 	},
 	{
 		"key": "MSID_H_\u653b\u6483\u9b54\u9632\u306e\u9818\u7a7a_NOSKW",
 		"value": "$aPermette l'uso di\u3010Mobilit\u00e0 (\uff12)\u3011.\\n\\nSe l'unit\u00e0 attacca per prima o si trova entro 3\\nspazi da un alleato, conferisce Att/Res +10\\nall'unit\u00e0 e l'unit\u00e0 infligge +X di danno durante\\nlo scontro (escluse le abilit\u00e0 speciali con area\\nd'effetto; se su uno spazio entro 2 spazi\\ndall'unit\u00e0 o dal nemico \u00e8 applicato l'effetto Vena\\ndiv., \u00e8 un terreno difensivo, o costituisce\\nun terreno impervio o impraticabile per le unit\u00e0\\neccetto quelle volanti, il valore di X \u00e8 pari a 12;\\naltrimenti, \u00e8 pari a 7) e ripristina 7 PS all'unit\u00e0\\ndopo lo scontro."
+	},
+	{
+		"key": "MSID_H_\u653b\u6483\u9b54\u9632\u306e\u9818\u7a7a_SKWINFO",
+		"value": "\u3010Mobilit\u00e0 (\uff12)\u3011\\nMSKW_\u518d\u79fb\u52d5_\uff12_Data_v1006a_pop"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5_\uff12_Data_v1006a_pop",
+		"value": "Dopo un attacco, un'abilit\u00e0 di aiuto o\\nla distruzione di una struttura, l'unit\u00e0\\npu\u00f2 spostarsi di \uff12 spazio/i.\\n\\nL'unit\u00e0 si sposta in base al tipo di movimento.\\nUna volta per turno. Non pu\u00f2 attaccare n\u00e9\\naiutare. Non cumulabile; si applica solo il valore\\npi\u00f9 alto. Dopo lo spostamento, se un'abilit\u00e0 che\\nconferisce un'altra azione si dovesse attivare\\n(come Assalto impetuoso), Mobilit\u00e0 si attiver\u00e0\\ndopo l'azione conferita. Il movimento base\\ndell'unit\u00e0 non ha effetti su quello conferito.\\nNon pu\u00f2 trasferirsi (usando abilit\u00e0 come Ali di\\npiet\u00e0) a una distanza superiore al movimento\\nconcesso normalmente da Mobilit\u00e0."
 	},
 	{
 		"key": "MSID_H_\u771f\u30e6\u30f3\u30cc\u306e\u56c1\u304d",
@@ -824,12 +940,28 @@
 		"value": "$aDisattiva le abilit\u00e0 del nemico che calcolano\\nil danno usando il valore pi\u00f9 basso tra Dif e Res\\ndel nemico (incluse le abilit\u00e0 speciali con area\\nd'effetto).\\n\\nSe uno o pi\u00f9 nemici hanno l'Att, la Vel, la Dif o\\nla Res maggiore nella propria squadra,\\ninfligge\u3010Faida\u3011e\u3010Sabotaggio\u3011a quei nemici\\ne infligge -7 al parametro corrispondente di quei\\nnemici e dei nemici entro 2 spazi da quei\\nnemici durante le loro prossime azioni all'inizio\\ndel turno e dopo l'azione dell'unit\u00e0 (se Mobilit\u00e0 si\\nattiva, dopo Mobilit\u00e0).\\n\\nInfligge Att/Vel/Res -5 al nemico, Vel/Res del\\nnemico diminuiscono di un valore pari al pi\u00f9 alto\\ntra il totale delle penalit\u00e0 attive sul bersaglio e\\nquelle attive sui nemici entro 2 spazi dal\\nbersaglio, riduce del 20% della Res dell'unit\u00e0\\nil danno da attacchi del nemico (escluse le abilit\u00e0\\nspeciali con area d'effetto) e riduce del 50%\\nla percentuale delle abilit\u00e0 non speciali del\\nnemico con \"riduce di X% i danni\" durante\\nlo scontro (escluse le abilit\u00e0 speciali con area\\nd'effetto). Inoltre, se l'unit\u00e0 ha pi\u00f9 di 1 PS,\\nsopravvive a un attacco letale e rimane con 1 PS\\n(una volta per scontro; non cumulabile con effetti\\ndi abilit\u00e0 non speciali che permettono all'unit\u00e0 di\\nsopravvivere a un attacco letale e rimanere con\\n1 PS)."
 	},
 	{
+		"key": "MSID_H_\u771f\u30e6\u30f3\u30cc\u306e\u56c1\u304d_SKWINFO",
+		"value": "\u3010Faida\u3011\\nMSKW_\u6697\u95d8_\u77ed_Data_v1006a_pop\\n\u3010Sabotaggio\u3011\\nMSKW_\u6df7\u4e71_\u77ed_Data_v1006a_pop"
+	},
+	{
+		"key": "MSKW_\u6697\u95d8_\u77ed_Data_v1006a_pop",
+		"value": "Disattiva le abilit\u00e0 di tutti gli alleati (escluse\\nquelle dell'unit\u00e0) durante lo scontro."
+	},
+	{
 		"key": "MSID_H_\u98db\u7adc\u78a7\u7a7a",
 		"value": "$aInfligge Att/Vel/Dif -4 al nemico, il nemico non\\npu\u00f2 effettuare un attacco doppio, l'unit\u00e0 infligge\\ndanni aggiuntivi pari al 20% della Vel o della Dif\\ndell'unit\u00e0 (il valore pi\u00f9 alto; escluse le abilit\u00e0\\nspeciali con area d'effetto) e riduce il danno da\\nattacchi del nemico di un valore pari al 20% della\\nVel o Dif dell'unit\u00e0 durante lo scontro (il valore\\npi\u00f9 alto; escluse le abilit\u00e0 speciali con area\\nd'effetto). Inoltre, se l'unit\u00e0 pu\u00f2 eseguire\\nun attacco doppio riducendo di 25 la differenza\\ndi Vel necessaria all'unit\u00e0 per eseguirlo\\n(esclusi quelli garantiti o annullati),\\nattiva\u3010Doppio potente X%\u3011durante lo scontro\\n(se l'unit\u00e0 non pu\u00f2 eseguire un attacco doppio e\\nattaccare due volte o se la somma di Vel e Dif\\ndell'unit\u00e0 \u00e8 superiore o uguale alla somma di Vel\\ne Dif -10 del nemico, esclusi gli effetti derivanti\\nda\u3010Fantasma\u3011, il valore di X \u00e8 pari a 100;\\naltrimenti, \u00e8 uguale a 50).\\n\\nSe la somma di Vel e Dif dell'unit\u00e0 \u00e8 uguale o\\nsuperiore alla somma di Vel e Dif -10 del nemico\\n(esclusi gli effetti derivanti da\u3010Fantasma\u3011)\\naumenta di 20 la differenza di Vel necessaria al\\nnemico per eseguire un attacco doppio durante\\nlo scontro.\\n\\n\u3010Doppio potente X%\u3011\\nAttiva un attacco doppio aggiuntivo subito\\ndopo l'attacco doppio dell'unit\u00e0 e infligge\\ndanni aggiuntivi pari all'X% del danno inflitto\\ndall'attacco dell'unit\u00e0 (se l'unit\u00e0 non pu\u00f2\\neseguire un attacco doppio, questo effetto\\nsi attiva quando l'attacco doppio avrebbe\\navuto luogo; questo effetto viene considerato\\nun attacco doppio, quindi si applicano gli effetti\\ncome \"riduce di X% i danni\", ma non gli effetti\\nche impediscono gli attacchi doppi o gli effetti\\n\"esegue due attacchi\"; non cumulabile;\\nsi applica solo il valore pi\u00f9 alto).\\n\\n\u3010Fantasma\u3011\\nQuando l'effetto di un'abilit\u00e0 compara\\ni parametri dell'unit\u00e0 con quelli di un'altra o del\\nnemico, durante l'analisi verr\u00e0 aggiunto +X ai\\nparametri reali dell'unit\u00e0."
 	},
 	{
 		"key": "MSID_H_\u98db\u7adc\u78a7\u7a7a_NOSKW",
 		"value": "$aInfligge Att/Vel/Dif -4 al nemico, il nemico non\\npu\u00f2 effettuare un attacco doppio, l'unit\u00e0 infligge\\ndanni aggiuntivi pari al 20% della Vel o della Dif\\ndell'unit\u00e0 (il valore pi\u00f9 alto; escluse le abilit\u00e0\\nspeciali con area d'effetto) e riduce il danno da\\nattacchi del nemico di un valore pari al 20% della\\nVel o Dif dell'unit\u00e0 durante lo scontro (il valore\\npi\u00f9 alto; escluse le abilit\u00e0 speciali con area\\nd'effetto). Inoltre, se l'unit\u00e0 pu\u00f2 eseguire\\nun attacco doppio riducendo di 25 la differenza\\ndi Vel necessaria all'unit\u00e0 per eseguirlo\\n(esclusi quelli garantiti o annullati),\\nattiva\u3010Doppio potente X%\u3011durante lo scontro\\n(se l'unit\u00e0 non pu\u00f2 eseguire un attacco doppio e\\nattaccare due volte o se la somma di Vel e Dif\\ndell'unit\u00e0 \u00e8 superiore o uguale alla somma di Vel\\ne Dif -10 del nemico, esclusi gli effetti derivanti\\nda\u3010Fantasma\u3011, il valore di X \u00e8 pari a 100;\\naltrimenti, \u00e8 uguale a 50).\\n\\nSe la somma di Vel e Dif dell'unit\u00e0 \u00e8 uguale o\\nsuperiore alla somma di Vel e Dif -10 del nemico\\n(esclusi gli effetti derivanti da\u3010Fantasma\u3011)\\naumenta di 20 la differenza di Vel necessaria al\\nnemico per eseguire un attacco doppio durante\\nlo scontro."
+	},
+	{
+		"key": "MSID_H_\u98db\u7adc\u78a7\u7a7a_SKWINFO",
+		"value": "\u3010Doppio potente X%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u25cb\uff05_Data_v1006a_pop\\n\u3010Fantasma\u3011\\nMSKW_\u865a\u52e2_Data_v1006a_pop"
+	},
+	{
+		"key": "MSKW_\u865a\u52e2_Data_v1006a_pop",
+		"value": "Quando l'effetto di un'abilit\u00e0 compara\\ni parametri dell'unit\u00e0 con quelli di un'altra o del\\nnemico, durante l'analisi verr\u00e0 aggiunto +X ai\\nparametri reali dell'unit\u00e0."
 	},
 	{
 		"key": "MSID_H_\u708e\u306e\u6c7a\u610f",
@@ -848,6 +980,14 @@
 		"value": "$aAnticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1).\\n\\nConferisce \"l'unit\u00e0 pu\u00f2 spostarsi in uno spazio\\nadiacente a un alleato che si trova entro 2 spazi\",\\ne\u3010Attacco a triangolo\u3011e\u3010Vera ispirazione\u3011\\nall'unit\u00e0 e agli alleati entro 2 spazi dall'unit\u00e0 per\\n1 turno all'inizio della fase del giocatore o di\\nquella nemica.\\n\\nConferisce Att/Vel +11 e Dif/Res +10 all'unit\u00e0 e\\nriduce di 15 il danno da attacchi del nemico\\ndurante lo scontro (escluse le abilit\u00e0 speciali con\\narea d'effetto)."
 	},
 	{
+		"key": "MSID_H_\u5e78\u305b\u306e\u9418\u306e\u65a7\u6539_SKWINFO",
+		"value": "\u3010Attacco a triangolo\u3011\\nMSKW_\u30c8\u30e9\u30a4\u30a2\u30f3\u30b0\u30eb\u30a2\u30bf\u30c3\u30af_Data_v1006a_pop\\n\u3010Vera ispirazione\u3011\\nMSKW_\u771f\u596e\u6fc0_Data_v1006a_pop"
+	},
+	{
+		"key": "MSKW_\u30c8\u30e9\u30a4\u30a2\u30f3\u30b0\u30eb\u30a2\u30bf\u30c3\u30af_Data_v1006a_pop",
+		"value": "Se l'unit\u00e0 attacca per prima e 2 o pi\u00f9 alleati\\n(unit\u00e0 esclusa) con Attacco a triangolo si trovano\\nentro 2 spazi dall'unit\u00e0, l'unit\u00e0 esegue due\\nattacchi (solo per 1 turno e non cumulabile)."
+	},
+	{
 		"key": "MSID_H_\u7d76\u708e\u30e0\u30b9\u30da\u30eb\u6539",
 		"value": "Anticipa l'attivazione dell'abilit\u00e0 speciale\\n(contatore -1). Efficace contro le unit\u00e0 volanti.\\n\\nConferisce Att/Vel +6 e Dif/Res +5 all'unit\u00e0,\\nconferisce Att/Vel/Dif/Res pari al 50% del pi\u00f9 alto\\ntra il totale dei bonus attivi sull'unit\u00e0, quelli attivi\\nsul nemico e quelli attivi sugli alleati in un'area di\\n3 righe o 3 colonne con al centro l'unit\u00e0, l'unit\u00e0\\ninfligge +20 di danno (escluse le abilit\u00e0 speciali\\ncon area d'effetto) e annulla gli effetti che\\ngarantiscono attacchi doppi al nemico e quelli che\\nimpediscono attacchi doppi all'unit\u00e0 durante\\nlo scontro."
 	},
@@ -860,12 +1000,32 @@
 		"value": "$aEfficace contro le unit\u00e0 volanti. Conferisce Vel +3.\\n\\nConferisce Att/Vel +6,\u3010Sensibilit\u00e0\u3011\\ne\u3010Nega att. doppi\u3011e\u3010Doppio battito\u3011\\nall'unit\u00e0 e all'alleato con la somma di Att+Vel\\nmaggiore per 1 turno (unit\u00e0 esclusa) all'inizio\\ndella fase del giocatore o di quella nemica.\\n\\nConferisce Att/Vel/Dif/Res +5 all'unit\u00e0, riduce di 7\\nil danno da attacchi del nemico (escluse le abilit\u00e0\\nspeciali con area d'effetto), annulla gli effetti che\\nconferiscono \"contatore +X\" all'unit\u00e0 e Att/Vel\\ndell'unit\u00e0 aumentano di un valore pari al pi\u00f9 alto\\ntra il totale dei bonus ad Att e Vel attivi sull'unit\u00e0\\ne sugli alleati entro 3 spazi dall'unit\u00e0 durante\\nlo scontro."
 	},
 	{
+		"key": "MSID_H_\u6d99\u76ee\u306e\u901f\u5c04\u5f13\u6539_SKWINFO",
+		"value": "\u3010Sensibilit\u00e0\u3011\\nMSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1006a_pop\\n\u3010Nega att. doppi\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u8ffd\u6483\u52b9\u679c_\u77ed_Data_v1006a_pop\\n\u3010Doppio battito\u3011\\nMSKW_\u8ffd\u6483\u306e\u9f13\u52d5_Data_v1006a_pop"
+	},
+	{
+		"key": "MSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1006a_pop",
+		"value": "Att/Vel/Dif/Res dell'unit\u00e0 aumentano di\\nun valore pari al numero di tipi di Bonus,\\nesclusi i bonus ai parametri, e di Penalit\u00e0,\\nescluse le penalit\u00e0 ai parametri, attivi sulla\\nsquadra del giocatore e del nemico durante\\nlo scontro (massimo 7)."
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u8ffd\u6483\u52b9\u679c_\u77ed_Data_v1006a_pop",
+		"value": "Se l'unit\u00e0 ha Vel superiore rispetto al nemico,\\nannulla gli effetti che garantiscono attacchi\\ndoppi al nemico e quelli che impediscono\\nattacchi doppi all'unit\u00e0 durante lo scontro."
+	},
+	{
+		"key": "MSKW_\u8ffd\u6483\u306e\u9f13\u52d5_Data_v1006a_pop",
+		"value": "Conferisce contatore -2 all'unit\u00e0 prima del suo\\nprimo attacco doppio durante lo scontro."
+	},
+	{
 		"key": "MSID_H_\u88ab\u9020\u30d5\u30a3\u30f3\u30d6\u30eb\u6539",
 		"value": "$aConferisce Att +3.\\n\\nInfligge Att/Res -8 al nemico durante lo scontro,\\nl'unit\u00e0 esegue un attacco doppio, il nemico non\\npu\u00f2 effettuare un attacco doppio e l'Att dell'unit\u00e0\\naumenta di un valore pari al pi\u00f9 alto tra il totale\\ndei bonus ad Att e Res attivi sugli alleati entro 3\\nspazi dall'unit\u00e0 durante lo scontro.\\n\\nSe l'unit\u00e0 si trova entro 3 spazi da un alleato e ha\\nattaccato, infligge 15 di danno all'alleato pi\u00f9\\nvicino dopo lo scontro.\\n\\nSe l'unit\u00e0 si trova entro 3 spazi da un alleato,\\nl'unit\u00e0 pu\u00f2 usare il seguente\u3010Stile\u3011:\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015 Stile tempesta \u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nL'unit\u00e0 pu\u00f2 attaccare da qualunque distanza\\ni nemici entro 5 spazi dall'unit\u00e0 e in un'area di 3\\nrighe o 3 colonne con al centro l'unit\u00e0. Se una\\ndelle seguenti condizioni si verifica, l'unit\u00e0\\nsubisce un contrattacco: il nemico \u00e8 corazzato e\\nha 2 di Rgg, il nemico pu\u00f2 contrattaccare da\\nqualsiasi distanza o il nemico ha Rgg pari alla\\ndistanza tra l'unit\u00e0 e il nemico.\\n\\nL'unit\u00e0 non pu\u00f2 spostarsi o attaccare strutture,\\ngli effetti sul movimento dopo lo scontro non si\\nverificano, le abilit\u00e0 speciali con area d'effetto\\ndell'unit\u00e0 non si attivano e il movimento restante\\nconferito da Mobilit\u00e0 viene considerato pari a 0.\\nIl Rgg degli effetti delle abilit\u00e0 viene considerato\\npari a 2. Questo Stile pu\u00f2 essere usato una sola\\nvolta per turno.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n\\n\u3010Stile\u3011\\nCambia Stile usando il pulsante Stile in basso\\nsullo schermo.\\n\\nLo Stile di un'unit\u00e0 si attiva solo quando questa\\nagisce. L'uso di Stile viene disattivato quando\\nl'unit\u00e0 viene schierata usando l'abilit\u00e0 Duo o\\nquando \u00e8 dotata di molteplici abilit\u00e0 con\\nuno Stile."
 	},
 	{
 		"key": "MSID_H_\u88ab\u9020\u30d5\u30a3\u30f3\u30d6\u30eb\u6539_NOSKW",
 		"value": "$aConferisce Att +3.\\n\\nInfligge Att/Res -8 al nemico durante lo scontro,\\nl'unit\u00e0 esegue un attacco doppio, il nemico non\\npu\u00f2 effettuare un attacco doppio e l'Att dell'unit\u00e0\\naumenta di un valore pari al pi\u00f9 alto tra il totale\\ndei bonus ad Att e Res attivi sugli alleati entro 3\\nspazi dall'unit\u00e0 durante lo scontro.\\n\\nSe l'unit\u00e0 si trova entro 3 spazi da un alleato e ha\\nattaccato, infligge 15 di danno all'alleato pi\u00f9\\nvicino dopo lo scontro.\\n\\nSe l'unit\u00e0 si trova entro 3 spazi da un alleato,\\nl'unit\u00e0 pu\u00f2 usare il seguente\u3010Stile\u3011:\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015 Stile tempesta \u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nL'unit\u00e0 pu\u00f2 attaccare da qualunque distanza\\ni nemici entro 5 spazi dall'unit\u00e0 e in un'area di 3\\nrighe o 3 colonne con al centro l'unit\u00e0. Se una\\ndelle seguenti condizioni si verifica, l'unit\u00e0\\nsubisce un contrattacco: il nemico \u00e8 corazzato e\\nha 2 di Rgg, il nemico pu\u00f2 contrattaccare da\\nqualsiasi distanza o il nemico ha Rgg pari alla\\ndistanza tra l'unit\u00e0 e il nemico.\\n\\nL'unit\u00e0 non pu\u00f2 spostarsi o attaccare strutture,\\ngli effetti sul movimento dopo lo scontro non si\\nverificano, le abilit\u00e0 speciali con area d'effetto\\ndell'unit\u00e0 non si attivano e il movimento restante\\nconferito da Mobilit\u00e0 viene considerato pari a 0.\\nIl Rgg degli effetti delle abilit\u00e0 viene considerato\\npari a 2. Questo Stile pu\u00f2 essere usato una sola\\nvolta per turno.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
+	},
+	{
+		"key": "MSID_H_\u88ab\u9020\u30d5\u30a3\u30f3\u30d6\u30eb\u6539_SKWINFO",
+		"value": "\u3010Stile\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1006a_pop"
 	},
 	{
 		"key": "MID_CHAPTER_TITLE_C1008",

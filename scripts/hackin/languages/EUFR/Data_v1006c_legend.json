@@ -596,6 +596,26 @@
 		"value": "$aConf\u00e8re PV +5.\\n\\nSi l'unit\u00e9 peut se transformer, les effets de\\ntransformation s'activent d\u00e9sormais aussi en\\nremplissant les conditions suivantes\u00a0: \u00ab\u00a0si l'unit\u00e9\\nse trouve \u00e0 2\u00a0cases ou moins d'une b\u00eate ou\\nun dragon alli\u00e9s\u00a0\u00bb ou \u00ab\u00a0si le nombre d'alli\u00e9s\\nadjacents qui ne sont pas une b\u00eate ou un\\ndragon \u2264 2\u00a0\u00bb (ces conditions s'ajoutent aux\\nconditions existantes).\\n\\nSi l'unit\u00e9 est dans une \u00e9quipe de d\u00e9fense\\ndans le mode Raid c\u00e9leste, au d\u00e9but du tour\u00a01\\nde l'ennemi, si les conditions de transformation\\nsont remplies, l'unit\u00e9 se transforme.\\n\\nEn d\u00e9but de phase joueur ou ennemie, conf\u00e8re\\n\u3010D\u00e9tente\u3011et\u3010Gr\u00e2ce\u3011\u00e0 l'unit\u00e9 et aux alli\u00e9s\\n\u00e0 3\u00a0cases ou moins de l'unit\u00e9 pendant un tour.\\n\\nConf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +9 \u00e0 l'unit\u00e9, l'unit\u00e9\\ninflige 7\u00a0d\u00e9g\u00e2ts suppl\u00e9mentaires (aptitudes\\nsp\u00e9ciales \u00e0 effet de zone exclues), r\u00e9duit\\nles d\u00e9g\u00e2ts des attaques de l'ennemi de 7\\n(aptitudes sp\u00e9ciales \u00e0 effet de zone incluses\u00a0;\\naptitudes sp\u00e9ciales des striges exclues)\\net conf\u00e8re compteur -2 \u00e0 l'unit\u00e9 avant\\nla premi\u00e8re attaque de l'ennemi pendant\\nle combat."
 	},
 	{
+		"key": "MSID_H_\u306e\u3093\u3073\u308a\u3060\u3089\u30fc\u3093_SKWINFO",
+		"value": "\u3010D\u00e9tente\u3011\\nMSKW_\u306e\u3093\u3073\u308a\u3060\u3089\u30fc\u3093_Data_v1006c_legend\\n\u3010Gr\u00e2ce\u3011\\nMSKW_\u6cbb\u7652_Data_v1006c_legend"
+	},
+	{
+		"key": "MSKW_\u6cbb\u7652_Data_v1006c_legend_SKWINFO",
+		"value": "\u3010Blessures profondes\u3011\\nMSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1006c_legend"
+	},
+	{
+		"key": "MSKW_\u306e\u3093\u3073\u308a\u3060\u3089\u30fc\u3093_Data_v1006c_legend",
+		"value": "Conf\u00e8re Atq/Vit/D\u00e9f/R\u00e9s +4 \u00e0 l'unit\u00e9, pour chaque\\ncaract\u00e9ristique (Atq/Vit/D\u00e9f/R\u00e9s), conf\u00e8re un\\nboost suppl\u00e9mentaire \u00e0 l'unit\u00e9 \u00e9quivalent au\\nmalus le plus \u00e9lev\u00e9 de chaque caract\u00e9ristique\\nparmi les alli\u00e9s \u00e0 2 cases ou moins de l'unit\u00e9 (les\\nbonus de caract\u00e9ristiques sont calcul\u00e9s\\ns\u00e9par\u00e9ment), neutralise les malus de l'unit\u00e9 et\\nr\u00e9duit les d\u00e9g\u00e2ts des attaques de l'ennemi de 7\\npendant le combat (aptitudes sp\u00e9ciales \u00e0 effet de\\nzone incluses ; aptitudes sp\u00e9ciales des striges\\nexclues)."
+	},
+	{
+		"key": "MSKW_\u6cbb\u7652_Data_v1006c_legend",
+		"value": "R\u00e9duit l'effet de\u3010Blessures profondes\u3011sur\\nl'unit\u00e9 de 50 % pendant le combat et rend 40 %\\ndes PV max de l'unit\u00e9 au d\u00e9but de son combat\\npendant 1 tour (se d\u00e9clenche apr\u00e8s les effets\\ninfligeant des d\u00e9g\u00e2ts apr\u00e8s le d\u00e9but du combat ;\\ns'il y a plusieurs effets similaires, seul le plus\\npuissant s'applique)."
+	},
+	{
+		"key": "MSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1006c_legend",
+		"value": "Les PV de l'unit\u00e9 ne peuvent pas \u00eatre restaur\u00e9s\\njusqu'\u00e0 la fin de sa phase."
+	},
+	{
 		"key": "MSID_H_\u9244\u58c1\u968a\u5f62",
 		"value": "Inflige Atq/D\u00e9f/R\u00e9s -4 \u00e0 l'ennemi, inflige des\\nd\u00e9g\u00e2ts suppl\u00e9mentaires \u00e0 hauteur de 25\u00a0% de\\nla D\u00e9f de l'unit\u00e9 (aptitudes sp\u00e9ciales \u00e0 effet\\nde zone exclues), r\u00e9duit les d\u00e9g\u00e2ts des\\nattaques de l'ennemi \u00e0 hauteur de 25\u00a0% de\\nla D\u00e9f de l'unit\u00e9 (aptitudes sp\u00e9ciales \u00e0\\neffet de zone exclues) et l'unit\u00e9 effectue\\nune double frappe pendant le combat.\\n\\nSi l'ennemi initie le combat et si D\u00e9f de\\nl'unit\u00e9 \u2265 D\u00e9f de l'ennemi de 5\u00a0points ou plus,\\net si la distance entre la case de l'unit\u00e9 et la\\ncase de l'ennemi \u2265 4 ou s'il s'agit du premier\\ncombat de l'unit\u00e9 initi\u00e9 par l'ennemi pendant\\nce tour et que la distance entre la case de\\nl'unit\u00e9 et la case de l'ennemi \u2264 3, r\u00e9duit\\nles d\u00e9g\u00e2ts de la double frappe de l'ennemi\\n\u00e0 1\u00a0maximum pendant le combat."
 	},
@@ -606,6 +626,14 @@
 	{
 		"key": "MSID_H_\u76fe\u306e\u8b77\u308a\u624b\u30fb\u9060\u30fb\u8328_NOSKW",
 		"value": "$aSi un ennemi avec une port\u00e9e de 2 initie\\nle combat contre un alli\u00e9 \u00e0 2\u00a0cases ou moins\\nde l'unit\u00e9, d\u00e9clenche\u3010Sauveur\u3011sur l'unit\u00e9.\\n\\nSi l'ennemi a une port\u00e9e de 2, conf\u00e8re D\u00e9f/R\u00e9s +4\\n\u00e0 l'unit\u00e9 et r\u00e9duit les d\u00e9g\u00e2ts de la premi\u00e8re\\nattaque de l'ennemi de 5 pendant le combat\\n(de fa\u00e7on g\u00e9n\u00e9rale, la \u00ab\u00a0premi\u00e8re attaque\u00a0\u00bb se\\nr\u00e9f\u00e8re uniquement \u00e0 la premi\u00e8re frappe\u00a0; pour les\\neffets qui conf\u00e8rent \u00ab\u00a0l'unit\u00e9 attaque deux fois\u00a0\u00bb,\\nse r\u00e9f\u00e8re \u00e0 la premi\u00e8re et la deuxi\u00e8me frappe) et\\nla prochaine attaque de l'unit\u00e9 inflige des d\u00e9g\u00e2ts\\nsuppl\u00e9mentaires \u00e0 hauteur de 40\u00a0% des d\u00e9g\u00e2ts\\nde l'attaque de l'ennemi avant les r\u00e9ductions\\n(effet r\u00e9initialis\u00e9 \u00e0 la fin du combat, s'il y a\\nplusieurs effets similaires, seul le plus puissant\\ns'applique)."
+	},
+	{
+		"key": "MSID_H_\u76fe\u306e\u8b77\u308a\u624b\u30fb\u9060\u30fb\u8328_SKWINFO",
+		"value": "\u3010Sauveur\u3011\\nMSKW_\u8b77\u308a\u624b_Data_v1006c_legend"
+	},
+	{
+		"key": "MSKW_\u8b77\u308a\u624b_Data_v1006c_legend",
+		"value": "L'unit\u00e9 se positionne sur la case de l'alli\u00e9,\\ncombat \u00e0 sa place et re\u00e7oit tous les effets\\nd'apr\u00e8s combat.\\n\\nSauveur ne se d\u00e9clenchera pas si l'alli\u00e9 se\\ntrouve sur un terrain sur lequel l'unit\u00e9 ne peut\\npas se d\u00e9placer ou si plusieurs unit\u00e9s peuvent\\nutiliser Sauveur pendant le m\u00eame combat.\\nSi Sauveur se d\u00e9clenche, les effets de\\nd\u00e9placement d'apr\u00e8s combat n'ont pas lieu."
 	},
 	{
 		"key": "MID_STAGE_HONOR_L0102",

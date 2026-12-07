@@ -656,12 +656,32 @@
 		"value": "$aPermite usar\u3010Movilidad (Dist. +1; M\u00e1ximo: \uff14)\u3011.\\nFacilita la ejecuci\u00f3n de habilidades especiales:\\n-1 a la cuenta regresiva.\\n\\nAl inicio del turno, otorga -1 a la cuenta regresiva\\nde la unidad y de los aliados situados en un radio\\nde 2 casillas de esta.\\n\\nAl inicio del turno del jugador o del turno\\ndel rival, otorga los efectos\u3010Instigaci\u00f3n real\u3011\\ny \"la unidad ejecuta un ataque doble garantizado\\nen combate\" a la unidad y a los aliados en un\\nradio de 2 casillas de la unidad hasta el final\\ndel turno.\\n\\nOtorga Atq., Vel., Def. y Res. +15 a la unidad,\\nesta inflige 25 puntos de da\u00f1o adicionales\\n(incluyendo las habilidades especiales con \u00e1rea\\nde efecto), se reduce el da\u00f1o de los ataques\\nenemigos en 15 puntos (sin contar las habilidades\\nespeciales con \u00e1rea de efecto) y se reduce el\\nda\u00f1o de las habilidades especiales del rival en\\n15 puntos adicionales en combate (sin contar\\nlas habilidades especiales con \u00e1rea de efecto).\\nSi la unidad tiene PV > 1, esta sobrevive a un\\nataque mortal en combate con 1 PV restante\\n(solo una vez por combate; no acumulable con\\nefectos de habilidades no especiales que\\npermitan a la unidad sobrevivir con 1 PV a un\\nataque mortal).\\n\\nLa unidad recupera 7 PV tras el combate."
 	},
 	{
+		"key": "MSID_H_\u8a93\u7d04\u30c6\u30a3\u30eb\u30d5\u30a3\u30f3\u30b0_SKWINFO",
+		"value": "\u3010Movilidad (Dist. +1; M\u00e1ximo: \uff14)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\u88dc\u8db3\u77ed_\uff14_Data_v1004b_seisen\\n\u3010Instigaci\u00f3n real\u3011\\nMSKW_\u771f\u596e\u6fc0_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\u88dc\u8db3\u77ed_\uff14_Data_v1004b_seisen",
+		"value": "Despu\u00e9s de atacar, usar una habilidad de apoyo\\no destruir una estructura, la unidad puede\\nmoverse un n\u00famero de casillas igual a las que\\nhaya entre su posici\u00f3n inicial y final antes\\nde haber actuado +1 (m\u00e1ximo: \uff14)."
+	},
+	{
+		"key": "MSKW_\u771f\u596e\u6fc0_Data_v1004b_seisen",
+		"value": "El Atq., Vel., Def. y Res. aumentan durante el\\ncombate en una cuant\u00eda equivalente al n\u00famero\\nde casillas existentes entre la posici\u00f3n inicial y\\nla final de quien haya iniciado el ataque \u00d7 2\\n(m\u00e1x.: 8)."
+	},
+	{
 		"key": "MSID_H_\u7345\u5b50\u738b\u306e\u65a7",
 		"value": "$aPermite usar\u3010Movilidad (Dist. +1; M\u00e1ximo: \uff14)\u3011.\\nFacilita la ejecuci\u00f3n de habilidades especiales:\\n-1 a la cuenta regresiva.\\n\\nLa unidad y los aliados situados en una cruz\\nde 3 columnas y 3 filas respecto a la unidad\\nobtienen Atq., Vel., Def. y Res. +X, donde X\\nequivale a 15 para la unidad y a 5 para los\\naliados. El Atq., Vel., Def. y Res. aumentan en\\nuna cuant\u00eda equivalente a la bonificaci\u00f3n m\u00e1s\\nalta de cada atributo entre los del objetivo y los\\nenemigos situados en un radio de 2 casillas del\\nobjetivo (cada mejora se aplica por separado),\\nel da\u00f1o se calcula a partir de la Def. o la Res.\\ndel enemigo (la que tenga el valor m\u00e1s bajo;\\nsin contar las habilidades especiales con \u00e1rea\\nde efecto) y la unidad o los aliados recuperan\\n7 PV tras infligir da\u00f1o al rival en combate.\\n\\nLa unidad inflige 25 puntos de da\u00f1o adicionales\\n(sin contar las habilidades especiales con \u00e1rea\\nde efecto), se reduce el da\u00f1o de los ataques\\nenemigos en 15 puntos (sin contar las\\nhabilidades especiales con \u00e1rea de efecto) y\\nse reduce el da\u00f1o de las habilidades especiales\\ndel rival en 15 puntos adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto).\\n\\nLa unidad puede usar el\u3010Estilo\u3011siguiente:\\n\u2015\u2015\u2015 Tri\u00e1ngulo de las armas: Estilo Rojo \u2015\u2015\u2015\\nAl determinar el tri\u00e1ngulo de armas, se considera\\nque la unidad es roja (sin efecto frente a los\\nefectos de habilidad que se activan seg\u00fan el\\natributo, como \"en combate con un rival rojo\").\\nEste estilo solo se puede usar una vez por turno.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n\\n\u3010Movilidad (Dist. +1; M\u00e1ximo: \uff14)\u3011\\nDespu\u00e9s de atacar, usar una habilidad de apoyo\\no destruir una estructura, la unidad puede\\nmoverse un n\u00famero de casillas igual a las que\\nhaya entre su posici\u00f3n inicial y final antes\\nde haber actuado +1 (m\u00e1ximo: \uff14).\\n\\n\u3010Estilo\u3011\\nCambia de Estilo tocando el bot\u00f3n \"Estilo\"\\nen la parte inferior de la pantalla.\\n\\nEl Estilo de una unidad solo se activa cuando\\nesta realiza una acci\u00f3n. El uso de Estilo se\\ndesactiva cuando la unidad se despliega\\ncon Agrupar o cuando esta est\u00e9 equipada\\ncon varias habilidades que tengan un Estilo."
 	},
 	{
 		"key": "MSID_H_\u7345\u5b50\u738b\u306e\u65a7_NOSKW",
 		"value": "$aPermite usar\u3010Movilidad (Dist. +1; M\u00e1ximo: \uff14)\u3011.\\nFacilita la ejecuci\u00f3n de habilidades especiales:\\n-1 a la cuenta regresiva.\\n\\nLa unidad y los aliados situados en una cruz\\nde 3 columnas y 3 filas respecto a la unidad\\nobtienen Atq., Vel., Def. y Res. +X, donde X\\nequivale a 15 para la unidad y a 5 para los\\naliados. El Atq., Vel., Def. y Res. aumentan en\\nuna cuant\u00eda equivalente a la bonificaci\u00f3n m\u00e1s\\nalta de cada atributo entre los del objetivo y los\\nenemigos situados en un radio de 2 casillas del\\nobjetivo (cada mejora se aplica por separado),\\nel da\u00f1o se calcula a partir de la Def. o la Res.\\ndel enemigo (la que tenga el valor m\u00e1s bajo;\\nsin contar las habilidades especiales con \u00e1rea\\nde efecto) y la unidad o los aliados recuperan\\n7 PV tras infligir da\u00f1o al rival en combate.\\n\\nLa unidad inflige 25 puntos de da\u00f1o adicionales\\n(sin contar las habilidades especiales con \u00e1rea\\nde efecto), se reduce el da\u00f1o de los ataques\\nenemigos en 15 puntos (sin contar las\\nhabilidades especiales con \u00e1rea de efecto) y\\nse reduce el da\u00f1o de las habilidades especiales\\ndel rival en 15 puntos adicionales (sin contar las\\nhabilidades especiales con \u00e1rea de efecto).\\n\\nLa unidad puede usar el\u3010Estilo\u3011siguiente:\\n\u2015\u2015\u2015 Tri\u00e1ngulo de las armas: Estilo Rojo \u2015\u2015\u2015\\nAl determinar el tri\u00e1ngulo de armas, se considera\\nque la unidad es roja (sin efecto frente a los\\nefectos de habilidad que se activan seg\u00fan el\\natributo, como \"en combate con un rival rojo\").\\nEste estilo solo se puede usar una vez por turno.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
+	},
+	{
+		"key": "MSID_H_\u7345\u5b50\u738b\u306e\u65a7_SKWINFO",
+		"value": "\u3010Movilidad (Dist. +1; M\u00e1ximo: \uff14)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\u88dc\u8db3\u77ed_\uff14_Data_v1004b_seisen\\n\u3010Estilo\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u77ed_Data_v1004b_seisen",
+		"value": "Cambia de Estilo tocando el bot\u00f3n \"Estilo\"\\nen la parte inferior de la pantalla.\\n\\nEl Estilo de una unidad solo se activa cuando\\nesta realiza una acci\u00f3n. El uso de Estilo se\\ndesactiva cuando la unidad se despliega\\ncon Agrupar o cuando esta est\u00e9 equipada\\ncon varias habilidades que tengan un Estilo."
 	},
 	{
 		"key": "MSID_H_\u30d0\u30eb\u30ad\u30ea\u30fc",
@@ -684,12 +704,28 @@
 		"value": "$aAl inicio del turno y despu\u00e9s de que la unidad\\nact\u00fae (si usa Movilidad, despu\u00e9s de utilizarla),\\ninflige Vel. y Def. -7,\u3010Grillete de Vel.\u3011y\\n\u3010Grillete de Def.\u3011a los enemigos m\u00e1s cercanos\\ny a los rivales en un radio de 2 casillas de\\ndichos enemigos en su pr\u00f3xima acci\u00f3n.\\n\\nOtorga Atq., Vel., Def. y Res. +5 a la unidad, esta\\ninflige 20 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto) y\\nse reduce el da\u00f1o de los ataques enemigos en\\n15 puntos durante el combate (sin contar las\\nhabilidades especiales con \u00e1rea de efecto)."
 	},
 	{
+		"key": "MSID_H_\u67b7\u306e\u69cd_SKWINFO",
+		"value": "\u3010Grillete de Vel.\u3011\\nMSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1004b_seisen\\n\u3010Grillete de Def.\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1004b_seisen",
+		"value": "Inflige una penalizaci\u00f3n durante el combate a\\nla Vel. de la unidad que equivale al n\u00famero de\\nefectos de penalizaci\u00f3n activos en la unidad +4,\\nsin contar las penalizaciones a los atributos\\n(m\u00e1x.: 8)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1004b_seisen",
+		"value": "Inflige una penalizaci\u00f3n durante el combate a la\\nDef. de la unidad que equivale al n\u00famero de\\nefectos de penalizaci\u00f3n activos en la unidad +4,\\nsin contar las penalizaciones a los atributos\\n(m\u00e1x.: 8)."
+	},
+	{
 		"key": "MSID_H_\u67b7\u306e\u69cd\uff0b",
 		"value": "$aAl inicio del turno y despu\u00e9s de que la unidad\\nact\u00fae (si usa Movilidad, despu\u00e9s de utilizarla),\\ninflige Vel. y Def. -7,\u3010Grillete de Vel.\u3011y\\n\u3010Grillete de Def.\u3011a los enemigos m\u00e1s cercanos\\ny a los rivales en un radio de 2 casillas de\\ndichos enemigos en su pr\u00f3xima acci\u00f3n.\\n\\nOtorga Atq., Vel., Def. y Res. +5 a la unidad, esta\\ninflige 20 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto) y\\nse reduce el da\u00f1o de los ataques enemigos en\\n15 puntos durante el combate (sin contar las\\nhabilidades especiales con \u00e1rea de efecto).\\n\\n\u3010Grillete de Vel.\u3011\\nInflige una penalizaci\u00f3n durante el combate a\\nla Vel. de la unidad que equivale al n\u00famero de\\nefectos de penalizaci\u00f3n activos en la unidad +4,\\nsin contar las penalizaciones a los atributos\\n(m\u00e1x.: 8).\\n\\n\u3010Grillete de Def.\u3011\\nInflige una penalizaci\u00f3n durante el combate a la\\nDef. de la unidad que equivale al n\u00famero de\\nefectos de penalizaci\u00f3n activos en la unidad +4,\\nsin contar las penalizaciones a los atributos\\n(m\u00e1x.: 8)."
 	},
 	{
 		"key": "MSID_H_\u67b7\u306e\u69cd\uff0b_NOSKW",
 		"value": "$aAl inicio del turno y despu\u00e9s de que la unidad\\nact\u00fae (si usa Movilidad, despu\u00e9s de utilizarla),\\ninflige Vel. y Def. -7,\u3010Grillete de Vel.\u3011y\\n\u3010Grillete de Def.\u3011a los enemigos m\u00e1s cercanos\\ny a los rivales en un radio de 2 casillas de\\ndichos enemigos en su pr\u00f3xima acci\u00f3n.\\n\\nOtorga Atq., Vel., Def. y Res. +5 a la unidad, esta\\ninflige 20 puntos de da\u00f1o adicionales (sin contar\\nlas habilidades especiales con \u00e1rea de efecto) y\\nse reduce el da\u00f1o de los ataques enemigos en\\n15 puntos durante el combate (sin contar las\\nhabilidades especiales con \u00e1rea de efecto)."
+	},
+	{
+		"key": "MSID_H_\u67b7\u306e\u69cd\uff0b_SKWINFO",
+		"value": "\u3010Grillete de Vel.\u3011\\nMSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1004b_seisen\\n\u3010Grillete de Def.\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1004b_seisen"
 	},
 	{
 		"key": "MSID_H_\u30b0\u30e9\u30f3\u30d9\u30eb\u306e\u8056\u5149",
@@ -700,12 +736,52 @@
 		"value": "$aSi la habilidad especial de la unidad est\u00e1 activa,\\nantes de un combate iniciado por la unidad,\\nlos enemigos cercanos al rival sufren un da\u00f1o\\nequivalente al Atq. de la unidad menos la Def.\\no la Res. del rival \u00d7 1.5.\\n\\nAl inicio del turno, otorga\u3010Galope\u3011a la unidad.\\n\\nSe reduce el da\u00f1o de los ataques enemigos\\nen un 40 % durante el combate (sin contar\\nlas habilidades especiales con \u00e1rea de efecto).\\n\\nSi la unidad activa su habilidad especial antes\\nde este combate o si dicha habilidad est\u00e1 lista\\npara activarse al inicio del combate, reduce\\nen X la diferencia de Vel. necesaria para que\\nla unidad ejecute un ataque doble y aumenta\\nen X la diferencia de Vel. necesaria para que\\nlo haga el rival (si la Def. de la unidad supera\\nla Def. del rival en 1 punto o m\u00e1s, X = 10 +\\nla diferencia de atributos de Def. \u00d7 2; de lo\\ncontrario, X = 10), y el primer ataque doble\\nde la unidad inflige un da\u00f1o equivalente al 80 %\\nde su Def. en combate.\\n\\nTras el combate, si se activ\u00f3 la habilidad especial\\nde la unidad, otorga el efecto \"la unidad podr\u00e1\\nmoverse una casilla m\u00e1s\" a los aliados que se\\nencuentren en el mapa (excluyendo a la unidad;\\nsolo ese turno; no acumulable), se anula el efecto\\n\u3010Demora\u3011e inflige\u3010Congelaci\u00f3n\u3011a los\\nenemigos dentro del alcance de la habilidad\\nespecial de la unidad que se active en su\\npr\u00f3xima acci\u00f3n."
 	},
 	{
+		"key": "MSID_H_\u30b0\u30e9\u30f3\u30d9\u30eb\u306e\u8056\u5149_SKWINFO",
+		"value": "\u3010Galope\u3011\\nMSKW_\u8fc5\u8d70_Data_v1004b_seisen\\n\u3010Demora\u3011\\nMSKW_\u7a7a\u8ee2_\u77ed_Data_v1004b_seisen\\n\u3010Congelaci\u00f3n\u3011\\nMSKW_\u51cd\u7d50_\u77ed_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u8fc5\u8d70_Data_v1004b_seisen",
+		"value": "La unidad podr\u00e1 moverse dos casillas m\u00e1s\\n(solo ese turno; solo se aplica el valor m\u00e1s alto;\\nno acumulable)."
+	},
+	{
+		"key": "MSKW_\u7a7a\u8ee2_\u77ed_Data_v1004b_seisen",
+		"value": "Si la unidad puede moverse una\\ncasilla m\u00e1s, convierte ese efecto en\\n\"restringe el movimiento de la unidad\\na un radio m\u00e1ximo de una casilla\"."
+	},
+	{
+		"key": "MSKW_\u51cd\u7d50_\u77ed_Data_v1004b_seisen",
+		"value": "Aumenta en X la diferencia de Vel. necesaria\\npara que la unidad ejecute un ataque doble\\ny reduce en X la diferencia de Vel. necesaria\\npara que lo haga el rival en combate (si la Def.\\ndel rival supera la de la unidad en 1 punto o m\u00e1s,\\nX = 10 + la diferencia de atributos de Def. \u00d7 2;\\nde lo contrario, X = 10)."
+	},
+	{
 		"key": "MSID_H_\u696d\u706b\u9759\u6c34\u306e\u62db\u798f",
 		"value": "$aSi se usa una habilidad de apoyo, la cuenta\\nregresiva de la unidad no cambia.\\n\\nCuando se ejecutan habilidades especiales,\\naumenta el da\u00f1o en una cuant\u00eda equivalente\\nal 70 % del Atq. de la unidad o del rival (la\\nque tenga el valor m\u00e1s alto; calcula el da\u00f1o\\ndel bast\u00f3n tras a\u00f1adir el da\u00f1o de combate).\\n\\nSe reduce en un 40 % el da\u00f1o que inflige\\nel primer ataque del rival (\"primer ataque\"\\nsuele referirse solo al primer golpe; en cambio,\\ncon efectos que otorgan \"la unidad ataca dos\\nveces\", se refiere al primero y al segundo).\\n\\nAl inicio del turno del jugador o del turno del\\nrival, otorga los efectos\u3010Liberaci\u00f3n Atq.\u3011y\\n\u3010Liberaci\u00f3n Res.\u3011a la unidad y a los aliados\\nsituados en un radio de 2 casillas de la unidad\\nhasta el final del turno.\\n\\n\u3010Liberaci\u00f3n Atq.\u3011\\nEl Atq. de la unidad aumenta en una cuant\u00eda\\nequivalente al n\u00famero de efectos de\\n\u3010Bonificaci\u00f3n\u3011activos en la unidad durante\\nel combate +4 (m\u00e1x.: 8; sin contar las\\nbonificaciones a los atributos).\\n\\n\u3010Liberaci\u00f3n Res.\u3011\\nLa Res. de la unidad aumenta en una cuant\u00eda\\nequivalente al n\u00famero de efectos de\\n\u3010Bonificaci\u00f3n\u3011activos en la unidad durante\\nel combate +4 (m\u00e1x.: 8; sin contar las\\nbonificaciones a los atributos).\\n\\n\u3010Bonificaci\u00f3n\u3011\\nComprende todos los efectos que se activan\\n\"hasta el final del turno\" o \"solo ese turno\".\\nIncluye las bonificaciones de habilidades\\ncomo Potenciar o Impulso y los efectos\\npositivos, como movimiento extra o los\\nefectos de habilidades como Predominio."
 	},
 	{
 		"key": "MSID_H_\u696d\u706b\u9759\u6c34\u306e\u62db\u798f_NOSKW",
 		"value": "$aSi se usa una habilidad de apoyo, la cuenta\\nregresiva de la unidad no cambia.\\n\\nCuando se ejecutan habilidades especiales,\\naumenta el da\u00f1o en una cuant\u00eda equivalente\\nal 70 % del Atq. de la unidad o del rival (la\\nque tenga el valor m\u00e1s alto; calcula el da\u00f1o\\ndel bast\u00f3n tras a\u00f1adir el da\u00f1o de combate).\\n\\nSe reduce en un 40 % el da\u00f1o que inflige\\nel primer ataque del rival (\"primer ataque\"\\nsuele referirse solo al primer golpe; en cambio,\\ncon efectos que otorgan \"la unidad ataca dos\\nveces\", se refiere al primero y al segundo).\\n\\nAl inicio del turno del jugador o del turno del\\nrival, otorga los efectos\u3010Liberaci\u00f3n Atq.\u3011y\\n\u3010Liberaci\u00f3n Res.\u3011a la unidad y a los aliados\\nsituados en un radio de 2 casillas de la unidad\\nhasta el final del turno."
+	},
+	{
+		"key": "MSID_H_\u696d\u706b\u9759\u6c34\u306e\u62db\u798f_SKWINFO",
+		"value": "\u3010Liberaci\u00f3n Atq.\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1004b_seisen\\n\u3010Liberaci\u00f3n Res.\u3011\\nMSKW_\u9b54\u9632\u306e\u89e3\u653e_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1004b_seisen_SKWINFO",
+		"value": "\u3010Bonificaci\u00f3n\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u9b54\u9632\u306e\u89e3\u653e_Data_v1004b_seisen_SKWINFO",
+		"value": "\u3010Bonificaci\u00f3n\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_Data_v1004b_seisen",
+		"value": "El Atq. de la unidad aumenta en una cuant\u00eda\\nequivalente al n\u00famero de efectos de\\n\u3010Bonificaci\u00f3n\u3011activos en la unidad durante\\nel combate +4 (m\u00e1x.: 8; sin contar las\\nbonificaciones a los atributos)."
+	},
+	{
+		"key": "MSKW_\u9b54\u9632\u306e\u89e3\u653e_Data_v1004b_seisen",
+		"value": "La Res. de la unidad aumenta en una cuant\u00eda\\nequivalente al n\u00famero de efectos de\\n\u3010Bonificaci\u00f3n\u3011activos en la unidad durante\\nel combate +4 (m\u00e1x.: 8; sin contar las\\nbonificaciones a los atributos)."
+	},
+	{
+		"key": "MSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1004b_seisen",
+		"value": "Comprende todos los efectos que se activan\\n\"hasta el final del turno\" o \"solo ese turno\".\\nIncluye las bonificaciones de habilidades\\ncomo Potenciar o Impulso y los efectos\\npositivos, como movimiento extra o los\\nefectos de habilidades como Predominio."
 	},
 	{
 		"key": "MSID_H_\u653b\u901f\u7a81\u7834\u30fb\u5bfe\u6297",
@@ -724,12 +800,36 @@
 		"value": "$aAl inicio del turno y despu\u00e9s de que la unidad\\nact\u00fae (si usa Movilidad, despu\u00e9s de utilizarla),\\ninflige Vel., Def. y Res. -7,\u3010Exposici\u00f3n\u3011y\\n\u3010Discordia\u3011a los enemigos m\u00e1s cercanos y\\na los rivales en un radio de 2 casillas de dichos\\nenemigos en su pr\u00f3xima acci\u00f3n.\\n\\nInflige Atq., Vel., Def. y Res. -5 al rival, inflige\\nun 20% de la Vel. de la unidad como da\u00f1o\\nadicional (sin contar las habilidades especiales\\ncon \u00e1rea de efecto), se reduce el da\u00f1o de los\\nataques enemigos en un 20 % de la Vel. de la\\nunidad (sin contar las habilidades especiales\\ncon \u00e1rea de efecto), se anulan los efectos que\\ngarantizan un ataque doble de los enemigos\\ny los que impiden que sea la unidad quien\\nejecute uno, y esta obtiene -X a su cuenta\\nregresiva antes de su primer ataque en combate,\\ndonde X equivale al n\u00famero de casillas existentes\\nentre la posici\u00f3n inicial y la final de quien haya\\niniciado el ataque (m\u00e1x.: 2)."
 	},
 	{
+		"key": "MSID_H_\u30a8\u30eb\u30c8\u5144\u69d8\u306e\u3088\u3046\u306a_SKWINFO",
+		"value": "\u3010Exposici\u00f3n\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1004b_seisen\\n\u3010Discordia\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1004b_seisen",
+		"value": "Los ataques del enemigo infligen 10 puntos\\nde da\u00f1o adicional."
+	},
+	{
+		"key": "MSKW_\u4e0d\u548c_\u77ed_Data_v1004b_seisen",
+		"value": "Inflige Atq., Vel., Def. y Res. -X a la unidad\\nen combate, donde X equivale a 2 + el n\u00famero\\nde aliados en un radio de dos casillas\\nde la unidad (m\u00e1x.: 5)."
+	},
+	{
 		"key": "MSID_H_\u653b\u5b88\u9f13\u8b5f\u30fb\u596a\u53d6\u7121\u52b9",
 		"value": "$aAl inicio del turno del jugador o del turno\\ndel rival, si la unidad se encuentra en un radio\\nde 2 casillas de un aliado, otorga Atq. y Def.\\n+6 y\u3010Anular drenaje\u3011a la unidad y a dichos\\naliados hasta el final del turno.\\n\\nEl Atq. y Def. de la unidad aumentan en una\\ncuant\u00eda equivalente a 2 + el n\u00famero de aliados\\ncon el efecto\u3010Anular drenaje\u3011activo que se\\nencuentren en el mapa (excluyendo a la unidad;\\nm\u00e1x.: 5). Inflige un da\u00f1o equivalente al n\u00famero\\nde casillas existente entre la posici\u00f3n inicial\\ny la final de quien haya iniciado el ataque \u00d7 2\\ncomo da\u00f1o adicional durante el combate\\n(m\u00e1x.: 8; sin contar las habilidades especiales\\ncon \u00e1rea de efecto).\\n\\n\u3010Anular drenaje\u3011\\nLa unidad obtiene Atq., Vel., Def. y Res. +4\\nen combate.\\n\\nCuando un rival activa los efectos \"otorga los\\nefectos de\u3010Bonificaci\u00f3n\u3011activos en el rival\" y\\n\"anula cualquier\u3010Bonificaci\u00f3n\u3011activa en el rival\"\\nde habilidades como Drenaje de esencia en una\\nunidad con este efecto activo, evita que la unidad\\ny los otros objetivos de dichas habilidades sufran\\nsus efectos y anula cualquier efecto de\\n\u3010Bonificaci\u00f3n\u3011activo en dicho rival (no anula los\\nefectos de\u3010Bonificaci\u00f3n\u3011que se aplican a la vez).\\n\\n\u3010Bonificaci\u00f3n\u3011\\nComprende todos los efectos que se activan\\n\"hasta el final del turno\" o \"solo ese turno\".\\nIncluye las bonificaciones de habilidades\\ncomo Potenciar o Impulso y los efectos\\npositivos, como movimiento extra o los\\nefectos de habilidades como Predominio."
 	},
 	{
 		"key": "MSID_H_\u653b\u5b88\u9f13\u8b5f\u30fb\u596a\u53d6\u7121\u52b9_NOSKW",
 		"value": "$aAl inicio del turno del jugador o del turno\\ndel rival, si la unidad se encuentra en un radio\\nde 2 casillas de un aliado, otorga Atq. y Def.\\n+6 y\u3010Anular drenaje\u3011a la unidad y a dichos\\naliados hasta el final del turno.\\n\\nEl Atq. y Def. de la unidad aumentan en una\\ncuant\u00eda equivalente a 2 + el n\u00famero de aliados\\ncon el efecto\u3010Anular drenaje\u3011activo que se\\nencuentren en el mapa (excluyendo a la unidad;\\nm\u00e1x.: 5). Inflige un da\u00f1o equivalente al n\u00famero\\nde casillas existente entre la posici\u00f3n inicial\\ny la final de quien haya iniciado el ataque \u00d7 2\\ncomo da\u00f1o adicional durante el combate\\n(m\u00e1x.: 8; sin contar las habilidades especiales\\ncon \u00e1rea de efecto)."
+	},
+	{
+		"key": "MSID_H_\u653b\u5b88\u9f13\u8b5f\u30fb\u596a\u53d6\u7121\u52b9_SKWINFO",
+		"value": "\u3010Anular drenaje\u3011\\nMSKW_\u72b6\u614b\u596a\u53d6\u7121\u52b9_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u72b6\u614b\u596a\u53d6\u7121\u52b9_Data_v1004b_seisen_SKWINFO",
+		"value": "\u3010Bonificaci\u00f3n\u3011\\nMSKW_\u6709\u5229\u306a\u72b6\u614b_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u72b6\u614b\u596a\u53d6\u7121\u52b9_Data_v1004b_seisen",
+		"value": "La unidad obtiene Atq., Vel., Def. y Res. +4\\nen combate.\\n\\nCuando un rival activa los efectos \"otorga los\\nefectos de\u3010Bonificaci\u00f3n\u3011activos en el rival\" y\\n\"anula cualquier\u3010Bonificaci\u00f3n\u3011activa en el rival\"\\nde habilidades como Drenaje de esencia en una\\nunidad con este efecto activo, evita que la unidad\\ny los otros objetivos de dichas habilidades sufran\\nsus efectos y anula cualquier efecto de\\n\u3010Bonificaci\u00f3n\u3011activo en dicho rival (no anula los\\nefectos de\u3010Bonificaci\u00f3n\u3011que se aplican a la vez)."
 	},
 	{
 		"key": "MSID_H_\u97ff\u30fb\u8d85\u795e\u901f",
@@ -740,12 +840,24 @@
 		"value": "$aSe reduce en 5 puntos el da\u00f1o que inflige\\nel primer ataque del enemigo en combate\\n(\"primer ataque\" suele referirse solo al primer\\ngolpe; en cambio, con efectos que otorgan \"la\\nunidad ataca dos veces\", se refiere al primero\\ny al segundo). Adem\u00e1s, si la unidad no activa el\\nefecto \"ataca dos veces\" y si la unidad puede\\nrealizar un ataque doble al reducirse en 10\\npuntos la diferencia de Vel. necesaria para\\nejecutarlo (sin contar los ataques dobles\\nque se han garantizado o impedido), activa\\n\u3010Ataque incesante 100 %\u3011en combate."
 	},
 	{
+		"key": "MSID_H_\u97ff\u30fb\u8d85\u795e\u901f_SKWINFO",
+		"value": "\u3010Ataque incesante 100 %\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1004b_seisen"
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1004b_seisen",
+		"value": "Inmediatamente despu\u00e9s de ejecutar un ataque\\ndoble, la unidad realiza otro ataque adicional\\ne inflige un 100 % de su da\u00f1o normal\\n(si la unidad no puede ejecutar un ataque doble,\\neste efecto se activa en el momento en el que\\nel segundo ataque hubiera tenido lugar; este\\nefecto se considera un ataque doble, as\u00ed que\\nlos efectos que reducen el da\u00f1o en combate\\nse siguen aplicando, pero se ignoran los que\\nimpiden los ataques dobles o que se ataque\\ndos veces; solo se aplica el valor m\u00e1s alto;\\nno acumulable)."
+	},
+	{
 		"key": "MSID_H_\u6bd4\u7ffc\u30b7\u30b0\u30eb\u30c92",
 		"value": "$aOtorga\u3010Galope\u3011y -2 a la cuenta regresiva\\na la unidad y a los aliados situados en un\\nradio de 2 casillas de la unidad.\\n\\n\u3010Galope\u3011\\nLa unidad podr\u00e1 moverse dos casillas m\u00e1s\\n(solo ese turno; solo se aplica el valor m\u00e1s alto;\\nno acumulable)."
 	},
 	{
 		"key": "MSID_H_\u6bd4\u7ffc\u30b7\u30b0\u30eb\u30c92_NOSKW",
 		"value": "$aOtorga\u3010Galope\u3011y -2 a la cuenta regresiva\\na la unidad y a los aliados situados en un\\nradio de 2 casillas de la unidad."
+	},
+	{
+		"key": "MSID_H_\u6bd4\u7ffc\u30b7\u30b0\u30eb\u30c92_SKWINFO",
+		"value": "\u3010Galope\u3011\\nMSKW_\u8fc5\u8d70_Data_v1004b_seisen"
 	},
 	{
 		"key": "MID_CHAPTER_TITLE_C1006",

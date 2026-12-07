@@ -388,6 +388,22 @@
 		"value": "$aFacilita la ejecuci\u00f3n de habilidades especiales:\\n- 1 a la cuenta atr\u00e1s.\\n\\nAl inicio del turno, y hasta que concluya\\nsu pr\u00f3xima acci\u00f3n, los enemigos m\u00e1s cercanos\\na la unidad y los situados en un radio de 2 casillas\\nde estos sufren\u3010Exposici\u00f3n\u3011,\u3010Congelaci\u00f3n\u3011\\ny\u3010Grillete de Def\u3011tras actuar la unidad (si usa\\nMovilidad, despu\u00e9s de haberla usado ya).\\n\\nOtorga Ata, Vel, Def y Res + 15 a la unidad,\\nse anulan las bonificaciones de Ata y Def del rival,\\nla unidad inflige 25 puntos de da\u00f1o adicionales\\n(sin contar las habilidades especiales con \u00e1rea\\nde efecto), se reduce en 15 puntos el da\u00f1o de\\nlos ataques enemigos (sin contar las habilidades\\nespeciales con \u00e1rea de efecto) y el da\u00f1o de las\\nhabilidades especiales del rival en 15 puntos\\nadicionales (sin contar las habilidades especiales\\ncon \u00e1rea de efecto) y, si el rival cuenta con\\nhabilidades que no sean especiales y que\\nreduzcan el da\u00f1o porcentualmente, el efecto\\nde dichas habilidades disminuye a la mitad\\nen combate (sin contar las habilidades\\nespeciales con \u00e1rea de efecto)."
 	},
 	{
+		"key": "MSID_H_\u9ed2\u9df2\u306e\u65a7_SKWINFO",
+		"value": "\u3010Exposici\u00f3n\u3011\\nMSKW_\u5f31\u70b9\u9732\u5448_Data_v1000c_legend\\n\u3010Congelaci\u00f3n\u3011\\nMSKW_\u51cd\u7d50_\u77ed_Data_v1000c_legend\\n\u3010Grillete de Def\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1000c_legend"
+	},
+	{
+		"key": "MSKW_\u5f31\u70b9\u9732\u5448_Data_v1000c_legend",
+		"value": "Los ataques del enemigo infligen 10 puntos\\nde da\u00f1o adicional."
+	},
+	{
+		"key": "MSKW_\u51cd\u7d50_\u77ed_Data_v1000c_legend",
+		"value": "Aumenta en X la diferencia de Vel necesaria\\npara que la unidad ejecute un ataque doble\\ny reduce en X la diferencia de Vel necesaria\\npara que lo haga el rival en combate (si la Def\\ndel rival supera la de la unidad en 1 punto o m\u00e1s,\\nX = 10 + la diferencia de atributos de Def \u00d7 2;\\nde lo contrario, X = 10)."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1000c_legend",
+		"value": "Inflige una penalizaci\u00f3n en combate a la Def\\nde la unidad igual al n\u00famero de efectos\\nde penalizaci\u00f3n activos en ella + 4\\n(m\u00e1x.: 8; sin contar las penalizaciones\\na los atributos)."
+	},
+	{
 		"key": "MSID_H_\u9023\u82b1\u6708\u98a8\u9583\u30fb\u72c2\u5d50",
 		"value": "Cuando se ejecuta la habilidad especial, la unidad\\naumenta el da\u00f1o en una cuant\u00eda equivalente a su\\nDef o la del rival (la que tenga el valor m\u00e1s alto).\\n\\nSe reduce en un 40 % el da\u00f1o de los ataques\\nenemigos en combate (sin contar las habilidades\\nespeciales con \u00e1rea de efecto).\\n\\nSi la unidad inicia el ataque, disfrutar\u00e1\\nde 1 acci\u00f3n adicional tras el enfrentamiento\\n(hasta 2 veces por turno)."
 	},
@@ -400,12 +416,24 @@
 		"value": "$aSi la unidad inicia el ataque, o si se encuentra\\nen un radio de 2 casillas de un aliado, obtiene\\nAta y Def + 3 e inflige 1 punto de da\u00f1o adicional\\nen combate (sin contar las habilidades especiales\\ncon \u00e1rea de efecto).\\n\\nSi la unidad inicia el ataque, inflige 7 puntos\\nde da\u00f1o al rival cuando empieza el combate\\n(no se aplican los efectos que reducen el da\u00f1o\\n\"durante el enfrentamiento\"; no reducir\u00e1 los PV\\ndel rival a menos de 1) y aplica, tras el\\nenfrentamiento,\u3010Vena divina: llama\u3011a una fila\\nde 5 casillas tomando como punto central\\nla casilla del rival (de izquierda a derecha,\\nseg\u00fan la orientaci\u00f3n de la unidad) hasta\\nel final del turno."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a081_SKWINFO",
+		"value": "\u3010Vena divina: llama\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
+	},
+	{
+		"key": "MSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend",
+		"value": "Aplica los siguientes efectos a la casilla:\\nentorpece el movimiento de los rivales\\ncon alcance de 2 (desplazarse por esta casilla\\ncuesta + 1 movimiento; no se aplica al efecto\\n\"la unidad no se ver\u00e1 ralentizada por los efectos\\ndel terreno\"; el coste del movimiento no puede\\nexceder el n\u00famero de movimientos permitidos\\nde la unidad). Al inicio del turno del rival, inflige\\n7 puntos de da\u00f1o al enemigo y le inflige otros\\n7 puntos m\u00e1s cuando empieza el combate\\n(los efectos que reducen el da\u00f1o \"durante\\nel enfrentamiento\" no se aplican; no reducir\u00e1\\nlos PV del rival a menos de 1). (Los efectos\\nde Vena divina no se acumulan. Sustituye todo\\nefecto de Vena divina anterior. Los efectos\\nde Vena divina aplicados de manera simult\u00e1nea\\nse anulan entre s\u00ed.)"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a082",
 		"value": "$aSi la unidad inicia el ataque, o si se encuentra\\nen un radio de 2 casillas de un aliado, obtiene\\nAta y Def + 5 e inflige 3 puntos de da\u00f1o\\nadicionales en combate (sin contar las\\nhabilidades especiales con \u00e1rea de efecto).\\n\\nSi la unidad inicia el ataque, inflige 7 puntos\\nde da\u00f1o al rival cuando empieza el combate\\n(no se aplican los efectos que reducen el da\u00f1o\\n\"durante el enfrentamiento\"; no reducir\u00e1 los PV\\ndel rival a menos de 1) y aplica, tras el\\nenfrentamiento,\u3010Vena divina: llama\u3011a una fila\\nde 5 casillas tomando como punto central\\nla casilla del rival (de izquierda a derecha,\\nseg\u00fan la orientaci\u00f3n de la unidad) hasta\\nel final del turno.\\n\\n\u3010Vena divina: llama\u3011\\nAplica los siguientes efectos a la casilla:\\nentorpece el movimiento de los rivales\\ncon alcance de 2 (desplazarse por esta casilla\\ncuesta + 1 movimiento; no se aplica al efecto\\n\"la unidad no se ver\u00e1 ralentizada por los efectos\\ndel terreno\"; el coste del movimiento no puede\\nexceder el n\u00famero de movimientos permitidos\\nde la unidad). Al inicio del turno del rival, inflige\\n7 puntos de da\u00f1o al enemigo y le inflige otros\\n7 puntos m\u00e1s cuando empieza el combate\\n(los efectos que reducen el da\u00f1o \"durante\\nel enfrentamiento\" no se aplican; no reducir\u00e1\\nlos PV del rival a menos de 1). (Los efectos\\nde Vena divina no se acumulan. Sustituye todo\\nefecto de Vena divina anterior. Los efectos\\nde Vena divina aplicados de manera simult\u00e1nea\\nse anulan entre s\u00ed.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a082_NOSKW",
 		"value": "$aSi la unidad inicia el ataque, o si se encuentra\\nen un radio de 2 casillas de un aliado, obtiene\\nAta y Def + 5 e inflige 3 puntos de da\u00f1o\\nadicionales en combate (sin contar las\\nhabilidades especiales con \u00e1rea de efecto).\\n\\nSi la unidad inicia el ataque, inflige 7 puntos\\nde da\u00f1o al rival cuando empieza el combate\\n(no se aplican los efectos que reducen el da\u00f1o\\n\"durante el enfrentamiento\"; no reducir\u00e1 los PV\\ndel rival a menos de 1) y aplica, tras el\\nenfrentamiento,\u3010Vena divina: llama\u3011a una fila\\nde 5 casillas tomando como punto central\\nla casilla del rival (de izquierda a derecha,\\nseg\u00fan la orientaci\u00f3n de la unidad) hasta\\nel final del turno."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a082_SKWINFO",
+		"value": "\u3010Vena divina: llama\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a083",
@@ -416,12 +444,20 @@
 		"value": "$aSi la unidad inicia el ataque, o si se encuentra\\nen un radio de 2 casillas de un aliado, obtiene\\nAta y Def + 7 e inflige 5 puntos de da\u00f1o\\nadicionales en combate (sin contar las\\nhabilidades especiales con \u00e1rea de efecto).\\n\\nSi la unidad inicia el ataque, inflige 7 puntos\\nde da\u00f1o al rival cuando empieza el combate\\n(no se aplican los efectos que reducen el da\u00f1o\\n\"durante el enfrentamiento\"; no reducir\u00e1 los PV\\ndel rival a menos de 1) y aplica, tras el\\nenfrentamiento,\u3010Vena divina: llama\u3011a una fila\\nde 5 casillas tomando como punto central\\nla casilla del rival, y a la fila de 5 casillas que\\nhaya detr\u00e1s de esta (de izquierda a derecha,\\nseg\u00fan la orientaci\u00f3n de la unidad) hasta\\nel final del turno."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a083_SKWINFO",
+		"value": "\u3010Vena divina: llama\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a084",
 		"value": "$aSi la unidad inicia el ataque, o si se encuentra\\nen un radio de 2 casillas de un aliado, obtiene\\nAta y Def + 10 e inflige 5 puntos de da\u00f1o\\nadicionales en combate (sin contar las\\nhabilidades especiales con \u00e1rea de efecto).\\nAdem\u00e1s, se reduce en 5 puntos el da\u00f1o\\nque inflige el primer ataque del enemigo\\n(\"primer ataque\" suele referirse solo al primer\\ngolpe; en cambio, con efectos que otorgan\\n\"la unidad ataca 2 veces\", se refiere al primero\\ny al segundo) y la unidad obtiene - 1 a la cuenta\\natr\u00e1s por cada ataque durante el enfrentamiento\\n(solo se aplica el valor m\u00e1s alto; no acumulable).\\n\\nSi la unidad inicia el ataque, inflige 7 puntos\\nde da\u00f1o al rival cuando empieza el combate\\n(no se aplican los efectos que reducen el da\u00f1o\\n\"durante el enfrentamiento\"; no reducir\u00e1 los PV\\ndel rival a menos de 1) y aplica, tras el\\nenfrentamiento,\u3010Vena divina: llama\u3011a una fila\\nde 5 casillas tomando como punto central\\nla casilla del rival, y a la fila de 5 casillas que\\nhaya detr\u00e1s de esta (de izquierda a derecha,\\nseg\u00fan la orientaci\u00f3n de la unidad) hasta\\nel final del turno.\\n\\n\u3010Vena divina: llama\u3011\\nAplica los siguientes efectos a la casilla:\\nentorpece el movimiento de los rivales\\ncon alcance de 2 (desplazarse por esta casilla\\ncuesta + 1 movimiento; no se aplica al efecto\\n\"la unidad no se ver\u00e1 ralentizada por los efectos\\ndel terreno\"; el coste del movimiento no puede\\nexceder el n\u00famero de movimientos permitidos\\nde la unidad). Al inicio del turno del rival, inflige\\n7 puntos de da\u00f1o al enemigo y le inflige otros\\n7 puntos m\u00e1s cuando empieza el combate\\n(los efectos que reducen el da\u00f1o \"durante\\nel enfrentamiento\" no se aplican; no reducir\u00e1\\nlos PV del rival a menos de 1). (Los efectos\\nde Vena divina no se acumulan. Sustituye todo\\nefecto de Vena divina anterior. Los efectos\\nde Vena divina aplicados de manera simult\u00e1nea\\nse anulan entre s\u00ed.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a084_NOSKW",
 		"value": "$aSi la unidad inicia el ataque, o si se encuentra\\nen un radio de 2 casillas de un aliado, obtiene\\nAta y Def + 10 e inflige 5 puntos de da\u00f1o\\nadicionales en combate (sin contar las\\nhabilidades especiales con \u00e1rea de efecto).\\nAdem\u00e1s, se reduce en 5 puntos el da\u00f1o\\nque inflige el primer ataque del enemigo\\n(\"primer ataque\" suele referirse solo al primer\\ngolpe; en cambio, con efectos que otorgan\\n\"la unidad ataca 2 veces\", se refiere al primero\\ny al segundo) y la unidad obtiene - 1 a la cuenta\\natr\u00e1s por cada ataque durante el enfrentamiento\\n(solo se aplica el valor m\u00e1s alto; no acumulable).\\n\\nSi la unidad inicia el ataque, inflige 7 puntos\\nde da\u00f1o al rival cuando empieza el combate\\n(no se aplican los efectos que reducen el da\u00f1o\\n\"durante el enfrentamiento\"; no reducir\u00e1 los PV\\ndel rival a menos de 1) y aplica, tras el\\nenfrentamiento,\u3010Vena divina: llama\u3011a una fila\\nde 5 casillas tomando como punto central\\nla casilla del rival, y a la fila de 5 casillas que\\nhaya detr\u00e1s de esta (de izquierda a derecha,\\nseg\u00fan la orientaci\u00f3n de la unidad) hasta\\nel final del turno."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u731b\u706b\u8a084_SKWINFO",
+		"value": "\u3010Vena divina: llama\u3011\\nMSKW_\u5929\u8108\u30fb\u708e_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64831",
@@ -432,12 +468,24 @@
 		"value": "$aAl inicio del turno, si hay alg\u00fan enemigo situado\\nen una cruz de 3 columnas y 3 filas respecto\\na la unidad, la unidad y los aliados situados\\nen un radio de 2 casillas de esta obtienen el\\nefecto\u3010Carga certera\u3011hasta el final del turno.\\n\\nInflige Ata, Def y Res - 2 a los enemigos situados\\nen una cruz de 3 columnas y 3 filas respecto\\na la unidad y dichos enemigos reciben 1 punto\\nde da\u00f1o adicional en combate (sin contar las\\nhabilidades especiales con \u00e1rea de efecto)."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64831_SKWINFO",
+		"value": "\u3010Carga certera\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
+	},
+	{
+		"key": "MSKW_\u771f\u7a81\u6483_Data_v1000c_legend",
+		"value": "La unidad puede moverse hasta 3 casillas en\\ncualquier direcci\u00f3n en cruz respecto a s\u00ed misma\\nsin que le afecten los efectos de habilidades\\nque bloquean el movimiento. (No podr\u00e1\\natravesar casillas ocupadas por rivales o terreno\\nque bloquee el movimiento. Se considera\\ncomo una acci\u00f3n de teletransporte.)"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64832",
 		"value": "$aAl inicio del turno, si hay alg\u00fan enemigo situado\\nen una cruz de 3 columnas y 3 filas respecto\\na la unidad, la unidad y los aliados situados\\nen un radio de 2 casillas de esta obtienen el\\nefecto\u3010Carga certera\u3011hasta el final del turno.\\n\\nInflige Ata, Def y Res - 3 a los enemigos situados\\nen una cruz de 3 columnas y 3 filas respecto\\na la unidad y dichos enemigos reciben 2 puntos\\nde da\u00f1o adicionales en combate (sin contar las\\nhabilidades especiales con \u00e1rea de efecto).\\n\\n\u3010Carga certera\u3011\\nLa unidad puede moverse hasta 3 casillas en\\ncualquier direcci\u00f3n en cruz respecto a s\u00ed misma\\nsin que le afecten los efectos de habilidades\\nque bloquean el movimiento. (No podr\u00e1\\natravesar casillas ocupadas por rivales o terreno\\nque bloquee el movimiento. Se considera\\ncomo una acci\u00f3n de teletransporte.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64832_NOSKW",
 		"value": "$aAl inicio del turno, si hay alg\u00fan enemigo situado\\nen una cruz de 3 columnas y 3 filas respecto\\na la unidad, la unidad y los aliados situados\\nen un radio de 2 casillas de esta obtienen el\\nefecto\u3010Carga certera\u3011hasta el final del turno.\\n\\nInflige Ata, Def y Res - 3 a los enemigos situados\\nen una cruz de 3 columnas y 3 filas respecto\\na la unidad y dichos enemigos reciben 2 puntos\\nde da\u00f1o adicionales en combate (sin contar las\\nhabilidades especiales con \u00e1rea de efecto)."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64832_SKWINFO",
+		"value": "\u3010Carga certera\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64833",
@@ -448,12 +496,20 @@
 		"value": "$aAl inicio del turno, si hay alg\u00fan enemigo situado\\nen una cruz de 3 columnas y 3 filas respecto\\na la unidad, o si esta tiene el 100 % de PV,\\nla unidad y los aliados situados en un\\nradio de 2 casillas de esta obtienen el\\nefecto\u3010Carga certera\u3011hasta el final del turno.\\n\\nInflige Ata, Def y Res - 4 a los enemigos situados\\nen una cruz de 3 columnas y 3 filas respecto\\na la unidad y dichos enemigos reciben 3 puntos\\nde da\u00f1o adicionales en combate (sin contar las\\nhabilidades especiales con \u00e1rea de efecto)."
 	},
 	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64833_SKWINFO",
+		"value": "\u3010Carga certera\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
+	},
+	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64834",
 		"value": "$aAl inicio del turno, si hay alg\u00fan enemigo situado\\nen una cruz de 3 columnas y 3 filas respecto\\na la unidad, o si esta tiene el 100 % de PV,\\nla unidad y los aliados situados en un\\nradio de 2 casillas de esta obtienen el\\nefecto\u3010Carga certera\u3011hasta el final del turno\\ny la unidad podr\u00e1 moverse 1 casilla m\u00e1s\\n(solo ese turno; no acumulable).\\n\\nInflige Ata, Def y Res - 4 a los enemigos situados\\nen una cruz de 3 columnas y 3 filas respecto\\na la unidad y dichos enemigos reciben 5 puntos\\nde da\u00f1o adicionales en combate (sin contar las\\nhabilidades especiales con \u00e1rea de efecto).\\n\\n\u3010Carga certera\u3011\\nLa unidad puede moverse hasta 3 casillas en\\ncualquier direcci\u00f3n en cruz respecto a s\u00ed misma\\nsin que le afecten los efectos de habilidades\\nque bloquean el movimiento. (No podr\u00e1\\natravesar casillas ocupadas por rivales o terreno\\nque bloquee el movimiento. Se considera\\ncomo una acci\u00f3n de teletransporte.)"
 	},
 	{
 		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64834_NOSKW",
 		"value": "$aAl inicio del turno, si hay alg\u00fan enemigo situado\\nen una cruz de 3 columnas y 3 filas respecto\\na la unidad, o si esta tiene el 100 % de PV,\\nla unidad y los aliados situados en un\\nradio de 2 casillas de esta obtienen el\\nefecto\u3010Carga certera\u3011hasta el final del turno\\ny la unidad podr\u00e1 moverse 1 casilla m\u00e1s\\n(solo ese turno; no acumulable).\\n\\nInflige Ata, Def y Res - 4 a los enemigos situados\\nen una cruz de 3 columnas y 3 filas respecto\\na la unidad y dichos enemigos reciben 5 puntos\\nde da\u00f1o adicionales en combate (sin contar las\\nhabilidades especiales con \u00e1rea de efecto)."
+	},
+	{
+		"key": "MSID_H_\u8a08\u7565\u30fb\u4e00\u6589\u7a81\u64834_SKWINFO",
+		"value": "\u3010Carga certera\u3011\\nMSKW_\u771f\u7a81\u6483_Data_v1000c_legend"
 	},
 	{
 		"key": "MSID_H_\u7d0b\u7ae0\u30a8\u30fc\u30c7\u30eb",

@@ -596,6 +596,26 @@
 		"value": "$aVerleiht KP +5.\\n\\nKann sich die Einheit verwandeln, wird die Bedin-\\ngung \"befindet sich die Einheit im Umkreis von\\n2 Feldern einer verb\u00fcndeten Bestie oder eines\\nverb\u00fcndeten Drachen oder ist die Anzahl an be-\\nnachbarten Verb\u00fcndeten (Drachen und Bestien\\nausgenommen) \u2264 2\" zu den Ausl\u00f6sebedingungen\\nder Verwandlungseffekte hinzugef\u00fcgt (zus\u00e4tzlich\\nzu bereits existierenden Bedingungen).\\n\\nWerden beim Verteidigen in \u00c4therraubz\u00fcgen zu\\nBeginn des 1. gegnerischen Zuges die Bedingun-\\ngen zur Verwandlung erf\u00fcllt, verwandelt sich die\\nEinheit.\\n\\nDie Einheit und Verb\u00fcndete im Umkreis von\\n3 Feldern der Einheit erhalten zu Beginn der\\nSpieler- oder Gegnerphase\u3010Entspannen\u3011und\\n\u3010Inspiration\u3011f\u00fcr 1 Zug.\\n\\nDie Einheit erh\u00e4lt Angr./Ges./Ver./Res. +9, sie f\u00fcgt\\n+7 Schaden zu (ausgenommen Spezialangriffe\\nmit Fl\u00e4chenwirkung), der Schaden durch gegne-\\nrische Angriffe wird um 7 verringert (einschlie\u00df-\\nlich Spezialangriffe mit Fl\u00e4chenwirkung; au\u00dfer\\nSpezialangriffe mit Fl\u00e4chenwirkung von R\u00f8kkr)\\nund die Erholungszeit der Einheit wird vor dem\\nersten Angriff des Gegners im Kampf um 2\\nbeschleunigt."
 	},
 	{
+		"key": "MSID_H_\u306e\u3093\u3073\u308a\u3060\u3089\u30fc\u3093_SKWINFO",
+		"value": "\u3010Entspannen\u3011\\nMSKW_\u306e\u3093\u3073\u308a\u3060\u3089\u30fc\u3093_Data_v1006c_legend\\n\u3010Inspiration\u3011\\nMSKW_\u6cbb\u7652_Data_v1006c_legend"
+	},
+	{
+		"key": "MSKW_\u6cbb\u7652_Data_v1006c_legend_SKWINFO",
+		"value": "\u3010Tiefe Wunden\u3011\\nMSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1006c_legend"
+	},
+	{
+		"key": "MSKW_\u306e\u3093\u3073\u308a\u3060\u3089\u30fc\u3093_Data_v1006c_legend",
+		"value": "Die Einheit erh\u00e4lt Angr./Ges./Ver./Res +4 sowie\\nzus\u00e4tzlich Angr./Ges./Ver./Res +X (X = h\u00f6chste\\nWerteverringerung auf den jeweiligen Wert von\\nVerb\u00fcndeten im Umkreis von 2 Feldern der Ein-\\nheit; jeder Wertebonus wird einzeln berechnet),\\ndie Werteverringerungen der Einheit werden\\naufgehoben und der Schaden durch gegnerische\\nAngriffe wird im Kampf um 7 verringert (ein-\\nschlie\u00dflich Spezialangriffe mit Fl\u00e4chenwirkung;\\nau\u00dfer Spezialangriffe mit Fl\u00e4chenwirkung von\\nR\u00f8kkr)."
+	},
+	{
+		"key": "MSKW_\u6cbb\u7652_Data_v1006c_legend",
+		"value": "F\u00fcr 1 Zug ist der Effekt von\u3010Tiefe Wunden\u3011auf\\ndie Einheit im Kampf um 50 % geringer und bei\\nihr werden, sobald ihr Kampf beginnt, 40 % ihrer\\nmax. KP wiederhergestellt (wird nach Effekten\\nausgel\u00f6st, die, sobald der Kampf beginnt, Scha-\\nden zuf\u00fcgen; bei mehreren \u00e4hnlichen Effekten\\nwird nur der h\u00f6chste angewandt)."
+	},
+	{
+		"key": "MSKW_\u56de\u5fa9\u4e0d\u53ef_Data_v1006c_legend",
+		"value": "Die KP der Einheit k\u00f6nnen bis nach ihrer\\nn\u00e4chsten Aktion nicht geheilt werden."
+	},
+	{
 		"key": "MSID_H_\u9244\u58c1\u968a\u5f62",
 		"value": "Der Gegner erleidet Angr./Ver./Res. -4, die Einheit\\nf\u00fcgt zus\u00e4tzlichen Schaden in H\u00f6he von 25 % ihres\\nVer.-Werts zu (ausgenommen Spezialangriffe mit\\nFl\u00e4chenwirkung), der Schaden durch gegnerische\\nAngriffe wird um 25 % des Ver.-Werts der Einheit\\nreduziert (ausgenommen Spezialangriffe mit Fl\u00e4-\\nchenwirkung) und sie f\u00fchrt im Kampf einen garan-\\ntierten Folgeangriff aus.\\n\\nInitiiert der Gegner den Kampf, ist Ver. der Ein-\\nheit \u2265 Ver. des Gegners +5 und ist die Anzahl der\\nFelder vom Feld der Einheit bis zum Feld des\\nGegners \u2265 4 oder handelt es sich in diesem Zug\\num den ersten Kampf der Einheit, der durch den\\nGegner initiiert wurde, bei dem die Anzahl der\\nFelder vom Feld der Einheit bis zum Feld des\\nGegners \u2264 3 ist, wird der Schaden durch den\\nFolgeangriff des Gegners im Kampf auf max. 1\\nreduziert."
 	},
@@ -606,6 +626,14 @@
 	{
 		"key": "MSID_H_\u76fe\u306e\u8b77\u308a\u624b\u30fb\u9060\u30fb\u8328_NOSKW",
 		"value": "$aGreift ein Gegner mit Rw. = 2 einen Verb\u00fcndeten\\nim Umkreis von 2 Feldern der Einheit an, wirkt\\n\u3010Schutz\u3011auf die Einheit.\\n\\nIst die Rw. des Gegners = 2, erh\u00e4lt die Einheit\\nVer./Res. +4, der Schaden durch den ersten\\nAngriff des Gegners wird im Kampf um 5 ver-\\nringert (normalerweise bezieht sich \"erster An-\\ngriff\" auf den ersten Schlag; bei Effekten, die \"Ein-\\nheit greift 2-mal an\" gew\u00e4hren, sind der erste und\\nzweite Schlag gemeint) und der n\u00e4chste Angriff\\nder Einheit f\u00fcgt zus\u00e4tzlichen Schaden in H\u00f6he\\nvon 40 % des durch den Angriff des Gegners\\nzugef\u00fcgten Schadens vor s\u00e4mtlichen Verrin-\\ngerungen zu (wird nach dem Kampf zur\u00fcckge-\\nsetzt; bei mehreren \u00e4hnlichen Effekten wird nur\\nder h\u00f6chste angewandt)."
+	},
+	{
+		"key": "MSID_H_\u76fe\u306e\u8b77\u308a\u624b\u30fb\u9060\u30fb\u8328_SKWINFO",
+		"value": "\u3010Schutz\u3011\\nMSKW_\u8b77\u308a\u624b_Data_v1006c_legend"
+	},
+	{
+		"key": "MSKW_\u8b77\u308a\u624b_Data_v1006c_legend",
+		"value": "Die Einheit nimmt anstelle des Verb\u00fcndeten\\nseinen Platz auf dem Feld ein, tritt an dessen\\nStelle in den Kampf und erh\u00e4lt alle Effekte, die\\nnach dem Kampf zum Tragen kommen.\\n\\n\"Schutz\" wird nicht ausgel\u00f6st, wenn der\\nVerb\u00fcndete auf einem Feld steht, auf das sich\\ndie Einheit nicht bewegen kann, oder wenn\\nmehrere Einheiten w\u00e4hrend des gleichen\\nKampfs f\u00fcr \"Schutz\" infrage kommen. Wird\\n\"Schutz\" ausgel\u00f6st, werden jene F\u00e4higkeiten\\naufgehoben, die sich auf die Bewegung nach\\ndem Kampf auswirken."
 	},
 	{
 		"key": "MID_STAGE_HONOR_L0102",
