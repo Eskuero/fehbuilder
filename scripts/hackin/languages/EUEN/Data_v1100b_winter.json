@@ -1,0 +1,702 @@
+[
+	{
+		"key": "MDAID_\u65c5\u5148\u306e\u51ac\u796d\u306e\u9aea\u98fe\u308a",
+		"value": "Winter Mistletoe"
+	},
+	{
+		"key": "MDAID_H_\u65c5\u5148\u306e\u51ac\u796d\u306e\u9aea\u98fe\u308a",
+		"value": "Proof that two Heroes bested a boss\\non their journeys together. Serves as\\na souvenir from their travels."
+	},
+	{
+		"key": "MID_ENHANCE_FORMAL_HELP_121",
+		"value": "Grants Atk/Spd/Def/Res+5 to unit and reduces\\ndamage from foe's first attack to a maximum\\nof 1 during combat (\"first attack\" normally\\nmeans only the first strike; for effects that\\ngrant \"unit attacks twice,\" it means the first and\\nsecond strikes; damage reduction effect only\\napplies once per turn on player phase and\\nenemy phase for the entire map; effect only\\ntriggers when attacked during combat).\\n(For 1 turn.)"
+	},
+	{
+		"key": "MID_ENHANCE_HELP_121",
+		"value": "Once per turn, sets foe first-attack damage to 1\\n  (including second attacks)"
+	},
+	{
+		"key": "MID_MISSION_S202612JOURNEY02_TITLE",
+		"value": "Heroes Journey"
+	},
+	{
+		"key": "MID_MISSION_S202612JOURNEY02_A1",
+		"value": "Clear Heroes Journey"
+	},
+	{
+		"key": "MID_MISSION_H_S202612JOURNEY02_A1",
+		"value": "Clear Heroes Journey."
+	},
+	{
+		"key": "MID_MISSION_S202612JOURNEY02_A2",
+		"value": "Clear Heroes Journey"
+	},
+	{
+		"key": "MID_MISSION_H_S202612JOURNEY02_A2",
+		"value": "Clear Heroes Journey."
+	},
+	{
+		"key": "MID_MISSION_S202612KIZUNA01_TITLE",
+		"value": "Bound Hero Battle"
+	},
+	{
+		"key": "MID_MISSION_S202612KIZUNA01_A1",
+		"value": "Clear Bound Hero Battle"
+	},
+	{
+		"key": "MID_MISSION_H_S202612KIZUNA01_A1",
+		"value": "Clear the Bound Hero Battle against Sigurd &\\nQuan with Sharena: Princess of Askr on\\nyour team."
+	},
+	{
+		"key": "MID_MISSION_S202612KIZUNA01_A2",
+		"value": "Clear Bound Hero Battle"
+	},
+	{
+		"key": "MID_MISSION_H_S202612KIZUNA01_A2",
+		"value": "Clear the Bound Hero Battle against Sigurd &\\nQuan on Lunatic or higher difficulty with\\nAnna: Commander on your team."
+	},
+	{
+		"key": "MID_MISSION_S202612KIZUNA01_A3",
+		"value": "Defeat Sigurd"
+	},
+	{
+		"key": "MID_MISSION_H_S202612KIZUNA01_A3",
+		"value": "Defeat Sigurd: Holy Knight at level 40 or\\nhigher with Sharena: Princess of Askr."
+	},
+	{
+		"key": "MID_MISSION_S202612KIZUNA01_A4",
+		"value": "Defeat Quan"
+	},
+	{
+		"key": "MID_MISSION_H_S202612KIZUNA01_A4",
+		"value": "Defeat Quan: Luminous Lancer at level 40 or\\nhigher with Anna: Commander."
+	},
+	{
+		"key": "MID_MISSION_S202612KIZUNA01_A5",
+		"value": "Clear Bound Hero Battle"
+	},
+	{
+		"key": "MID_MISSION_H_S202612KIZUNA01_A5",
+		"value": "Clear the Bound Hero Battle against Sigurd &\\nQuan on Lunatic or higher difficulty using\\nonly cavalry allies."
+	},
+	{
+		"key": "MID_MISSION_S202612SENKA01_DAILY_TITLE",
+		"value": "Tempest Trials"
+	},
+	{
+		"key": "MID_MISSION_S202612SENKA01_DAILY_A1",
+		"value": "Clear Trial"
+	},
+	{
+		"key": "MID_MISSION_H_S202612SENKA01_DAILY_A1",
+		"value": "Clear one of the final maps in Tempest Trials."
+	},
+	{
+		"key": "MID_MISSION_S202612SENKA01_DAILY_A2",
+		"value": "Clear Trial"
+	},
+	{
+		"key": "MID_MISSION_H_S202612SENKA01_DAILY_A2",
+		"value": "Clear one of the final maps in Tempest Trials."
+	},
+	{
+		"key": "MID_MISSION_S202612SENKA01_DAILY_A3",
+		"value": "Clear Trial"
+	},
+	{
+		"key": "MID_MISSION_H_S202612SENKA01_DAILY_A3",
+		"value": "Clear one of the final maps in Tempest Trials."
+	},
+	{
+		"key": "MID_MISSION_S202612SENKA01_DAILY_A4",
+		"value": "Clear Trial"
+	},
+	{
+		"key": "MID_MISSION_H_S202612SENKA01_DAILY_A4",
+		"value": "Clear one of the final maps in Tempest Trials."
+	},
+	{
+		"key": "MID_MISSION_S202612SENKA02_DAILY_TITLE",
+		"value": "Tempest Trials"
+	},
+	{
+		"key": "MID_MISSION_S202612SENKA02_DAILY_A1",
+		"value": "Clear Trial"
+	},
+	{
+		"key": "MID_MISSION_H_S202612SENKA02_DAILY_A1",
+		"value": "Clear one of the final maps in Tempest Trials."
+	},
+	{
+		"key": "MID_MISSION_S202612SENKA02_DAILY_A2",
+		"value": "Clear Trial"
+	},
+	{
+		"key": "MID_MISSION_H_S202612SENKA02_DAILY_A2",
+		"value": "Clear one of the final maps in Tempest Trials."
+	},
+	{
+		"key": "MID_MISSION_S202612SENKA02_DAILY_A3",
+		"value": "Clear Trial"
+	},
+	{
+		"key": "MID_MISSION_H_S202612SENKA02_DAILY_A3",
+		"value": "Clear one of the final maps in Tempest Trials."
+	},
+	{
+		"key": "MID_MISSION_S202612SENKA02_DAILY_A4",
+		"value": "Clear Trial"
+	},
+	{
+		"key": "MID_MISSION_H_S202612SENKA02_DAILY_A4",
+		"value": "Clear one of the final maps in Tempest Trials."
+	},
+	{
+		"key": "MID_MISSION_W_S202612STORY_P01_TITLE",
+		"value": "Festival Roots"
+	},
+	{
+		"key": "MID_MISSION_W_S202612STORY_P01_A1",
+		"value": "Clear P131-1 on Lunatic"
+	},
+	{
+		"key": "MID_MISSION_H_W_S202612STORY_P01_A1",
+		"value": "Clear Paralogue 131: Part 1 on Lunatic\\ndifficulty with a sword ally on your team.\\n(Allies deployed as cohorts using Pair Up\\ndo not count.) All four allies must survive."
+	},
+	{
+		"key": "MID_MISSION_W_S202612STORY_P01_A2",
+		"value": "Clear P131-2 on Lunatic"
+	},
+	{
+		"key": "MID_MISSION_H_W_S202612STORY_P01_A2",
+		"value": "Clear Paralogue 131: Part 2 on Lunatic\\ndifficulty with a lance ally on your team.\\n(Allies deployed as cohorts using Pair Up\\ndo not count.) All four allies must survive."
+	},
+	{
+		"key": "MID_MISSION_W_S202612STORY_P01_A3",
+		"value": "Clear P131-3 on Lunatic"
+	},
+	{
+		"key": "MID_MISSION_H_W_S202612STORY_P01_A3",
+		"value": "Clear Paralogue 131: Part 3 on Lunatic\\ndifficulty with an axe ally on your team.\\n(Allies deployed as cohorts using Pair Up\\ndo not count.) All four allies must survive."
+	},
+	{
+		"key": "MPID_\u6bd4\u7ffc\u30d5\u30a9\u30c8\u30ca",
+		"value": "Fortuna"
+	},
+	{
+		"key": "MPID_SEARCH_\u6bd4\u7ffc\u30d5\u30a9\u30c8\u30ca",
+		"value": "Fortuna"
+	},
+	{
+		"key": "MPID_\u9b54\u5668\u51ac\u796d\u30b3\u30a6\u30ab",
+		"value": "Hong Hua"
+	},
+	{
+		"key": "MPID_SEARCH_\u9b54\u5668\u51ac\u796d\u30b3\u30a6\u30ab",
+		"value": "Hong Hua"
+	},
+	{
+		"key": "MPID_\u51ac\u796d\u30e6\u30fc\u30ea\u30b9",
+		"value": "Yuri"
+	},
+	{
+		"key": "MPID_SEARCH_\u51ac\u796d\u30e6\u30fc\u30ea\u30b9",
+		"value": "Yuri"
+	},
+	{
+		"key": "MPID_\u51ac\u796d\u30a8\u30ea\u30f3\u30b7\u30a2",
+		"value": "Elincia"
+	},
+	{
+		"key": "MPID_SEARCH_\u51ac\u796d\u30a8\u30ea\u30f3\u30b7\u30a2",
+		"value": "Elincia"
+	},
+	{
+		"key": "MPID_\u30a4\u30b7\u30e5\u30de\u30fc\u30eb\u7537",
+		"value": "Eshmel"
+	},
+	{
+		"key": "MPID_SEARCH_\u30a4\u30b7\u30e5\u30de\u30fc\u30eb\u7537",
+		"value": "Eshmel"
+	},
+	{
+		"key": "MPID_\u5973\u306e\u5b50",
+		"value": "Girl"
+	},
+	{
+		"key": "MPID_SEARCH_\u5973\u306e\u5b50",
+		"value": "Girl"
+	},
+	{
+		"key": "MPID_HONOR_\u6bd4\u7ffc\u30d5\u30a9\u30c8\u30ca",
+		"value": "Snowy Feathers"
+	},
+	{
+		"key": "MPID_HONOR_\u9b54\u5668\u51ac\u796d\u30b3\u30a6\u30ab",
+		"value": "Merry Vermilion"
+	},
+	{
+		"key": "MPID_HONOR_\u51ac\u796d\u30e6\u30fc\u30ea\u30b9",
+		"value": "Fading Shadow"
+	},
+	{
+		"key": "MPID_HONOR_\u51ac\u796d\u30a8\u30ea\u30f3\u30b7\u30a2",
+		"value": "Serene Heart"
+	},
+	{
+		"key": "MPID_H_\u6bd4\u7ffc\u30d5\u30a9\u30c8\u30ca",
+		"value": "The Goddess of Fate and the Promised One\\ndescend from the heavens as winter envoys.\\nThey enjoy a moment of festivity in a silvered\\nland. Appear in Fire Emblem: Fortune's Weave."
+	},
+	{
+		"key": "MPID_H_\u9b54\u5668\u51ac\u796d\u30b3\u30a6\u30ab",
+		"value": "A woman who aided in the creation of the\\nPromised One now devotes all her strength to\\nthe winter festival to atone for past sins.\\nAppears in Fire Emblem: Fortune's Weave."
+	},
+	{
+		"key": "MPID_H_\u51ac\u796d\u30e6\u30fc\u30ea\u30b9",
+		"value": "Fascinated by the banquets of Askr and their\\nsweet flavors. Amidst the hubbub, he is\\nimpressed by the origins of the festival.\\nAppears in Fire Emblem: Three Houses."
+	},
+	{
+		"key": "MPID_H_\u51ac\u796d\u30a8\u30ea\u30f3\u30b7\u30a2",
+		"value": "The queen of Crimea participates in Askr's\\nwinter festival. Intently watches over the smiles\\nof the children. Appears in Fire Emblem:\\nRadiant Dawn."
+	},
+	{
+		"key": "MPID_VOICE_\u6bd4\u7ffc\u30d5\u30a9\u30c8\u30ca",
+		"value": "Cassandra Lee Morris + Joshua Waters"
+	},
+	{
+		"key": "MPID_VOICE_\u9b54\u5668\u51ac\u796d\u30b3\u30a6\u30ab",
+		"value": "Jennifer Sun Bell"
+	},
+	{
+		"key": "MPID_VOICE_\u51ac\u796d\u30e6\u30fc\u30ea\u30b9",
+		"value": "Alejandro Saab"
+	},
+	{
+		"key": "MPID_VOICE_\u51ac\u796d\u30a8\u30ea\u30f3\u30b7\u30a2",
+		"value": "Heather Gonzalez"
+	},
+	{
+		"key": "MPID_ILLUST_\u6bd4\u7ffc\u30d5\u30a9\u30c8\u30ca",
+		"value": "Nishiki Areku (\u897f\u6728\u3042\u308c\u304f)"
+	},
+	{
+		"key": "MPID_ILLUST_\u9b54\u5668\u51ac\u796d\u30b3\u30a6\u30ab",
+		"value": "bonko (\u307c\u3093\u3053)"
+	},
+	{
+		"key": "MPID_ILLUST_\u51ac\u796d\u30e6\u30fc\u30ea\u30b9",
+		"value": "Waiatto (\u308f\u3044\u3042\u3063\u3068)"
+	},
+	{
+		"key": "MPID_ILLUST_\u51ac\u796d\u30a8\u30ea\u30f3\u30b7\u30a2",
+		"value": "Kippu (\u5207\u7b26)"
+	},
+	{
+		"key": "MPID_LEGEND_\u6bd4\u7ffc\u30d5\u30a9\u30c8\u30ca",
+		"value": "(Duo Skills can be used once per map by\\ntapping the Duo button. Duo Skills cannot\\nbe used by units deployed using Pair Up.)\\n(When unit has a status or a skill that enables\\nuse of a Style, Duo Skills and Harmonized Skills\\ncannot be used while unit can take an action\\n(those skills can be used after unit has acted).)\\n\\nStandard Effect 1: Duel\\nIf unit is 5\u2605 and level 40 and unit's stats total\\nless than 225, treats unit's stats as 225 in\\nmodes like Arena. (Higher-scoring opponents\\nwill appear. Stat total calculation excludes any\\nvalues added by merges and skills.)"
+	},
+	{
+		"key": "MID_TIPS_Summon_v1100b_winter_01_\u6bd4\u7ffc\u30d5\u30a9\u30c8\u30ca",
+		"value": "Hasten to protect allies on the front\\nline! Grant allies strength and extra\\nactions, entrusting victory to them!"
+	},
+	{
+		"key": "MID_TIPS_Summon_v1100b_winter_01_\u9b54\u5668\u51ac\u796d\u30b3\u30a6\u30ab",
+		"value": "Effective against colorless foes! Can\\nunleash a barrage of Specials as her\\nmagic power steadily grows!"
+	},
+	{
+		"key": "MID_TIPS_Summon_v1100b_winter_01_\u51ac\u796d\u30e6\u30fc\u30ea\u30b9",
+		"value": "Sows chaos on the battlefield with\\nFoul Play! Prevents counterattacks\\nand strikes three times!"
+	},
+	{
+		"key": "MID_TIPS_Summon_v1100b_winter_01_\u51ac\u796d\u30a8\u30ea\u30f3\u30b7\u30a2",
+		"value": "Raises ally morale and makes foes\\nfalter! Delivers four attacks, including\\ntwo devastating Specials!"
+	},
+	{
+		"key": "MID_REALTIME_PVP_SKILL_\u591a\u60c5\u591a\u611f",
+		"value": "Tenderhearted"
+	},
+	{
+		"key": "MID_REALTIME_PVP_SKILL_H_\u591a\u60c5\u591a\u611f",
+		"value": "$aAt start of turns 2 through 5, grants\u3010Perform\u3011\\nand\u3010Empathy\u3011to captain for 1 turn.\\n\\n\u3010Perform\u3011\\nAfter unit acts (if Canto triggers, after Canto;\\nincluding cases where action is ended due to\\nCanto Control), grants another action to unit,\\nand if Canto has already been triggered,\\nre-enables Canto (does not trigger when\\nanother effect that grants another action\\nto unit has been triggered).\\n\\nAfter the above effect has been triggered,\\ncancels Perform granted to your army\\n(including Pair Up cohorts).\\n\\n(This status cannot be granted to Heroes\\nwith Sing or Dance.)\\n\\n\u3010Empathy\u3011\\nGrants bonus to unit's Atk/Spd/Def/Res =\\nnumber of types of Bonus effects, excluding\\nstat bonuses, and Penalty effects, excluding\\nstat penalties, active on player team and\\nenemy team during combat (max 7)."
+	},
+	{
+		"key": "MID_REALTIME_PVP_SKILL_H_\u591a\u60c5\u591a\u611f_NOSKW",
+		"value": "$aAt start of turns 2 through 5, grants\u3010Perform\u3011\\nand\u3010Empathy\u3011to captain for 1 turn."
+	},
+	{
+		"key": "MID_REALTIME_PVP_SKILL_H_\u591a\u60c5\u591a\u611f_SKWINFO",
+		"value": "\u3010Perform\u3011\\nMSKW_\u6b4c\u3046\u3001\u8e0a\u308b_Data_v1100b_winter\\n\u3010Empathy\u3011\\nMSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1100b_winter"
+	},
+	{
+		"key": "MSKW_\u6b4c\u3046\u3001\u8e0a\u308b_Data_v1100b_winter",
+		"value": "After unit acts (if Canto triggers, after Canto;\\nincluding cases where action is ended due to\\nCanto Control), grants another action to unit,\\nand if Canto has already been triggered,\\nre-enables Canto (does not trigger when\\nanother effect that grants another action\\nto unit has been triggered).\\n\\nAfter the above effect has been triggered,\\ncancels Perform granted to your army\\n(including Pair Up cohorts).\\n\\n(This status cannot be granted to Heroes\\nwith Sing or Dance.)"
+	},
+	{
+		"key": "MSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1100b_winter",
+		"value": "Grants bonus to unit's Atk/Spd/Def/Res =\\nnumber of types of Bonus effects, excluding\\nstat bonuses, and Penalty effects, excluding\\nstat penalties, active on player team and\\nenemy team during combat (max 7)."
+	},
+	{
+		"key": "MSID_\u5973\u738b\u306e\u51ac\u796d\u306e\u5f13",
+		"value": "Royal Frost Bow"
+	},
+	{
+		"key": "MSID_SEARCH_\u5973\u738b\u306e\u51ac\u796d\u306e\u5f13",
+		"value": "Royal Frost Bow"
+	},
+	{
+		"key": "MSID_\u51cd\u6708\u306e\u8056\u591c\u306e\u9418",
+		"value": "Moonlit Yule Bell"
+	},
+	{
+		"key": "MSID_SEARCH_\u51cd\u6708\u306e\u8056\u591c\u306e\u9418",
+		"value": "Moonlit Yule Bell"
+	},
+	{
+		"key": "MSID_\u9b54\u5668\u30fb\u51ac\u796d\u306e\u30b1\u30fc\u30ad",
+		"value": "Arcane Dessert"
+	},
+	{
+		"key": "MSID_SEARCH_\u9b54\u5668\u30fb\u51ac\u796d\u306e\u30b1\u30fc\u30ad",
+		"value": "Arcane Dessert"
+	},
+	{
+		"key": "MSID_\u904b\u547d\u3068\u6551\u6e08\u306e\u8056\u5177",
+		"value": "Fated Salvation"
+	},
+	{
+		"key": "MSID_SEARCH_\u904b\u547d\u3068\u6551\u6e08\u306e\u8056\u5177",
+		"value": "Fated Salvation"
+	},
+	{
+		"key": "MSID_\u9b54\u529b\u5897\u5e45",
+		"value": "Amplify Magic"
+	},
+	{
+		"key": "MSID_SEARCH_\u9b54\u529b\u5897\u5e45",
+		"value": "Amplify Magic"
+	},
+	{
+		"key": "MSID_\u727d\u5236\u5c04\u6483\u30fb\u653b\u901f\u5438\u53ce",
+		"value": "A/S Taker Quell"
+	},
+	{
+		"key": "MSID_SEARCH_\u727d\u5236\u5c04\u6483\u30fb\u653b\u901f\u5438\u53ce",
+		"value": "A/S Taker Quell"
+	},
+	{
+		"key": "MSID_\u6d41\u8a00\u30fb\u8d85\u795e\u901f",
+		"value": "Puissant Rumor"
+	},
+	{
+		"key": "MSID_SEARCH_\u6d41\u8a00\u30fb\u8d85\u795e\u901f",
+		"value": "Puissant Rumor"
+	},
+	{
+		"key": "MSID_\u9060\u8ddd\u96e2\u30d6\u30ec\u30b9",
+		"value": "Faraway Breath"
+	},
+	{
+		"key": "MSID_SEARCH_\u9060\u8ddd\u96e2\u30d6\u30ec\u30b9",
+		"value": "Faraway Breath"
+	},
+	{
+		"key": "MSID_\u9b54\u306e\u795e\u9ac4\u30fb\u9d09",
+		"value": "Demonic Raven"
+	},
+	{
+		"key": "MSID_SEARCH_\u9b54\u306e\u795e\u9ac4\u30fb\u9d09",
+		"value": "Demonic Raven"
+	},
+	{
+		"key": "MSID_\u904b\u547d\u306e\u5973\u795e",
+		"value": "Goddess of Fate"
+	},
+	{
+		"key": "MSID_SEARCH_\u904b\u547d\u306e\u5973\u795e",
+		"value": "Goddess of Fate"
+	},
+	{
+		"key": "MSID_\u6b63\u771f\u30c9\u30ed\u30fc\u30df\u306e\u9396\u74b0",
+		"value": "Pure Dromi"
+	},
+	{
+		"key": "MSID_SEARCH_\u6b63\u771f\u30c9\u30ed\u30fc\u30df\u306e\u9396\u74b0",
+		"value": "Pure Dromi"
+	},
+	{
+		"key": "MSID_\u771f\u30af\u30ea\u30df\u30a2\u306e\u5fc3",
+		"value": "Spirit of Crimea"
+	},
+	{
+		"key": "MSID_SEARCH_\u771f\u30af\u30ea\u30df\u30a2\u306e\u5fc3",
+		"value": "Spirit of Crimea"
+	},
+	{
+		"key": "MSID_H_\u5973\u738b\u306e\u51ac\u796d\u306e\u5f13",
+		"value": "$aAccelerates Special trigger (cooldown count-1).\\nEffective against flying foes.\\n\\nAt start of player phase or enemy phase,\\ngrants Atk/Spd+6,\u3010Empathy\u3011, and \"grants\\nSpecial cooldown charge +1 per attack (only\\nhighest value applied; does not stack)\" to unit\\nand allies within 2 spaces of unit for 1 turn.\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\\n+25 damage (excluding area-of-effect\\nSpecials), and reduces damage from foe's\\nattacks by 15 during combat (excluding\\narea-of-effect Specials). If unit's Spd \u2265 foe's\\nSpd+5 or unit's Res \u2265 foe's Res+5, unit attacks\\ntwice during combat, and also, if unit initiates\\ncombat, reduces damage from foe's first attack\\nto a maximum of 1 during combat (\"first attack\"\\nnormally means only the first strike; for effects\\nthat grant \"unit attacks twice,\" it means the first\\nand second strikes).\\n\\n\u3010Empathy\u3011\\nGrants bonus to unit's Atk/Spd/Def/Res =\\nnumber of types of Bonus effects, excluding\\nstat bonuses, and Penalty effects, excluding\\nstat penalties, active on player team and\\nenemy team during combat (max 7)."
+	},
+	{
+		"key": "MSID_H_\u5973\u738b\u306e\u51ac\u796d\u306e\u5f13_NOSKW",
+		"value": "$aAccelerates Special trigger (cooldown count-1).\\nEffective against flying foes.\\n\\nAt start of player phase or enemy phase,\\ngrants Atk/Spd+6,\u3010Empathy\u3011, and \"grants\\nSpecial cooldown charge +1 per attack (only\\nhighest value applied; does not stack)\" to unit\\nand allies within 2 spaces of unit for 1 turn.\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\\n+25 damage (excluding area-of-effect\\nSpecials), and reduces damage from foe's\\nattacks by 15 during combat (excluding\\narea-of-effect Specials). If unit's Spd \u2265 foe's\\nSpd+5 or unit's Res \u2265 foe's Res+5, unit attacks\\ntwice during combat, and also, if unit initiates\\ncombat, reduces damage from foe's first attack\\nto a maximum of 1 during combat (\"first attack\"\\nnormally means only the first strike; for effects\\nthat grant \"unit attacks twice,\" it means the first\\nand second strikes)."
+	},
+	{
+		"key": "MSID_H_\u5973\u738b\u306e\u51ac\u796d\u306e\u5f13_SKWINFO",
+		"value": "\u3010Empathy\u3011\\nMSKW_\u591a\u611f_\u88dc\u8db3\u77ed_Data_v1100b_winter"
+	},
+	{
+		"key": "MSID_H_\u51cd\u6708\u306e\u8056\u591c\u306e\u9418",
+		"value": "$aAccelerates Special trigger (cooldown count-1).\\n\\nWhen unit is in combat, foes' Savior effects\\nwill not trigger.\\n\\nAfter unit acts (if Canto triggers, after Canto),\\ninflicts\u3010Panic\u3011,\u3010Def Shackle\u3011, and status\\npreventing counterattacks on closest foes and\\nfoes within 2 spaces of those foes through their\\nnext actions.\\n\\nAfter Canto (including cases where action is\\nended due to Canto Control), if unit has used\\nan Assist skill on the current turn, grants\\nanother action to unit, and re-enables Canto\\n(once per turn; does not trigger when affected\\nby effects of traps in Aether Raids during\\nCanto).\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\\n+25 damage (excluding area-of-effect\\nSpecials), reduces damage from foe's attacks\\nby 15 (excluding area-of-effect Specials), and\\nneutralizes effects that guarantee foe's\\nfollow-up attacks and effects that prevent\\nunit's follow-up attacks during combat.\\n\\nEffect:\u3010Dagger \uff17\u3011\\n\\n\u3010Panic\u3011\\nConverts bonuses on unit into penalties.\\n\\n\u3010Def Shackle\u3011\\nInflicts penalty on unit's Def during combat =\\nnumber of Penalty effects active on unit + 4,\\nexcluding stat penalties (max 8).\\n\\n\u3010Dagger \uff17\u3011\\nAfter combat, if unit attacked, inflicts\\nDef/Res-\uff17 on target and foes within\\n2 spaces of target through their next actions."
+	},
+	{
+		"key": "MSID_H_\u51cd\u6708\u306e\u8056\u591c\u306e\u9418_NOSKW",
+		"value": "$aAccelerates Special trigger (cooldown count-1).\\n\\nWhen unit is in combat, foes' Savior effects\\nwill not trigger.\\n\\nAfter unit acts (if Canto triggers, after Canto),\\ninflicts\u3010Panic\u3011,\u3010Def Shackle\u3011, and status\\npreventing counterattacks on closest foes and\\nfoes within 2 spaces of those foes through their\\nnext actions.\\n\\nAfter Canto (including cases where action is\\nended due to Canto Control), if unit has used\\nan Assist skill on the current turn, grants\\nanother action to unit, and re-enables Canto\\n(once per turn; does not trigger when affected\\nby effects of traps in Aether Raids during\\nCanto).\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\\n+25 damage (excluding area-of-effect\\nSpecials), reduces damage from foe's attacks\\nby 15 (excluding area-of-effect Specials), and\\nneutralizes effects that guarantee foe's\\nfollow-up attacks and effects that prevent\\nunit's follow-up attacks during combat.\\n\\nEffect:\u3010Dagger \uff17\u3011"
+	},
+	{
+		"key": "MSID_H_\u51cd\u6708\u306e\u8056\u591c\u306e\u9418_SKWINFO",
+		"value": "\u3010Panic\u3011\\nMSKW_\u30d1\u30cb\u30c3\u30af_\u77ed_Data_v1100b_winter\\n\u3010Def Shackle\u3011\\nMSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1100b_winter\\n\u3010Dagger \uff17\u3011\\nMSKW_\u6697\u5668_\uff17_Data_v1100b_winter"
+	},
+	{
+		"key": "MSKW_\u30d1\u30cb\u30c3\u30af_\u77ed_Data_v1100b_winter",
+		"value": "Converts bonuses on unit into penalties."
+	},
+	{
+		"key": "MSKW_\u5b88\u5099\u306e\u67b7_\u77ed_Data_v1100b_winter",
+		"value": "Inflicts penalty on unit's Def during combat =\\nnumber of Penalty effects active on unit + 4,\\nexcluding stat penalties (max 8)."
+	},
+	{
+		"key": "MSKW_\u6697\u5668_\uff17_Data_v1100b_winter",
+		"value": "After combat, if unit attacked, inflicts\\nDef/Res-\uff17 on target and foes within\\n2 spaces of target through their next actions."
+	},
+	{
+		"key": "MSID_H_\u9b54\u5668\u30fb\u51ac\u796d\u306e\u30b1\u30fc\u30ad",
+		"value": "$aAccelerates Special trigger (cooldown count-1).\\nUnit can counterattack regardless of foe's range.\\n\\nFor foes within 3 rows or 3 columns centered\\non unit, inflicts Atk/Spd/Def/Res-5 on foe, foe\\nsuffers +10 damage (excluding area-of-effect\\nSpecials), and reduces the percentage of foe's\\nnon-Special \"reduce damage by X%\" skills by\\n50% during combat (excluding area-of-effect\\nSpecials).\\n\\nGrants Atk/Spd/Def/Res+11 to unit, unit deals\\n+25 damage (excluding area-of-effect\\nSpecials), and reduces damage from foe's\\nattacks by 15 during combat (excluding\\narea-of-effect Specials), and restores 10 HP to\\nunit after combat.\\n\\nUnit can use the following\u3010Range+ Arcane Style\u3011:\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015 Arcane Dessert Style \u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nUnit can attack foes 3 spaces away (unit\\ncannot attack foes 2 spaces away).\\n\\nUnit deals +10 damage during combat\\n(excluding area-of-effect Specials).\\nThis Style can be used only once per turn.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n\\n\u3010Range+ Arcane Style\u3011\\nChange Style using the Style button at the\\nbottom of the screen.\\n\\nA unit's Style is only active when that unit is\\ntaking an action. If unit is deployed using\\nPair Up or is equipped with skills (excluding\\nstatus effects) that can trigger other Styles,\\nthis arcane weapon's Style does not take\\neffect (the Styles of the other skills can\\nstill be triggered).\\n\\nCannot move through spaces within X spaces\\nof foe that has triggered the Bulwark effect\\n(does not apply if unit has a Pass skill;\\nX = unit's Range when using this Style).\\nUnit suffers a counterattack if any of the\\nfollowing conditions are met: foe is armored\\nwith Range = unit's Range prior to using this\\nStyle, foe can counterattack regardless of\\nunit's range, or foe's Range is the same as the\\ndistance between unit and foe. After-combat\\nmovement effects do not occur. Skill effect's\\nRange is treated as the unit's Range prior to\\nusing this Style."
+	},
+	{
+		"key": "MSID_H_\u9b54\u5668\u30fb\u51ac\u796d\u306e\u30b1\u30fc\u30ad_NOSKW",
+		"value": "$aAccelerates Special trigger (cooldown count-1).\\nUnit can counterattack regardless of foe's range.\\n\\nFor foes within 3 rows or 3 columns centered\\non unit, inflicts Atk/Spd/Def/Res-5 on foe, foe\\nsuffers +10 damage (excluding area-of-effect\\nSpecials), and reduces the percentage of foe's\\nnon-Special \"reduce damage by X%\" skills by\\n50% during combat (excluding area-of-effect\\nSpecials).\\n\\nGrants Atk/Spd/Def/Res+11 to unit, unit deals\\n+25 damage (excluding area-of-effect\\nSpecials), and reduces damage from foe's\\nattacks by 15 during combat (excluding\\narea-of-effect Specials), and restores 10 HP to\\nunit after combat.\\n\\nUnit can use the following\u3010Range+ Arcane Style\u3011:\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015 Arcane Dessert Style \u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nUnit can attack foes 3 spaces away (unit\\ncannot attack foes 2 spaces away).\\n\\nUnit deals +10 damage during combat\\n(excluding area-of-effect Specials).\\nThis Style can be used only once per turn.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
+	},
+	{
+		"key": "MSID_H_\u9b54\u5668\u30fb\u51ac\u796d\u306e\u30b1\u30fc\u30ad_SKWINFO",
+		"value": "\u3010Range+ Arcane Style\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u9b54\u5668_\u5c04\u7a0b\uff0b_Data_v1100b_winter"
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u9b54\u5668_\u5c04\u7a0b\uff0b_Data_v1100b_winter",
+		"value": "Change Style using the Style button at the\\nbottom of the screen.\\n\\nA unit's Style is only active when that unit is\\ntaking an action. If unit is deployed using\\nPair Up or is equipped with skills (excluding\\nstatus effects) that can trigger other Styles,\\nthis arcane weapon's Style does not take\\neffect (the Styles of the other skills can\\nstill be triggered).\\n\\nCannot move through spaces within X spaces\\nof foe that has triggered the Bulwark effect\\n(does not apply if unit has a Pass skill;\\nX = unit's Range when using this Style).\\nUnit suffers a counterattack if any of the\\nfollowing conditions are met: foe is armored\\nwith Range = unit's Range prior to using this\\nStyle, foe can counterattack regardless of\\nunit's range, or foe's Range is the same as the\\ndistance between unit and foe. After-combat\\nmovement effects do not occur. Skill effect's\\nRange is treated as the unit's Range prior to\\nusing this Style."
+	},
+	{
+		"key": "MSID_H_\u904b\u547d\u3068\u6551\u6e08\u306e\u8056\u5177",
+		"value": "$aEnables\u3010Canto (Dist. +1; Max \uff14)\u3011.\\nUnit can move through foes' spaces.\\n\\nIf foe's Range = 2, calculates damage using the\\nlower of foe's Def or Res.\\nAccelerates Special trigger (cooldown count-1).\\n\\nUnit can move to a space within 2 spaces of\\nany ally that has entered combat during the\\ncurrent turn.\\n\\nAllies within 2 spaces of unit can move to a\\nspace within 2 spaces of unit without being\\naffected by movement-obstruction effects\\nfrom skills.\\n\\nAt start of player phase or enemy phase,\\ngrants Atk/Spd+6,\u3010Truly Incited\u3011, and\\n\u3010Null Follow-Up\u3011to unit and allies within 2\\nspaces of unit for 1 turn.\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\\n+25 damage (excluding area-of-effect Specials),\\nreduces damage from foe's attacks by 15\\n(excluding area-of-effect Specials), and reduces\\ndamage from foe's Specials by an additional 15\\nduring combat (excluding area-of-effect\\nSpecials).\\n\\n\u3010Canto (Dist. +1; Max \uff14)\u3011\\nAfter an attack, Assist skill, or structure\\ndestruction, unit can move spaces = number\\nof spaces from start position to end position\\nof unit before the above, +1. (Max \uff14.)\\n\\n\u3010Truly Incited\u3011\\nGrants bonus to Atk/Spd/Def/Res during\\ncombat = number of spaces from start\\nposition to end position of whoever\\ninitiated combat \u00d7 2 (max 8).\\n\\n\u3010Null Follow-Up\u3011\\nIf unit's Spd > foe's Spd, neutralizes effects\\nthat guarantee foe's follow-up attacks and\\neffects that prevent unit's follow-up\\nattacks during combat."
+	},
+	{
+		"key": "MSID_H_\u904b\u547d\u3068\u6551\u6e08\u306e\u8056\u5177_NOSKW",
+		"value": "$aEnables\u3010Canto (Dist. +1; Max \uff14)\u3011.\\nUnit can move through foes' spaces.\\n\\nIf foe's Range = 2, calculates damage using the\\nlower of foe's Def or Res.\\nAccelerates Special trigger (cooldown count-1).\\n\\nUnit can move to a space within 2 spaces of\\nany ally that has entered combat during the\\ncurrent turn.\\n\\nAllies within 2 spaces of unit can move to a\\nspace within 2 spaces of unit without being\\naffected by movement-obstruction effects\\nfrom skills.\\n\\nAt start of player phase or enemy phase,\\ngrants Atk/Spd+6,\u3010Truly Incited\u3011, and\\n\u3010Null Follow-Up\u3011to unit and allies within 2\\nspaces of unit for 1 turn.\\n\\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\\n+25 damage (excluding area-of-effect Specials),\\nreduces damage from foe's attacks by 15\\n(excluding area-of-effect Specials), and reduces\\ndamage from foe's Specials by an additional 15\\nduring combat (excluding area-of-effect\\nSpecials)."
+	},
+	{
+		"key": "MSID_H_\u904b\u547d\u3068\u6551\u6e08\u306e\u8056\u5177_SKWINFO",
+		"value": "\u3010Canto (Dist. +1; Max \uff14)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\u88dc\u8db3\u77ed_\uff14_Data_v1100b_winter\\n\u3010Truly Incited\u3011\\nMSKW_\u771f\u596e\u6fc0_Data_v1100b_winter\\n\u3010Null Follow-Up\u3011\\nMSKW_\u898b\u5207\u308a\u30fb\u8ffd\u6483\u52b9\u679c_\u77ed_Data_v1100b_winter"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\uff0b\uff11\uff09_\u88dc\u8db3\u77ed_\uff14_Data_v1100b_winter",
+		"value": "After an attack, Assist skill, or structure\\ndestruction, unit can move spaces = number\\nof spaces from start position to end position\\nof unit before the above, +1. (Max \uff14.)"
+	},
+	{
+		"key": "MSKW_\u771f\u596e\u6fc0_Data_v1100b_winter",
+		"value": "Grants bonus to Atk/Spd/Def/Res during\\ncombat = number of spaces from start\\nposition to end position of whoever\\ninitiated combat \u00d7 2 (max 8)."
+	},
+	{
+		"key": "MSKW_\u898b\u5207\u308a\u30fb\u8ffd\u6483\u52b9\u679c_\u77ed_Data_v1100b_winter",
+		"value": "If unit's Spd > foe's Spd, neutralizes effects\\nthat guarantee foe's follow-up attacks and\\neffects that prevent unit's follow-up\\nattacks during combat."
+	},
+	{
+		"key": "MSID_H_\u9b54\u529b\u5897\u5e45",
+		"value": "$aEnables\u3010Canto (Dist.; Max \uff13, Min \uff11)\u3011.\\n\\nAt start of player phase or enemy phase, grants\\n\u3010Anathema\u3011and\u3010Preempt Pulse\u3011to unit and\\nallies within 2 spaces of unit for 1 turn.\\n\\nAfter unit acts (if Canto triggers, after Canto),\\ngrants Atk/Spd\u3010Great Talent\u3011+5 to unit.\\n\\nGrants Atk/Spd/Def/Res+10 to unit, unit deals\\n+7 damage (excluding area-of-effect Specials),\\nreduces damage from foe's attacks by 7\\n(excluding area-of-effect Specials), and\\nneutralizes effects that inflict \"Special cooldown\\ncharge -X\" on unit during combat. When Special\\ntriggers, unit deals damage = total value of\\nAtk/Spd\u3010Great Talent\u3011during combat\\n(excluding area-of-effect Specials).\\n\\nIf decreasing the Spd difference necessary to\\nmake a follow-up attack by 10 would allow unit\\nto trigger a follow-up attack (excluding\\nguaranteed or prevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011during combat.\\n\\n(This skill grants max of\u3010Great Talent\u3011+20.)\\n\\n\u3010Canto (Dist.; Max \uff13, Min \uff11)\u3011\\nAfter an attack, Assist skill, or structure\\ndestruction, unit can move spaces = number\\nof spaces from start position to end position\\nunit moved prior to taking action (max \uff13;\\nmin \uff11; if unit used a movement skill\\nthat warped them, unit can move \uff11 space(s).)\\n\\n\u3010Anathema\u3011\\nInflicts Spd/Def/Res-4 on foes within 3 spaces\\nof unit during combat.\\n\\n\u3010Preempt Pulse\u3011\\nGrants Special cooldown count-1 to unit\\nbefore unit's first attack during combat.\\n\\n\u3010Great Talent\u3011\\nAdds value of Great Talent (+X) to specified\\nstats (until end of battle; max value of X is\\ndetermined by the stat reaching the limit of 99,\\neach stat calculated separately and cannot\\nexceed max value for each skill; stat increases\\nare not treated as Bonus effects).\\n\\n\u3010Potent Follow 100%\u3011\\nTriggers an additional follow-up attack\\nimmediately after unit's standard follow-up\\nattack and deals damage = 100% of\\nunit's normal attack damage (if unit cannot\\nmake a follow-up attack, this effect triggers\\nwhen the standard follow-up attack would\\noccur; this effect is treated like a follow-up\\nattack, so effects like \"reduce damage by\\nX%\" still apply, but this effect is not affected\\nby effects that prevent follow-ups or\\n\"attacks twice\" effects; only highest\\nvalue applied; does not stack)."
+	},
+	{
+		"key": "MSID_H_\u9b54\u529b\u5897\u5e45_NOSKW",
+		"value": "$aEnables\u3010Canto (Dist.; Max \uff13, Min \uff11)\u3011.\\n\\nAt start of player phase or enemy phase, grants\\n\u3010Anathema\u3011and\u3010Preempt Pulse\u3011to unit and\\nallies within 2 spaces of unit for 1 turn.\\n\\nAfter unit acts (if Canto triggers, after Canto),\\ngrants Atk/Spd\u3010Great Talent\u3011+5 to unit.\\n\\nGrants Atk/Spd/Def/Res+10 to unit, unit deals\\n+7 damage (excluding area-of-effect Specials),\\nreduces damage from foe's attacks by 7\\n(excluding area-of-effect Specials), and\\nneutralizes effects that inflict \"Special cooldown\\ncharge -X\" on unit during combat. When Special\\ntriggers, unit deals damage = total value of\\nAtk/Spd\u3010Great Talent\u3011during combat\\n(excluding area-of-effect Specials).\\n\\nIf decreasing the Spd difference necessary to\\nmake a follow-up attack by 10 would allow unit\\nto trigger a follow-up attack (excluding\\nguaranteed or prevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011during combat.\\n\\n(This skill grants max of\u3010Great Talent\u3011+20.)"
+	},
+	{
+		"key": "MSID_H_\u9b54\u529b\u5897\u5e45_SKWINFO",
+		"value": "\u3010Canto (Dist.; Max \uff13, Min \uff11)\u3011\\nMSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1100b_winter\\n\u3010Anathema\u3011\\nMSKW_\u8d64\u306e\u546a\u3044_Data_v1100b_winter\\n\u3010Preempt Pulse\u3011\\nMSKW_\u521d\u6483\u306e\u9f13\u52d5_Data_v1100b_winter\\n\u3010Great Talent\u3011\\nMSKW_\u5927\u5668_Data_v1100b_winter\\n\u3010Potent Follow 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1100b_winter"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5\uff08\u30de\u30b9\u9593\u306e\u8ddd\u96e2\u3001\u6700\u4f4e\u3001\u6700\u5927\uff09_\u88dc\u8db3\u77ed_\uff11_\uff13_Data_v1100b_winter",
+		"value": "After an attack, Assist skill, or structure\\ndestruction, unit can move spaces = number\\nof spaces from start position to end position\\nunit moved prior to taking action (max \uff13;\\nmin \uff11; if unit used a movement skill\\nthat warped them, unit can move \uff11 space(s).)"
+	},
+	{
+		"key": "MSKW_\u8d64\u306e\u546a\u3044_Data_v1100b_winter",
+		"value": "Inflicts Spd/Def/Res-4 on foes within 3 spaces\\nof unit during combat."
+	},
+	{
+		"key": "MSKW_\u521d\u6483\u306e\u9f13\u52d5_Data_v1100b_winter",
+		"value": "Grants Special cooldown count-1 to unit\\nbefore unit's first attack during combat."
+	},
+	{
+		"key": "MSKW_\u5927\u5668_Data_v1100b_winter",
+		"value": "Adds value of Great Talent (+X) to specified\\nstats (until end of battle; max value of X is\\ndetermined by the stat reaching the limit of 99,\\neach stat calculated separately and cannot\\nexceed max value for each skill; stat increases\\nare not treated as Bonus effects)."
+	},
+	{
+		"key": "MSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1100b_winter",
+		"value": "Triggers an additional follow-up attack\\nimmediately after unit's standard follow-up\\nattack and deals damage = 100% of\\nunit's normal attack damage (if unit cannot\\nmake a follow-up attack, this effect triggers\\nwhen the standard follow-up attack would\\noccur; this effect is treated like a follow-up\\nattack, so effects like \"reduce damage by\\nX%\" still apply, but this effect is not affected\\nby effects that prevent follow-ups or\\n\"attacks twice\" effects; only highest\\nvalue applied; does not stack)."
+	},
+	{
+		"key": "MSID_H_\u727d\u5236\u5c04\u6483\u30fb\u653b\u901f\u5438\u53ce",
+		"value": "$aAt start of turn, grants Atk/Spd\u3010Great Talent\u3011+1\\nto unit.\\n\\nAfter combat, if unit attacked, grants\\nAtk/Spd\u3010Great Talent\u3011+4 to unit.\\n\\nInflicts Atk/Spd/Def-5 on foes within 3 rows or\\n3 columns centered on unit during combat.\\n\\nInflicts Atk/Spd/Def-4 on foe, unit deals\\n+15 damage (excluding area-of-effect\\nSpecials), reduces damage from foe's attacks\\nby 15 (excluding area-of-effect Specials), and\\nneutralizes effects that inflict \"Special cooldown\\ncharge -X\" on unit during combat.\\n\\n(This skill grants max of\u3010Great Talent\u3011+20.)\\n\\n\u3010Great Talent\u3011\\nAdds value of Great Talent (+X) to specified\\nstats (until end of battle; max value of X is\\ndetermined by the stat reaching the limit of 99,\\neach stat calculated separately and cannot\\nexceed max value for each skill; stat increases\\nare not treated as Bonus effects)."
+	},
+	{
+		"key": "MSID_H_\u727d\u5236\u5c04\u6483\u30fb\u653b\u901f\u5438\u53ce_NOSKW",
+		"value": "$aAt start of turn, grants Atk/Spd\u3010Great Talent\u3011+1\\nto unit.\\n\\nAfter combat, if unit attacked, grants\\nAtk/Spd\u3010Great Talent\u3011+4 to unit.\\n\\nInflicts Atk/Spd/Def-5 on foes within 3 rows or\\n3 columns centered on unit during combat.\\n\\nInflicts Atk/Spd/Def-4 on foe, unit deals\\n+15 damage (excluding area-of-effect\\nSpecials), reduces damage from foe's attacks\\nby 15 (excluding area-of-effect Specials), and\\nneutralizes effects that inflict \"Special cooldown\\ncharge -X\" on unit during combat.\\n\\n(This skill grants max of\u3010Great Talent\u3011+20.)"
+	},
+	{
+		"key": "MSID_H_\u727d\u5236\u5c04\u6483\u30fb\u653b\u901f\u5438\u53ce_SKWINFO",
+		"value": "\u3010Great Talent\u3011\\nMSKW_\u5927\u5668_Data_v1100b_winter"
+	},
+	{
+		"key": "MSID_H_\u6d41\u8a00\u30fb\u8d85\u795e\u901f",
+		"value": "$aAt start of turn and after unit acts (if Canto\\ntriggers, after Canto), inflicts Spd/Def-7,\\n\u3010Discord\u3011, and\u3010Spd Shackle\u3011on closest foes\\nand foes within 2 spaces of those foes through\\ntheir next actions.\\n\\nInflicts Spd/Def-4 on foe, unit deals damage =\\n20% of unit's Spd (excluding area-of-effect\\nSpecials), and reduces damage from foe's\\nattacks by 20% of unit's Spd during combat\\n(excluding area-of-effect Specials). If unit does\\nnot trigger the \"attacks twice\" effect and\\nif decreasing the Spd difference necessary to\\nmake a follow-up attack by 10 would allow unit\\nto trigger a follow-up attack (excluding\\nguaranteed or prevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011during combat.\\n\\n\u3010Discord\u3011\\nInflicts Atk/Spd/Def/Res-X on unit during\\ncombat (X = 2 + number of allies within\\n2 spaces of unit; max 5).\\n\\n\u3010Spd Shackle\u3011\\nInflicts penalty on unit's Spd during combat =\\nnumber of Penalty effects active on unit + 4,\\nexcluding stat penalties (max 8).\\n\\n\u3010Potent Follow 100%\u3011\\nTriggers an additional follow-up attack\\nimmediately after unit's standard follow-up\\nattack and deals damage = 100% of\\nunit's normal attack damage (if unit cannot\\nmake a follow-up attack, this effect triggers\\nwhen the standard follow-up attack would\\noccur; this effect is treated like a follow-up\\nattack, so effects like \"reduce damage by\\nX%\" still apply, but this effect is not affected\\nby effects that prevent follow-ups or\\n\"attacks twice\" effects; only highest\\nvalue applied; does not stack)."
+	},
+	{
+		"key": "MSID_H_\u6d41\u8a00\u30fb\u8d85\u795e\u901f_NOSKW",
+		"value": "$aAt start of turn and after unit acts (if Canto\\ntriggers, after Canto), inflicts Spd/Def-7,\\n\u3010Discord\u3011, and\u3010Spd Shackle\u3011on closest foes\\nand foes within 2 spaces of those foes through\\ntheir next actions.\\n\\nInflicts Spd/Def-4 on foe, unit deals damage =\\n20% of unit's Spd (excluding area-of-effect\\nSpecials), and reduces damage from foe's\\nattacks by 20% of unit's Spd during combat\\n(excluding area-of-effect Specials). If unit does\\nnot trigger the \"attacks twice\" effect and\\nif decreasing the Spd difference necessary to\\nmake a follow-up attack by 10 would allow unit\\nto trigger a follow-up attack (excluding\\nguaranteed or prevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011during combat."
+	},
+	{
+		"key": "MSID_H_\u6d41\u8a00\u30fb\u8d85\u795e\u901f_SKWINFO",
+		"value": "\u3010Discord\u3011\\nMSKW_\u4e0d\u548c_\u77ed_Data_v1100b_winter\\n\u3010Spd Shackle\u3011\\nMSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1100b_winter\\n\u3010Potent Follow 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1100b_winter"
+	},
+	{
+		"key": "MSKW_\u4e0d\u548c_\u77ed_Data_v1100b_winter",
+		"value": "Inflicts Atk/Spd/Def/Res-X on unit during\\ncombat (X = 2 + number of allies within\\n2 spaces of unit; max 5)."
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u67b7_\u77ed_Data_v1100b_winter",
+		"value": "Inflicts penalty on unit's Spd during combat =\\nnumber of Penalty effects active on unit + 4,\\nexcluding stat penalties (max 8)."
+	},
+	{
+		"key": "MSID_H_\u9060\u8ddd\u96e2\u30d6\u30ec\u30b9",
+		"value": "$aInflicts Atk/Spd/Def/Res-4 on foe, unit deals\\n+15 damage (excluding area-of-effect Specials),\\nreduces damage from foe's attacks by 15\\n(excluding area-of-effect Specials), and\\nreduces the percentage of foe's non-Special\\n\"reduce damage by X%\" skills by 50% during\\ncombat (excluding area-of-effect Specials).\\n\\nUnit can use the following\u3010Range+ Style\u3011:\\n\u2015\u2015\u2015\u2015\u2015\u2015 Faraway Breath Style \u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nUnit can attack foes X spaces away (when unit\\nis equipped with an Arcane weapon skill, X = 3;\\notherwise X = 2; unit cannot attack adjacent\\nfoes).\\n\\nUnit deals +10 damage during combat\\n(excluding area-of-effect Specials).\\nThis Style can be used only once per turn.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\\n\\n\u3010Range+ Style\u3011\\nChange Style using the Style button at the\\nbottom of the screen.\\n\\nA unit's Style is only active when that unit\\nis taking an action. Style use is disabled when\\nunit is deployed using Pair Up or when unit is\\nequipped with multiple skills that have a Style.\\n\\nCannot move through spaces within X spaces\\nof foe that has triggered the Bulwark effect\\n(does not apply if unit has a Pass skill;\\nX = unit's Range when using this Style).\\nUnit suffers a counterattack if any of the\\nfollowing conditions are met: foe is armored\\nwith Range = unit's Range prior to using this\\nStyle, foe can counterattack regardless of\\nunit's range, or foe's Range is the same as the\\ndistance between unit and foe. After-combat\\nmovement effects do not occur. Skill effect's\\nRange is treated as the unit's Range prior to\\nusing this Style."
+	},
+	{
+		"key": "MSID_H_\u9060\u8ddd\u96e2\u30d6\u30ec\u30b9_NOSKW",
+		"value": "$aInflicts Atk/Spd/Def/Res-4 on foe, unit deals\\n+15 damage (excluding area-of-effect Specials),\\nreduces damage from foe's attacks by 15\\n(excluding area-of-effect Specials), and\\nreduces the percentage of foe's non-Special\\n\"reduce damage by X%\" skills by 50% during\\ncombat (excluding area-of-effect Specials).\\n\\nUnit can use the following\u3010Range+ Style\u3011:\\n\u2015\u2015\u2015\u2015\u2015\u2015 Faraway Breath Style \u2015\u2015\u2015\u2015\u2015\u2015\u2015\\nUnit can attack foes X spaces away (when unit\\nis equipped with an Arcane weapon skill, X = 3;\\notherwise X = 2; unit cannot attack adjacent\\nfoes).\\n\\nUnit deals +10 damage during combat\\n(excluding area-of-effect Specials).\\nThis Style can be used only once per turn.\\n\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015\u2015"
+	},
+	{
+		"key": "MSID_H_\u9060\u8ddd\u96e2\u30d6\u30ec\u30b9_SKWINFO",
+		"value": "\u3010Range+ Style\u3011\\nMSKW_\u30b9\u30bf\u30a4\u30eb_\u5c04\u7a0b\uff0b_Data_v1100b_winter"
+	},
+	{
+		"key": "MSKW_\u30b9\u30bf\u30a4\u30eb_\u5c04\u7a0b\uff0b_Data_v1100b_winter",
+		"value": "Change Style using the Style button at the\\nbottom of the screen.\\n\\nA unit's Style is only active when that unit\\nis taking an action. Style use is disabled when\\nunit is deployed using Pair Up or when unit is\\nequipped with multiple skills that have a Style.\\n\\nCannot move through spaces within X spaces\\nof foe that has triggered the Bulwark effect\\n(does not apply if unit has a Pass skill;\\nX = unit's Range when using this Style).\\nUnit suffers a counterattack if any of the\\nfollowing conditions are met: foe is armored\\nwith Range = unit's Range prior to using this\\nStyle, foe can counterattack regardless of\\nunit's range, or foe's Range is the same as the\\ndistance between unit and foe. After-combat\\nmovement effects do not occur. Skill effect's\\nRange is treated as the unit's Range prior to\\nusing this Style."
+	},
+	{
+		"key": "MSID_H_\u9b54\u306e\u795e\u9ac4\u30fb\u9d09",
+		"value": "Grants weapon-triangle advantage against\\ncolorless foes and inflicts weapon-triangle\\ndisadvantage on colorless foes, and neutralizes\\neffects that boost values along with\\nweapon-triangle advantage or reduce values\\nalong with weapon-triangle disadvantage\\n(Triangle Adept) on unit and foe during combat.\\n\\nInflicts Spd/Res-4 on foe, unit deals damage =\\nunit's max Special cooldown count value \u00d7 5\\n(excluding area-of-effect Specials), reduces\\ndamage from foe's attacks by unit's max\\nSpecial cooldown count value \u00d7 3 (excluding\\narea-of-effect Specials), and grants Special\\ncooldown count-1 to unit before unit's first\\nattack during combat."
+	},
+	{
+		"key": "MSID_H_\u904b\u547d\u306e\u5973\u795e",
+		"value": "$aFor unit and allies within 3 rows or 3 columns\\ncentered on unit, grants Atk/Spd/Def/Res+5,\\nunit or ally deals +10 damage (excluding\\narea-of-effect Specials), and reduces damage\\nfrom foe's first attack to a maximum of 1 during\\ncombat (\"first attack\" normally means only the\\nfirst strike; for effects that grant \"unit attacks\\ntwice,\" it means the first and second strikes;\\ndamage reduction effect only applies if it is\\nunit's or ally's first combat they initiate this\\nturn and target foe's first combat initiated\\nagainst them this turn).\\n\\nReduces damage from foe's attacks by 7\\n(excluding area-of-effect Specials) and\\nneutralizes effects that inflict \"Special\\ncooldown charge -X\" on unit during combat.\\nIf decreasing the Spd difference necessary to\\nmake a follow-up attack by 10 would allow unit\\nto trigger a follow-up attack (excluding\\nguaranteed or prevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011during combat.\\n\\nAfter unit acts (if Canto triggers, after Canto),\\nif there is only one ally with the highest HP\\namong allies within 2 spaces of unit who have\\nalready acted, grants another action to that\\nally, re-enables Canto if Canto has already\\nbeen triggered, and grants\u3010Goddess of Fate\u3011\\nfor one turn (once per turn).\\n\\n\u3010Potent Follow 100%\u3011\\nTriggers an additional follow-up attack\\nimmediately after unit's standard follow-up\\nattack and deals damage = 100% of\\nunit's normal attack damage (if unit cannot\\nmake a follow-up attack, this effect triggers\\nwhen the standard follow-up attack would\\noccur; this effect is treated like a follow-up\\nattack, so effects like \"reduce damage by\\nX%\" still apply, but this effect is not affected\\nby effects that prevent follow-ups or\\n\"attacks twice\" effects; only highest\\nvalue applied; does not stack).\\n\\n\u3010Goddess of Fate\u3011\\nGrants Atk/Spd/Def/Res+5 to unit and reduces\\ndamage from foe's first attack to a maximum\\nof 1 during combat (\"first attack\" normally\\nmeans only the first strike; for effects that\\ngrant \"unit attacks twice,\" it means the first and\\nsecond strikes; damage reduction effect only\\napplies once per turn on player phase and\\nenemy phase for the entire map; effect only\\ntriggers when attacked during combat)."
+	},
+	{
+		"key": "MSID_H_\u904b\u547d\u306e\u5973\u795e_NOSKW",
+		"value": "$aFor unit and allies within 3 rows or 3 columns\\ncentered on unit, grants Atk/Spd/Def/Res+5,\\nunit or ally deals +10 damage (excluding\\narea-of-effect Specials), and reduces damage\\nfrom foe's first attack to a maximum of 1 during\\ncombat (\"first attack\" normally means only the\\nfirst strike; for effects that grant \"unit attacks\\ntwice,\" it means the first and second strikes;\\ndamage reduction effect only applies if it is\\nunit's or ally's first combat they initiate this\\nturn and target foe's first combat initiated\\nagainst them this turn).\\n\\nReduces damage from foe's attacks by 7\\n(excluding area-of-effect Specials) and\\nneutralizes effects that inflict \"Special\\ncooldown charge -X\" on unit during combat.\\nIf decreasing the Spd difference necessary to\\nmake a follow-up attack by 10 would allow unit\\nto trigger a follow-up attack (excluding\\nguaranteed or prevented follow-ups), triggers\\n\u3010Potent Follow 100%\u3011during combat.\\n\\nAfter unit acts (if Canto triggers, after Canto),\\nif there is only one ally with the highest HP\\namong allies within 2 spaces of unit who have\\nalready acted, grants another action to that\\nally, re-enables Canto if Canto has already\\nbeen triggered, and grants\u3010Goddess of Fate\u3011\\nfor one turn (once per turn)."
+	},
+	{
+		"key": "MSID_H_\u904b\u547d\u306e\u5973\u795e_SKWINFO",
+		"value": "\u3010Potent Follow 100%\u3011\\nMSKW_\u795e\u901f\u8ffd\u6483\uff1a\u30c0\u30e1\u30fc\u30b8\u5b9a\u6570\uff05_100_Data_v1100b_winter\\n\u3010Goddess of Fate\u3011\\nMSKW_\u904b\u547d\u306e\u5973\u795e_Data_v1100b_winter"
+	},
+	{
+		"key": "MSKW_\u904b\u547d\u306e\u5973\u795e_Data_v1100b_winter",
+		"value": "Grants Atk/Spd/Def/Res+5 to unit and reduces\\ndamage from foe's first attack to a maximum\\nof 1 during combat (\"first attack\" normally\\nmeans only the first strike; for effects that\\ngrant \"unit attacks twice,\" it means the first and\\nsecond strikes; damage reduction effect only\\napplies once per turn on player phase and\\nenemy phase for the entire map; effect only\\ntriggers when attacked during combat)."
+	},
+	{
+		"key": "MSID_H_\u6b63\u771f\u30c9\u30ed\u30fc\u30df\u306e\u9396\u74b0",
+		"value": "$aEnables\u3010Canto (\uff12)\u3011.\\n\\nWhen Canto triggers, enables unit to use\\n\u3010Foul Play\u3011on ally (this effect is not\\ntreated as an Assist skill; if similar effects\\nare active, this effect does not trigger).\\n\\nAt start of player phase or enemy phase,\\ngrants\u3010Truly Incited\u3011and\u3010Creation Pulse\u3011\\nto unit and allies within 2 spaces of unit for\\n1 turn.\\n\\nAt start of turn, grants \"unit can move 1 extra\\nspace\" to unit (that turn only; does not stack).\\n\\nAfter start-of-turn skills trigger, if\u3010Stall\u3011is\\nactive on unit, neutralizes the \"unit can move\\n1 extra space\" effect of this skill.\\n\\nUnit deals +X damage (excluding area-of-effect\\nSpecials; X = highest total penalties among\\ntarget and foes within 2 spaces of target) and\\nreduces damage from foe's attacks by 7 during\\ncombat (excluding area-of-effect Specials).\\n\\n\u3010Canto (\uff12)\u3011\\nAfter an attack, Assist skill, or structure\\ndestruction, unit can move \uff12 space(s).\\n(Once per turn. Only highest value applied.\\nDoes not stack.)\\n\\n\u3010Foul Play\u3011\\nRange = 3. Unit and target ally swap spaces.\\n\\n\u3010Truly Incited\u3011\\nGrants bonus to Atk/Spd/Def/Res during\\ncombat = number of spaces from start\\nposition to end position of whoever\\ninitiated combat \u00d7 2 (max 8).\\n\\n\u3010Creation Pulse\u3011\\nIf unit's attack can trigger unit's Special, grants\\nSpecial cooldown count-X before unit's first\\nattack during combat (X = number of Penalty\\neffects active on foe, excluding stat penalties;\\nmax 2).\\n(For 1 turn.)\\n\\n\u3010Stall\u3011\\nIf unit has \"unit can move 1 extra space,\"\\nconverts that effect into \"restricts movement\\nto 1 space.\""
+	},
+	{
+		"key": "MSID_H_\u6b63\u771f\u30c9\u30ed\u30fc\u30df\u306e\u9396\u74b0_NOSKW",
+		"value": "$aEnables\u3010Canto (\uff12)\u3011.\\n\\nWhen Canto triggers, enables unit to use\\n\u3010Foul Play\u3011on ally (this effect is not\\ntreated as an Assist skill; if similar effects\\nare active, this effect does not trigger).\\n\\nAt start of player phase or enemy phase,\\ngrants\u3010Truly Incited\u3011and\u3010Creation Pulse\u3011\\nto unit and allies within 2 spaces of unit for\\n1 turn.\\n\\nAt start of turn, grants \"unit can move 1 extra\\nspace\" to unit (that turn only; does not stack).\\n\\nAfter start-of-turn skills trigger, if\u3010Stall\u3011is\\nactive on unit, neutralizes the \"unit can move\\n1 extra space\" effect of this skill.\\n\\nUnit deals +X damage (excluding area-of-effect\\nSpecials; X = highest total penalties among\\ntarget and foes within 2 spaces of target) and\\nreduces damage from foe's attacks by 7 during\\ncombat (excluding area-of-effect Specials)."
+	},
+	{
+		"key": "MSID_H_\u6b63\u771f\u30c9\u30ed\u30fc\u30df\u306e\u9396\u74b0_SKWINFO",
+		"value": "\u3010Canto (\uff12)\u3011\\nMSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff12_Data_v1100b_winter\\n\u3010Foul Play\u3011\\nMSKW_\u30c8\u30ea\u30c3\u30af_Data_v1100b_winter\\n\u3010Truly Incited\u3011\\nMSKW_\u771f\u596e\u6fc0_Data_v1100b_winter\\n\u3010Creation Pulse\u3011\\nMSKW_\u958b\u95e2\u306e\u9f13\u52d5_\u88dc\u8db3\u77ed_Data_v1100b_winter\\n\u3010Stall\u3011\\nMSKW_\u7a7a\u8ee2_\u77ed_Data_v1100b_winter"
+	},
+	{
+		"key": "MSKW_\u518d\u79fb\u52d5_\u88dc\u8db3\u77ed_\uff12_Data_v1100b_winter",
+		"value": "After an attack, Assist skill, or structure\\ndestruction, unit can move \uff12 space(s).\\n(Once per turn. Only highest value applied.\\nDoes not stack.)"
+	},
+	{
+		"key": "MSKW_\u30c8\u30ea\u30c3\u30af_Data_v1100b_winter",
+		"value": "Range = 3. Unit and target ally swap spaces."
+	},
+	{
+		"key": "MSKW_\u958b\u95e2\u306e\u9f13\u52d5_\u88dc\u8db3\u77ed_Data_v1100b_winter",
+		"value": "If unit's attack can trigger unit's Special, grants\\nSpecial cooldown count-X before unit's first\\nattack during combat (X = number of Penalty\\neffects active on foe, excluding stat penalties;\\nmax 2).\\n(For 1 turn.)"
+	},
+	{
+		"key": "MSKW_\u7a7a\u8ee2_\u77ed_Data_v1100b_winter",
+		"value": "If unit has \"unit can move 1 extra space,\"\\nconverts that effect into \"restricts movement\\nto 1 space.\""
+	},
+	{
+		"key": "MSID_H_\u771f\u30af\u30ea\u30df\u30a2\u306e\u5fc3",
+		"value": "Warp movement granted by this skill is not\\naffected by movement-obstruction effects\\nfrom skills.\\n\\nAllies within 2 spaces of unit can move to any\\nspace within 2 spaces of unit.\\n\\nUnit can move to a space within 2 spaces of\\nany ally within 2 spaces.\\n\\nFor unit and allies within 3 rows or 3 columns\\ncentered on unit, grants Atk/Spd/Def/Res+5\\nand unit or ally deals +10 damage during\\ncombat (excluding area-of-effect Specials),\\nand also, if unit's or ally's Spd > foe's Spd,\\nneutralizes effects that guarantee foe's\\nfollow-up attacks and effects that prevent\\nunit's or ally's follow-up attacks during combat.\\n\\nReduces damage from foe's attacks by 7\\n(excluding area-of-effect Specials), decreases\\nSpd difference necessary for unit to make a\\nfollow-up attack by 10, grants Special\\ncooldown count-1 to unit before unit's first\\nattack, and grants Special cooldown count-1 to\\nunit before unit's first follow-up attack during\\ncombat."
+	},
+	{
+		"key": "MSID_H_\u6bd4\u7ffc\u30d5\u30a9\u30c8\u30ca",
+		"value": "$aIf there is only one ally with the highest HP\\namong allies within 2 spaces of unit who have\\nalready acted, grants another action to ally,\\nre-enables Canto if Canto has already been\\ntriggered, and grants\u3010Goddess of Fate\u3011,\\n\u3010Atk Liberate\u3011, and\u3010Spd Liberate\u3011to\\nthat ally for 1 turn.\\n\\n\u3010Goddess of Fate\u3011\\nGrants Atk/Spd/Def/Res+5 to unit and reduces\\ndamage from foe's first attack to a maximum\\nof 1 during combat (\"first attack\" normally\\nmeans only the first strike; for effects that\\ngrant \"unit attacks twice,\" it means the first and\\nsecond strikes; damage reduction effect only\\napplies once per turn on player phase and\\nenemy phase for the entire map; effect only\\ntriggers when attacked during combat).\\n\\n\u3010Atk Liberate\u3011\\nGrants bonus to Atk during combat = number\\nof Bonus effects active on unit, excluding\\nstat bonuses, + 4 (max 8).\\n\\n\u3010Spd Liberate\u3011\\nGrants bonus to Spd during combat = number\\nof Bonus effects active on unit, excluding\\nstat bonuses, + 4 (max 8)."
+	},
+	{
+		"key": "MSID_H_\u6bd4\u7ffc\u30d5\u30a9\u30c8\u30ca_NOSKW",
+		"value": "$aIf there is only one ally with the highest HP\\namong allies within 2 spaces of unit who have\\nalready acted, grants another action to ally,\\nre-enables Canto if Canto has already been\\ntriggered, and grants\u3010Goddess of Fate\u3011,\\n\u3010Atk Liberate\u3011, and\u3010Spd Liberate\u3011to\\nthat ally for 1 turn."
+	},
+	{
+		"key": "MSID_H_\u6bd4\u7ffc\u30d5\u30a9\u30c8\u30ca_SKWINFO",
+		"value": "\u3010Goddess of Fate\u3011\\nMSKW_\u904b\u547d\u306e\u5973\u795e_Data_v1100b_winter\\n\u3010Atk Liberate\u3011\\nMSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1100b_winter\\n\u3010Spd Liberate\u3011\\nMSKW_\u901f\u3055\u306e\u89e3\u653e_\u77ed_Data_v1100b_winter"
+	},
+	{
+		"key": "MSKW_\u653b\u6483\u306e\u89e3\u653e_\u77ed_Data_v1100b_winter",
+		"value": "Grants bonus to Atk during combat = number\\nof Bonus effects active on unit, excluding\\nstat bonuses, + 4 (max 8)."
+	},
+	{
+		"key": "MSKW_\u901f\u3055\u306e\u89e3\u653e_\u77ed_Data_v1100b_winter",
+		"value": "Grants bonus to Spd during combat = number\\nof Bonus effects active on unit, excluding\\nstat bonuses, + 4 (max 8)."
+	},
+	{
+		"key": "MID_CHAPTER_TITLE_CX130",
+		"value": "Paralogue 131"
+	},
+	{
+		"key": "MID_CHAPTER_CX130",
+		"value": "Festival Roots"
+	},
+	{
+		"key": "MID_STAGE_TITLE_X1301",
+		"value": "Paralogue 131-1"
+	},
+	{
+		"key": "MID_STAGE_TITLE_X1302",
+		"value": "Paralogue 131-2"
+	},
+	{
+		"key": "MID_STAGE_TITLE_X1303",
+		"value": "Paralogue 131-3"
+	},
+	{
+		"key": "MID_STAGE_X1301",
+		"value": "To the Star-Topped Fir"
+	},
+	{
+		"key": "MID_STAGE_X1302",
+		"value": "Waiting in the Snowfield"
+	},
+	{
+		"key": "MID_STAGE_X1303",
+		"value": "Snowy Feathers"
+	},
+	{
+		"key": "MID_STAGE_TITLE_PB337",
+		"value": "Skill Studies 337"
+	},
+	{
+		"key": "MID_STAGE_PB337",
+		"value": "Snowy Feathers"
+	}
+]
