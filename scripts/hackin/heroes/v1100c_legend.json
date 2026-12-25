@@ -1,0 +1,147 @@
+[
+	{
+		"id_tag": "PID_\u7d0b\u7ae0\u30ab\u30df\u30e9",
+		"roman": "CAMILLA_EMBLEM01",
+		"face_name": "ch05_28_Camilla_F_Emblem01",
+		"face_name2": "ch05_28_Camilla_F_Emblem01",
+		"legendary": {
+			"duo_skill_id": "SID_\u7d0b\u7ae0\u30ab\u30df\u30e9",
+			"bonus_effect": {
+				"hp": 0,
+				"atk": 0,
+				"spd": 0,
+				"def": 0,
+				"res": 0
+			},
+			"kind": 7,
+			"element": 0,
+			"bst": 0,
+			"pair_up": false,
+			"ae_extra": 0
+		},
+		"dragonflowers": {
+			"max_count": 5,
+			"costs": [
+				40,
+				80,
+				120,
+				160,
+				200
+			]
+		},
+		"timestamp": null,
+		"id_num": 1447,
+		"version_num": 1100,
+		"sort_value": 500500,
+		"origins": 18432,
+		"weapon_type": 2,
+		"tome_class": 0,
+		"move_type": 3,
+		"series": 11,
+		"random_pool": 0,
+		"permanent_hero": false,
+		"base_vactor_id": 254,
+		"refresher": false,
+		"base_stats": {
+			"hp": 18,
+			"atk": 11,
+			"spd": 10,
+			"def": 12,
+			"res": 6
+		},
+		"growth_rates": {
+			"hp": 50,
+			"atk": 85,
+			"spd": 90,
+			"def": 80,
+			"res": 35
+		},
+		"skills": [
+			[
+				"SID_\u9244\u306e\u65a7",
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				null
+			],
+			[
+				"SID_\u92fc\u306e\u65a7",
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				"SID_\u653b\u6483\u901f\u3055\u306e\u6a5f\u51481",
+				"SID_\u5f8c\u59cb\u672b1",
+				"SID_\u901f\u3055\u306e\u7d0b\u7ae01",
+				null,
+				null
+			],
+			[
+				"SID_\u92fc\u306e\u65a7",
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				"SID_\u9280\u306e\u65a7",
+				null,
+				"SID_\u7815\u706b",
+				"SID_\u653b\u6483\u901f\u3055\u306e\u6a5f\u51482",
+				"SID_\u5f8c\u59cb\u672b2",
+				"SID_\u653b\u6483\u901f\u3055\u306e\u7d0b\u7ae01",
+				null,
+				null
+			],
+			[
+				"SID_\u9280\u306e\u65a7",
+				null,
+				"SID_\u7815\u706b",
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				"SID_\u7206\u706b",
+				"SID_\u653b\u6483\u901f\u3055\u306e\u6a5f\u51483",
+				"SID_\u5f8c\u59cb\u672b3",
+				"SID_\u653b\u6483\u901f\u3055\u306e\u7d0b\u7ae02",
+				null,
+				null
+			],
+			[
+				"SID_\u6697\u304d\u5996\u8276\u306e\u65a7",
+				null,
+				"SID_\u7815\u706b",
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				"SID_\u6697\u591c\u7206\u7815\u9663",
+				"SID_\u898b\u4e0b\u3059\u8005\u30fb\u6ed1\u7a7a",
+				"SID_\u5f8c\u59cb\u672b4",
+				"SID_\u653b\u901f\u5341\u7d0b\u7ae0\u30fb\u898b\u5207\u308a",
+				null,
+				null
+			]
+		]
+	}
+]
